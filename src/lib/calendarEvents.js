@@ -1,6 +1,8 @@
 import { useCallback } from 'react';
-import { useTasks, useVerifiche, useGymSessions, useUserSettings, useFocusSessions, useTimetable, useHomeworks, useBooks } from '@/lib/useAppData';
+import { useTasks, useVerifiche, useGymSessions, useUserSettings, useFocusSessions, useTimetable, useHomeworks, useBooks, useSmallHabits, useSmallHabitLogs, useActivities } from '@/lib/useAppData';
 import { recurringSchedules, toMinutes } from '@/lib/focusSchedule';
+import { isScheduled, indexLogs, isSlotDone } from '@/lib/smallHabits';
+import { useActivityLimit } from '@/lib/activityLimit';
 
 const pad = (n) => String(n).padStart(2, '0');
 export const dateKey = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
@@ -26,6 +28,10 @@ export function useCalendarEvents() {
   const { data: timetable } = useTimetable();
   const { data: homeworks } = useHomeworks();
   const { data: books } = useBooks();
+  const { data: habits } = useSmallHabits();
+  const { data: habitLogs } = useSmallHabitLogs();
+  const { data: activities } = useActivities();
+  const limit = useActivityLimit();
 
   return useCallback((day) => {
     const key = dateKey(day);
@@ -78,9 +84,32 @@ export function useCalendarEvents() {
       timed.push({ id: `l-${slot.id}-${key}`, kind: 'lesson', title: slot.subject, start: hhmm(slot.start_time), end: hhmm(slot.end_time) });
     }
 
+    // 1.5.1: le Small Habits previste quel giorno. Con orario vanno nella griglia (15 minuti
+    // ciascuna, una per orario: skincare 07:30 e 22:00 = due eventi); senza orario tra le cose del giorno.
+    const liveActivities = new Map((activities || []).filter((a) => !a.archived).map((a) => [a.id, a]));
+    for (const h of habits || []) {
+      if (h.archived || !liveActivities.has(h.activity_id) || limit.isLocked(h.activity_id) || !isScheduled(h, key)) continue;
+      const index = indexLogs(habitLogs, h.id);
+      const times = (h.times || []).length ? h.times : [null];
+      times.forEach((time, slot) => {
+        const ev = {
+          id: `sh-${h.id}-${slot}-${key}`, kind: 'habit', title: h.name, habit: h, slot, date: key,
+          done: isSlotDone(index, key, slot), activityName: liveActivities.get(h.activity_id)?.name,
+          start: hhmm(time), end: null,
+        };
+        if (ev.start) {
+          const m = toMinutes(ev.start) + 15;
+          ev.end = `${pad(Math.min(23, Math.floor(m / 60)))}:${pad(m >= 24 * 60 ? 59 : m % 60)}`;
+          timed.push(ev);
+        } else {
+          allDay.push(ev);
+        }
+      });
+    }
+
     timed.sort((a, b) => toMinutes(a.start) - toMinutes(b.start));
     return { timed, allDay };
-  }, [tasks, verifiche, gymSessions, settings?.gym_enabled, focusSessions, timetable, homeworks, books]);
+  }, [tasks, verifiche, gymSessions, settings?.gym_enabled, focusSessions, timetable, homeworks, books, habits, habitLogs, activities, limit]);
 }
 
 // Durata a video di un evento con orario: se manca la fine, un'ora.

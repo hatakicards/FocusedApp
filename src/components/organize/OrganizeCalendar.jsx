@@ -9,6 +9,7 @@ import TimeGrid from './TimeGrid';
 import MonthView from './MonthView';
 import OrganizeFocusy from './OrganizeFocusy';
 import OrganizeOverview from './OrganizeOverview';
+import { useHabitActions } from '@/components/habits/useHabitActions';
 
 const VIEWS = ['day', 'week', 'month', 'list'];
 const VIEW_KEY = { day: 'org_giorno', week: 'org_settimana', month: 'org_mese', list: 'org_lista' };
@@ -28,6 +29,7 @@ export default function OrganizeCalendar({ listView, onToggle, onArchive, onDele
   const { locale } = useI18n();
   const navigate = useNavigate();
   const getEvents = useCalendarEvents();
+  const { toggle: habitToggle } = useHabitActions();
   const [mode, setMode] = useState('overview');
   const [view, setView] = useState('day');
   const [anchor, setAnchor] = useState(() => { const d = new Date(); d.setHours(12, 0, 0, 0); return d; });
@@ -193,6 +195,24 @@ export default function OrganizeCalendar({ listView, onToggle, onArchive, onDele
             {eventOpen?.task?.notes && <p>{eventOpen.task.notes}</p>}
             {eventOpen?.locked && <p className="flex items-center gap-1.5"><Lock size={13} /> Focus</p>}
           </div>
+          {eventOpen?.habit && (
+            <div className="mt-2 flex gap-2">
+              {eventOpen.date <= todayKey && (
+                <button
+                  onClick={() => { habitToggle(eventOpen.habit, eventOpen.slot, eventOpen.date); setEventOpen(null); }}
+                  className="flex-1 rounded-xl bg-foreground py-2.5 text-sm font-semibold text-background"
+                >
+                  {eventOpen.done ? t('org_riapri') : t('sh_done')}
+                </button>
+              )}
+              <button
+                onClick={() => { const id = eventOpen.habit.activity_id; setEventOpen(null); navigate(`/attivita/${id}`); }}
+                className="min-w-0 flex-1 truncate rounded-xl border border-border px-3 py-2.5 text-sm font-semibold"
+              >
+                {eventOpen.activityName || t('sh_title')}
+              </button>
+            </div>
+          )}
           {eventOpen?.task && (
             <div className="mt-2 flex gap-2">
               <button

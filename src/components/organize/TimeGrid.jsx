@@ -16,6 +16,7 @@ export const EVENT_STYLE = {
   lesson: 'bg-violet-600 text-white',
   verifica: 'bg-purple-500 text-white',
   gym: 'bg-red-500 text-white',
+  habit: 'bg-sky-500 text-white',
 };
 
 // Eventi della griglia: fondo velato e barretta colorata a sinistra, testo sempre leggibile.
@@ -27,6 +28,7 @@ export const EVENT_SOFT = {
   lesson: 'bg-violet-500/20 border-violet-400',
   verifica: 'bg-purple-500/20 border-purple-400',
   gym: 'bg-red-500/20 border-red-400',
+  habit: 'bg-sky-500/20 border-sky-400',
 };
 
 const pad = (n) => String(n).padStart(2, '0');

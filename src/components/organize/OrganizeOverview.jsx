@@ -5,6 +5,7 @@ import { useI18n, useT } from '@/lib/i18n';
 import { useCalendarEvents, dateKey } from '@/lib/calendarEvents';
 import { toMinutes } from '@/lib/focusSchedule';
 import { EVENT_STYLE } from './TimeGrid';
+import { useHabitActions } from '@/components/habits/useHabitActions';
 
 // Spunta di completamento a destra: si riempie di titanio con un piccolo rimbalzo e il segno
 // si disegna da solo.
@@ -35,6 +36,7 @@ function CheckButton({ done, onClick }) {
 // prossimo impegno), com'e' la giornata (barra di avanzamento + elenco in ordine di orario)
 // e cosa viene dopo. Il calendario completo e' un passo in piu' ("Calendario").
 export default function OrganizeOverview({ onOpenCalendar, onOpenDay, onFocusy, onEvent, onAdd, onToggle }) {
+  const { toggle: habitToggle } = useHabitActions();
   const t = useT();
   const { locale } = useI18n();
   const getEvents = useCalendarEvents();
@@ -106,6 +108,7 @@ export default function OrganizeOverview({ onOpenCalendar, onOpenDay, onFocusy, 
                 </span>
                 {e.locked && <Lock size={12} className="shrink-0 text-muted-foreground" />}
                 {e.task && <CheckButton done={e.done} onClick={() => onToggle?.(e.task)} />}
+                {e.habit && <CheckButton done={e.done} onClick={() => habitToggle(e.habit, e.slot, e.date)} />}
               </button>
             ))}
           </div>
