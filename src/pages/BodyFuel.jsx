@@ -72,7 +72,11 @@ function BodyFuelInner() {
   const [showCalculator, setShowCalculator] = useState(false);
   const [historyOpen, setHistoryOpen] = useState(false);
   const [sleepAuto, setSleepAuto] = useState(false);
-  const [tab, setTab] = useState('food');
+  // ?tab=gym|sleep apre direttamente quella sezione (es. dal pulsante di /gym).
+  const [tab, setTab] = useState(() => {
+    const p = new URLSearchParams(window.location.search).get('tab');
+    return ['food', 'gym', 'sleep'].includes(p) ? p : 'food';
+  });
   useTourTab('athlete', setTab);
   const [focusyOpen, setFocusyOpen] = useState(false);
   // Le aggiunte/rimozioni/modifiche cibo sono asincrone; senza questa coda,
@@ -589,7 +593,8 @@ function BodyFuelInner() {
         </div>
       )}
 
-      {/* Storico: chiuso finche' non lo apri */}
+      {/* Storico (cibo, sonno, peso): chiuso finche' non lo apri. In Gym non c'entra (A-057). */}
+      {tab !== 'gym' && (<>
       <button
         onClick={() => setHistoryOpen((o) => !o)}
         className="mb-3 mt-9 flex w-full items-center justify-between text-[11px] font-semibold uppercase tracking-widest text-muted-foreground"
@@ -642,7 +647,7 @@ function BodyFuelInner() {
           })}
         </div>
       )}
-
+      </>)}
 
       {/* Edit dialog */}
       <Dialog open={!!editEntry} onOpenChange={(v) => !v && setEditEntry(null)}>

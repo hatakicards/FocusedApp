@@ -69,7 +69,8 @@ export function useCalendarEvents() {
       }
     }
 
-    if (settings?.gym_enabled) {
+    // Una scheda creata vale come Gym attivo (stessa regola di GymActions/GymToday).
+    if (settings?.gym_enabled || (gymSessions || []).length > 0) {
       const g = (gymSessions || []).find((s) => s.day_of_week === WEEKDAY_IDS[day.getDay()]);
       if (g) allDay.push({ id: `g-${g.id}`, kind: 'gym', title: g.title || 'Gym', start: null, end: null });
     }

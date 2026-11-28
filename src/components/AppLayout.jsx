@@ -20,6 +20,7 @@ import { useUserSettings, usePromotionCheck, useLifeStats, useSubscription, useS
 import MorningCheckIn from './MorningCheckIn';
 import { useAuth } from '@/lib/AuthContext';
 import { useDailyReminder, useGymNudges, useLessonReminders, useEventReminders } from '@/lib/dailyReminder';
+import { useAutoDayRating } from '@/lib/todayAverage';
 import SensedActivityPrompt from './SensedActivityPrompt';
 import { pingActivity } from '@/lib/activityPing';
 import ActiveFocusHost from './ActiveFocusHost';
@@ -130,6 +131,7 @@ export default function AppLayout() {
   const { data: ratings } = useRatings();
   const { data: dayEntries } = useDayEntries();
   useDailyReminder(settings, dayEntries);
+  useAutoDayRating();
   useLessonReminders();
   useEventReminders();
   useGymNudges(ratings);

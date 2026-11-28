@@ -50,6 +50,8 @@ export function clearGuestData() {
       if (k.startsWith(PREFIX)) localStorage.removeItem(k);
     });
     localStorage.removeItem(GUEST_FLAG);
+    // Foto profilo della Hero card dell'ospite (lib/profilePhoto.js).
+    localStorage.removeItem('focused_profile_photo_guest-local');
   } catch (e) { /* ignore */ }
 }
 

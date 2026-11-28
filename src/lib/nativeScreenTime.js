@@ -3,7 +3,7 @@ import { Capacitor, registerPlugin } from '@capacitor/core';
 // Plugin iOS locale (ios/App/App/FocusedScreenTimePlugin.swift): Family Controls +
 // ManagedSettings. La selezione delle app vive solo sul device — Apple non
 // permette di sapere QUALI app l'utente ha scelto, solo quante.
-const FocusedScreenTime = registerPlugin('FocusedScreenTime');
+export const FocusedScreenTime = registerPlugin('FocusedScreenTime');
 
 // v2: i valori salvati dalle versioni 1.1/1.2 iniziali (quasi sempre 'selected' con poche app) facevano
 // bloccare solo una parte delle app; si riparte dal default 'blocca tutto tranne quelle che scegli'.

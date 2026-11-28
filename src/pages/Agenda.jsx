@@ -63,7 +63,7 @@ export default function Agenda() {
   };
 
   const WEEKDAY_IDS = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
-  const todayGymSession = settings?.gym_enabled
+  const todayGymSession = (settings?.gym_enabled || (gymSessions || []).length > 0)
     ? (gymSessions || []).find((s) => s.day_of_week === WEEKDAY_IDS[new Date().getDay()])
     : null;
 

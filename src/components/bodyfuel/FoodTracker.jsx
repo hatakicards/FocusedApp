@@ -17,8 +17,10 @@ export default function FoodTracker({ foodLog, onAdd, onRemove, onEdit, customFo
   const foods = category ? getFoodsByCategory(category, customFoods) : [];
 
   const handleAdd = () => {
-    if (!foodId || !grams) return;
-    onAdd(foodId, parseInt(grams));
+    const g = parseInt(grams, 10);
+    // A-048: solo grammi veri (niente negativi o zero che falsano calorie e macro).
+    if (!foodId || !(g > 0) || g > 5000) return;
+    onAdd(foodId, g);
     setFoodId('');
     setGrams('');
   };
@@ -90,7 +92,7 @@ export default function FoodTracker({ foodLog, onAdd, onRemove, onEdit, customFo
         />
         <button
           onClick={handleAdd}
-          disabled={!foodId || !grams || saving}
+          disabled={!foodId || !(parseInt(grams, 10) > 0) || saving}
           className="rounded-xl bg-foreground px-4 py-2.5 text-sm font-semibold text-background disabled:opacity-40 flex items-center gap-1 shrink-0"
         >
           <Plus size={16} /> <span className="hidden sm:inline">{t('bf_add_food')}</span>

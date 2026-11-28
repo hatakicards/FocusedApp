@@ -3,26 +3,19 @@ import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useAuth } from '@/lib/AuthContext';
 import { base44 } from '@/api/base44Client';
-import { getDB, unlockGuestSubscription } from '@/lib/guestDB';
+import { getDB } from '@/lib/guestDB';
 import { safeReturnTo } from '@/lib/authReturnTo';
 import WelcomeIntro from '@/components/welcome/WelcomeIntro';
 import AgeBlockedScreen from '@/components/AgeBlockedScreen';
 import { isAgeBlocked } from '@/lib/ageCheck';
 import Step4Auth from '@/components/welcome/Step4Auth';
-import Step5Premium from '@/components/welcome/Step5Premium';
-import StepTrial from '@/components/welcome/StepTrial';
 import { setupToSettings } from '@/lib/welcomeSetup';
-import { startPlanWelcome } from '@/lib/planWelcome';
-import { isRevenueCatAvailable, purchaseSubscription } from '@/lib/revenueCat';
-import WelcomeToProAnimation from '@/components/WelcomeToProAnimation';
-import { useT } from '@/lib/i18n';
 
 const STORAGE_KEY = 'welcome_data';
 
 export default function Welcome() {
   const { isAuthenticated, user, isLoadingAuth, guestLogin } = useAuth();
   const navigate = useNavigate();
-  const t = useT();
   const [step, setStep] = useState(1);
   const [data, setData] = useState({
     name: '',
@@ -32,12 +25,9 @@ export default function Welcome() {
     reminderEnabled: true,
     setup: {},
   });
-  // La prova gratuita in app si offre una volta sola: se c'e' gia' un trial_start si mostrano i piani.
-  const [trialUsed, setTrialUsed] = useState(false);
   const dataSaved = useRef(false);
   // Sotto l'eta' minima non si crea nessun account: il blocco resta ricordato in locale per 24 ore.
   const [ageBlocked, setAgeBlocked] = useState(() => isAgeBlocked());
-  const [celebrateTier, setCelebrateTier] = useState(null);
 
   // On mount / auth change: if returning from auth with saved data, go to step 5
   useEffect(() => {
@@ -59,7 +49,11 @@ export default function Welcome() {
     }
   }, [isAuthenticated, isLoadingAuth, navigate]);
 
-  // Save collected data to UserSettings once user is authenticated and on step 5
+  // Dopo il login: salva i dati del benvenuto e si entra subito nell'app, dove parte il primo avvio
+  // (attivita', obiettivo, abitudine, cosa da fare, benvenuto, notifiche).
+  // 1.6: niente piu' schermata "prova Premium / piani" qui (il benvenuto era troppo lungo); la prova
+  // e i piani restano nel paywall. Salvataggio e "onboarded" in un solo passaggio, uno dopo l'altro:
+  // prima erano due scritture in parallelo e a volte nascevano due righe di impostazioni.
   useEffect(() => {
     if (step !== 5 || !isAuthenticated || !user || dataSaved.current) return;
     dataSaved.current = true;
@@ -69,27 +63,32 @@ export default function Welcome() {
           await base44.auth.updateMe({ full_name: data.name });
         }
         const existing = await getDB().UserSettings.filter({ created_by_id: user.id }, '-created_date', 10);
-        if (existing[0]?.trial_start) setTrialUsed(true);
         const settingsData = {
-          birth_date: data.birthDate || null,
+          birth_date: data.birthDate || existing[0]?.birth_date || null,
           dream: data.dream,
           reminder_time: data.reminderTime,
           reminder_enabled: data.reminderEnabled,
-          // Le risposte alle domande del benvenuto: modalita', palestra, memoria di Focusy.
+          onboarded: true,
+          // Le risposte alle domande del benvenuto (se ci sono): modalita', palestra, memoria di Focusy.
           ...setupToSettings(data.setup, existing[0] || {}),
         };
         if (existing.length > 0) {
           await getDB().UserSettings.update(existing[0].id, settingsData);
         } else {
-          // Nessuna prova automatica: la prova gratuita parte solo se l'utente la sceglie
-          // (pulsante "Prova gratis" su Premium, con rinnovo automatico).
+          // Nessuna prova automatica: la prova gratuita parte solo se l'utente la sceglie nel paywall.
           await getDB().UserSettings.create(settingsData);
         }
       } catch (e) {
         console.error('Error saving welcome data:', e);
       }
+      localStorage.removeItem(STORAGE_KEY);
+      try {
+        localStorage.setItem('welcome_v2_done', '1');
+        localStorage.setItem('first_run_pending', '1');
+      } catch { /* ignore */ }
+      navigate(safeReturnTo(), { replace: true });
     })();
-  }, [step, isAuthenticated, user, data]);
+  }, [step, isAuthenticated, user, data, navigate]);
 
   const updateData = (partial) => setData((prev) => ({ ...prev, ...partial }));
 
@@ -107,94 +106,6 @@ export default function Welcome() {
   const handleGuestContinue = () => {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
     guestLogin();
-  };
-
-  const handleFinish = async (choice, opts = {}) => {
-    // Set onboarded = true (e, se l'utente l'ha scelta, la prova gratuita di 3 giorni in app)
-    try {
-      const existing = await getDB().UserSettings.filter({ created_by_id: user?.id }, '-created_date', 10);
-      const patch = { onboarded: true };
-      if (opts.appTrial && !existing[0]?.trial_start) patch.trial_start = new Date().toISOString();
-      if (existing.length > 0) {
-        await getDB().UserSettings.update(existing[0].id, patch);
-      } else {
-        await getDB().UserSettings.create({ ...patch, reminder_time: data.reminderTime, dream: data.dream, ...setupToSettings(data.setup) });
-      }
-    } catch (e) {
-      console.error('Error setting onboarded:', e);
-    }
-    localStorage.removeItem(STORAGE_KEY);
-    // Il benvenuto e' fatto. Il primo avvio guidato parte appena si entra nell'app (AppLayout ->
-    // FirstRunFlow), a meno che l'utente abbia scelto "Salta il tutorial".
-    try {
-      localStorage.setItem('welcome_v2_done', '1');
-      // Anche chi salta le slide fa il percorso guidato (prima attivita', obiettivo, agenda, focus):
-      // e' quello che fa capire come funziona davvero l'app.
-      localStorage.setItem('first_run_pending', '1');
-    } catch { /* ignore */ }
-
-    if (opts.appTrial) {
-      // Niente vecchio popup "PROVA PREMIUM GRATUITA": al suo posto il tutorial delle funzioni Premium,
-      // che parte dopo il primo avvio guidato.
-      try { localStorage.setItem('trial_welcome_seen', '1'); } catch { /* ignore */ }
-      startPlanWelcome('premium');
-    }
-
-    if (choice === 'free') {
-      navigate(safeReturnTo(), { replace: true });
-      return;
-    }
-
-    // Premium o Pro: nell'app nativa passa da RevenueCat (IAP Apple/Google),
-    // mai da Stripe — su web resta lo Stripe Checkout di sempre.
-    if (isRevenueCatAvailable()) {
-      try {
-        await purchaseSubscription(choice, 'monthly');
-        if (user?.isGuest) await unlockGuestSubscription(choice);
-        // Festeggia subito con l'acquisto gia' confermato da RevenueCat, poi
-        // vai in home quando l'animazione si chiude da sola (non prima, altrimenti
-        // lo smontaggio di questa pagina la interromperebbe a meta').
-        setCelebrateTier(choice);
-      } catch (e) {
-        console.error('RevenueCat purchase error', e);
-        if (!e.userCancelled) {
-          alert(e.message || 'Non è stato possibile completare l\'acquisto. Riprova dal tuo profilo.');
-        }
-        navigate('/home', { replace: true });
-      }
-      return;
-    }
-
-    if (window.self !== window.top) {
-      alert('Checkout works only from a published app.');
-      navigate('/home', { replace: true });
-      return;
-    }
-    try {
-      const res = await base44.functions.invoke('create-remove-ads-checkout', {
-        origin: window.location.origin,
-        tier: choice,
-        period: 'monthly',
-        user_id: user?.id,
-        trial: !!opts.trial,
-      });
-      const checkoutUrl = res?.data?.url || res?.url;
-      if (checkoutUrl) {
-        window.location.href = checkoutUrl;
-      } else {
-        alert('Non è stato possibile avviare il pagamento. Riprova dal tuo profilo.');
-        navigate('/home', { replace: true });
-      }
-    } catch (e) {
-      console.error('Checkout error:', e);
-      if (e.status === 409) {
-        alert(t('pm_trial_used'));
-        navigate('/home', { replace: true });
-        return;
-      }
-      alert('Non è stato possibile avviare il pagamento. Riprova dal tuo profilo.');
-      navigate('/home', { replace: true });
-    }
   };
 
   if (isLoadingAuth) {
@@ -237,22 +148,14 @@ export default function Welcome() {
             className="flex-1 w-full"
           >
             {step === 4 && <Step4Auth data={data} onBlocked={() => setAgeBlocked(true)} onAuthRedirect={handleAuthRedirect} onGuest={handleGuestContinue} onBack={handleBack} />}
-            {step === 5 && trialUsed && <Step5Premium data={data} onFinish={handleFinish} />}
-            {step === 6 && <Step5Premium data={data} onFinish={handleFinish} />}
+            {step === 5 && (
+              <div className="flex min-h-[60vh] items-center justify-center">
+                <div className="h-8 w-8 animate-spin rounded-full border-2 border-muted border-t-foreground" />
+              </div>
+            )}
           </motion.div>
         </AnimatePresence>
       </div>
-      {step === 5 && !trialUsed && (
-        <StepTrial
-          onTrial={() => handleFinish('free', { appTrial: true })}
-          onSkip={() => handleFinish('free')}
-          onPlans={() => setStep(6)}
-        />
-      )}
-      <WelcomeToProAnimation
-        tier={celebrateTier}
-        onClose={() => { setCelebrateTier(null); navigate('/home', { replace: true }); }}
-      />
     </div>
   );
 }

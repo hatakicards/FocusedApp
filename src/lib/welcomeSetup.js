@@ -10,6 +10,8 @@ export function setupToSettings(setup, current = {}) {
   const patch = {};
   if (setup.profile && (!current.profile_type || current.profile_type === 'base')) patch.profile_type = setup.profile;
   if (setup.gym && setup.gym !== '0') patch.gym_enabled = true;
+  // 1.5.1: il benvenuto corto non chiede piu' quante volte ti alleni: chi sceglie Sport ha gia' il Gym attivo.
+  if (setup.profile === 'atleta') patch.gym_enabled = true;
 
   // Focusy le legge nella sua memoria (in italiano, come il resto del suo prompt).
   const notes = [];

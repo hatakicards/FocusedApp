@@ -306,8 +306,8 @@ export function useDailyReminder(settings, dayEntries) {
   const time = settings?.reminder_time;
   const ready = !!settings && dayEntries !== undefined;
   const todayKey = format(new Date(), 'yyyy-MM-dd');
-  // Il promemoria chiede "com'e' andata oggi?": salta solo se la giornata e' gia' valutata, non appena
-  // si vota una singola abitudine.
+  // Il promemoria invita a votare le attivita' di oggi. Dalla 1.6 day_rating e' la media dei voti
+  // di oggi (lib/todayAverage.js): basta un voto a un'attivita' e quello di stasera salta.
   const ratedToday = (dayEntries || []).some((d) => d.date === todayKey && d.day_rating);
 
   const [saveTick, setSaveTick] = useState(0);
@@ -317,8 +317,8 @@ export function useDailyReminder(settings, dayEntries) {
     return () => window.removeEventListener('focused-reminder-saved', bump);
   }, []);
 
-  // A fine giornata, all'orario scelto (di default le 21): "Ei Marco, com'e' andato oggi?".
-  // Se oggi hai gia' valutato la giornata, quella di stasera salta.
+  // A fine giornata, all'orario scelto (di default le 21): "Ei Marco" + invito a votare le attivita'.
+  // Se oggi hai gia' votato almeno un'attivita', quella di stasera salta.
   useEffect(() => {
     if (!ready) return;
     syncDailyReminder({ enabled, time, ratedToday, title, body });

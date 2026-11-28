@@ -353,7 +353,7 @@ export default function Profilo() {
                 <span className="text-sm">{t('cat_' + cat.id + '_short')}</span>
                 <div className="flex items-center gap-2">
                   <span className="text-xs text-muted-foreground">{rank.rank ? t('rank_' + rank.rank.id) : t('nessun_rank')}</span>
-                  <RankBadge rankId={rank.rank?.id} size="sm" showName={false} />
+                  <RankBadge rankId={rank.rank?.id} categoryId={cat.id} size="sm" showName={false} />
                 </div>
               </div>
             );

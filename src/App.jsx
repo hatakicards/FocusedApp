@@ -14,6 +14,7 @@ import Agenda from '@/pages/Agenda';
 import FocusTime from '@/pages/FocusTime';
 import Focusy from '@/pages/Focusy';
 import Profilo from '@/pages/Profilo';
+import HeroCard from '@/pages/HeroCard';
 import AutoActivityDetail from '@/pages/AutoActivityDetail';
 import GymTracker from '@/pages/GymTracker';
 import RemoveAdsSuccess from '@/pages/RemoveAdsSuccess';
@@ -88,6 +89,7 @@ const AuthenticatedApp = () => {
         <Route path="/gym" element={<GymTracker />} />
         <Route path="/statistiche" element={<Navigate to="/obiettivi?tab=lifestats" replace />} />
         <Route path="/profilo" element={<Profilo />} />
+        <Route path="/hero" element={<HeroCard />} />
         <Route path="/remove-ads-success" element={<RemoveAdsSuccess />} />
         <Route path="/body-fuel" element={<BodyFuel />} />
         <Route path="/lezioni" element={<Lezioni />} />

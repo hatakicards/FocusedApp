@@ -2,12 +2,9 @@ import { useCallback, useEffect, useState } from 'react';
 import { Lock, Pause, Play, Square, ChevronDown } from 'lucide-react';
 import { useT } from '@/lib/i18n';
 import {
-  isNativeV2, getBlockState, pauseBlock, resumeBlock, stopBlock, getAuthorizationStatus, onNativeBlockEvent,
+  isNativeV2, getBlockState, pauseBlock, resumeBlock, stopBlock, getAuthorizationStatus, onNativeBlockEvent, FocusedScreenTime,
 } from '@/lib/nativeScreenTime';
 import { loadActiveFocus, saveActiveFocus, clearActiveFocus } from '@/lib/activeFocus';
-import { registerPlugin } from '@capacitor/core';
-
-const FocusedScreenTime = registerPlugin('FocusedScreenTime');
 const PAUSE_OPTIONS = [5, 10, 15, 30, 60];
 const clock = (iso) => new Date(iso).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
 

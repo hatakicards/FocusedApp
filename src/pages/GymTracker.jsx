@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { Moon, Dumbbell, Lock } from 'lucide-react';
 import { useUserSettings, useGymSessions, useSubscription } from '@/lib/useAppData';
 import { useI18n, useT, weekdayLongById } from '@/lib/i18n';
@@ -16,6 +17,7 @@ export default function GymTracker() {
   const { locale } = useI18n();
   const t = useT();
   const [showPremium, setShowPremium] = useState(false);
+  const navigate = useNavigate();
 
   if (!settings) {
     return (
@@ -25,12 +27,13 @@ export default function GymTracker() {
     );
   }
 
-  if (!settings.gym_enabled) {
+  if (!settings.gym_enabled && !(sessions || []).length) {
     return (
       <div className="px-5 safe-top pb-4 flex flex-col items-center justify-center min-h-[60vh] text-center">
         <Moon size={56} strokeWidth={1.5} className="text-muted-foreground mb-4" />
         <h1 className="text-xl font-bold tracking-tight mb-1">{t('gt_disattivato')}</h1>
         <p className="text-sm text-muted-foreground">{t('gt_attiva')}</p>
+        <button onClick={() => navigate('/body-fuel?tab=gym')} className="mt-4 rounded-xl bg-foreground px-5 py-2.5 text-sm font-semibold text-background">{t('gym_create_routine')}</button>
       </div>
     );
   }

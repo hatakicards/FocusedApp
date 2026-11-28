@@ -1,17 +1,15 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { useNavigate } from 'react-router-dom';
 import { useQueryClient } from '@tanstack/react-query';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Capacitor } from '@capacitor/core';
-import { Bell, HeartPulse, Hourglass, Check, Timer, ListChecks, Target } from 'lucide-react';
+import { Bell, Check, CircleHelp, ListChecks, Loader2, Repeat, Target } from 'lucide-react';
+import { Image } from '@/components/ui/image';
+import { LOGO_URL } from '@/lib/constants';
 import { getDB } from '@/lib/guestDB';
 import { useAuth } from '@/lib/AuthContext';
 import { useT } from '@/lib/i18n';
 import { useUserSettings } from '@/lib/useAppData';
-import { requestNotificationPermission } from '@/lib/dailyReminder';
-import { isSenseAvailable, enableSense } from '@/lib/healthSense';
-import { isScreenTimeSupported, getAuthorizationStatus, requestAuthorization } from '@/lib/nativeScreenTime';
+import { askPermission, isNativeApp, permissionState } from '@/lib/permissions';
 import { TUTORIALS } from '@/lib/tutorials';
 import SpotlightTour from './SpotlightTour';
 
@@ -31,13 +29,19 @@ const SUGGESTIONS = [
   { key: 'fr_s_med', category: 'mente' },
 ];
 
+// I quattro passi in cui si crea qualcosa: la barretta in alto conta questi.
+const BUILD = ['activity', 'goal', 'habit', 'task'];
+
 const shell = 'pointer-events-auto fixed inset-0 z-[90] flex flex-col bg-black text-white';
+const primary = 'w-full rounded-2xl bg-white py-3.5 text-sm font-semibold text-black transition-transform active:scale-[0.98] disabled:opacity-40';
+const chip = (on) => `rounded-xl px-3.5 py-2 text-xs font-semibold transition-colors ${on ? 'bg-white text-black' : 'border border-white/20 text-white/70'}`;
+const input = 'w-full rounded-xl border border-white/20 bg-white/5 px-4 py-3 text-sm outline-none placeholder:text-white/30 focus:border-white/50';
 
 function Card({ icon: Icon, title, text, children }) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -16 }}
-      transition={{ duration: 0.35 }}
+      transition={{ duration: 0.3 }}
       className="mx-auto flex w-full max-w-sm flex-1 flex-col justify-center px-6"
     >
       <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-white/10">
@@ -49,206 +53,121 @@ function Card({ icon: Icon, title, text, children }) {
     </motion.div>
   );
 }
-// Primo avvio dopo il login: arrivo animato, permessi spiegati uno per uno, giro
-// dell'app con i punti illuminati, poi si crea insieme la prima attivita', il primo
-// obiettivo, il primo task in agenda e si lancia il primo Focus Time.
+
+// Primo avvio dopo il login (1.6, 24/11/2026, ordine deciso dal founder):
+// 1. prima attivita' (cosa sono le attivita' e il voto da 1 a 5), 2. obiettivo, 3. piccola abitudine,
+// 4. cosa da fare, 5. "Benvenuto su Focused: se ti serve qualcosa premi il ? in alto", 6. notifiche
+// (solo nell'app, con un solo "Continua" che apre la richiesta di iOS: Apple 5.1.1(iv)).
+// Obiettivo, abitudine e cosa da fare si possono saltare. Le spiegazioni delle pagine non si aprono
+// piu' da sole: si aprono dal "?".
 export default function FirstRunFlow({ onDone, replay = false }) {
   const t = useT();
-  const navigate = useNavigate();
   const qc = useQueryClient();
   const { user } = useAuth();
   const { data: settings } = useUserSettings();
-  const [perms, setPerms] = useState(null); // elenco permessi da chiedere su questo dispositivo
-  const [stage, setStage] = useState(replay ? 'tour' : 'arrival');
-  const [permIdx, setPermIdx] = useState(0);
+  const [stage, setStage] = useState(replay ? 'tour' : 'activity');
   const [busy, setBusy] = useState(false);
+  const [askNotif, setAskNotif] = useState(false);
 
-  // activity
   const [actName, setActName] = useState('');
   const [actCategory, setActCategory] = useState('custom');
   const [activity, setActivity] = useState(null);
-  // goal
   const [goalTitle, setGoalTitle] = useState('');
-  const [goalFrame, setGoalFrame] = useState('daily');
-  // task
+  const [goalFrame, setGoalFrame] = useState('weekly');
+  const [habitName, setHabitName] = useState('');
   const [taskTitle, setTaskTitle] = useState('');
   const [taskDay, setTaskDay] = useState(0);
   const [taskTime, setTaskTime] = useState('18:00');
-  // focus
-  const [focusMin, setFocusMin] = useState(10);
+  const [reminderTime, setReminderTime] = useState('21:00');
 
-  const name = (user?.full_name || '').trim().split(' ')[0];
-  const dream = (settings?.dream || '').trim();
-
-  useEffect(() => {
-    (async () => {
-      const list = ['notifications'];
-      if (await isSenseAvailable()) list.push('health');
-      if (isScreenTimeSupported() && (await getAuthorizationStatus()) !== 'unsupported') list.push('screentime');
-      // Se il benvenuto li ha gia' chiesti, qui non si ripetono.
-      let asked = false;
-      try { asked = localStorage.getItem('welcome_v2_done') === '1'; } catch { /* ignore */ }
-      setPerms(asked || replay ? [] : list);
-    })();
-  }, []);
+  // Gli ospiti si chiamano "Guest": meglio nessun nome che quello.
+  const name = user?.isGuest ? '' : (user?.full_name || '').trim().split(' ')[0];
+  const actLabel = activity?.name || actName.trim();
 
   useEffect(() => {
-    if (stage === 'perms' && perms && perms.length === 0) setStage('activity');
-  }, [stage, perms]);
+    if (settings?.reminder_time) setReminderTime(settings.reminder_time);
+  }, [settings?.reminder_time]);
 
-  // Dopo questo giro i tutorial a comparsa per pagina non servono piu'.
+  // Le notifiche si chiedono solo nell'app e solo se non sono gia' decise.
+  useEffect(() => {
+    if (replay || !isNativeApp()) return;
+    permissionState('notifications').then((st) => setAskNotif(st !== 'granted' && st !== 'denied')).catch(() => {});
+  }, [replay]);
+
   const finish = () => {
     try {
-      // 1.5: i mini-tutorial delle pagine restano: spiegano ogni pagina la prima volta che la apri.
       localStorage.removeItem(FIRST_RUN_KEY);
+      // Le spiegazioni delle pagine restano sul "?", non si aprono piu' da sole sopra l'app appena vista.
+      if (!replay) Object.keys(TUTORIALS).forEach((id) => localStorage.setItem(`tutorial_seen_${id}`, '1'));
     } catch { /* ignore */ }
     onDone?.();
   };
 
-  // Arrivo: parte da solo dopo qualche secondo, o al tocco.
-  useEffect(() => {
-    if (stage !== 'arrival') return undefined;
-    const id = setTimeout(() => setStage('perms'), 4200);
-    return () => clearTimeout(id);
-  }, [stage]);
-
-  const permMeta = {
-    notifications: { icon: Bell, title: 'fr_perm_notif_t', text: 'fr_perm_notif_d', run: requestNotificationPermission },
-    health: { icon: HeartPulse, title: 'fr_perm_health_t', text: 'fr_perm_health_d', run: enableSense },
-    screentime: { icon: Hourglass, title: 'fr_perm_st_t', text: 'fr_perm_st_d', run: async () => { if ((await getAuthorizationStatus()) !== 'authorized') await requestAuthorization(); } },
-  };
-
-  const handlePerm = async () => {
+  const run = async (fn, next) => {
     if (busy) return;
     setBusy(true);
-    // Sul browser il permesso notifiche a volte non risponde mai: non si resta bloccati qui.
-    const limit = new Promise((resolve) => setTimeout(resolve, Capacitor.isNativePlatform() ? 90000 : 4000));
-    try { await Promise.race([permMeta[perms[permIdx]].run(), limit]); } catch { /* il rifiuto non blocca il percorso */ }
+    try { await fn(); } catch (e) { console.error(e); }
     setBusy(false);
-    if (permIdx + 1 < perms.length) setPermIdx(permIdx + 1);
-    else setStage('activity');
+    setStage(next);
   };
 
-  const createActivity = async () => {
-    if (!actName.trim() || busy) return;
-    setBusy(true);
-    try {
-      const a = await getDB().Activity.create({ name: actName.trim(), category: actCategory, emoji: 'star' });
-      setActivity(a);
-      qc.invalidateQueries({ queryKey: ['activities'] });
-      setGoalTitle(`${actName.trim()} - ${t('fr_daily').toLowerCase()}`);
-    } catch (e) { console.error(e); }
-    setBusy(false);
-    // 1.5: il primo avvio finisce qui (prima seguivano obiettivo, task e Focus Time: troppi passi).
-    finish();
-  };
+  const createActivity = () => run(async () => {
+    const a = await getDB().Activity.create({ name: actName.trim(), category: actCategory, emoji: 'star' });
+    setActivity(a);
+    qc.invalidateQueries({ queryKey: ['activities'] });
+  }, 'goal');
 
-  const createGoal = async () => {
-    if (!goalTitle.trim() || busy) return;
+  const createGoal = () => run(async () => {
+    if (!activity?.id) return;
+    await getDB().Goal.create({ activity_id: activity.id, title: goalTitle.trim(), timeframe: goalFrame, difficulty: 'easy' });
+    qc.invalidateQueries({ queryKey: ['goals'] });
+  }, 'habit');
+
+  const createHabit = () => run(async () => {
+    if (!activity?.id) return;
+    await getDB().SmallHabit.create({ activity_id: activity.id, name: habitName.trim().slice(0, 120), times: [], repeat_days: null });
+    qc.invalidateQueries({ queryKey: ['smallHabits'] });
+  }, 'task');
+
+  const createTask = () => run(async () => {
+    await getDB().TaskItem.create({
+      title: taskTitle.trim(), type: 'todo', due_date: todayStr(taskDay), due_time: taskTime || undefined, status: 'active',
+      ...(activity?.id ? { linked_activity_id: activity.id } : {}),
+    });
+    qc.invalidateQueries({ queryKey: ['tasks'] });
+  }, 'welcome');
+
+  const afterWelcome = () => (askNotif ? setStage('notif') : finish());
+
+  const enableNotifications = async () => {
+    if (busy) return;
     setBusy(true);
     try {
-      if (activity?.id) {
-        await getDB().Goal.create({ activity_id: activity.id, title: goalTitle.trim(), timeframe: goalFrame, difficulty: 'easy' });
-        qc.invalidateQueries({ queryKey: ['goals'] });
+      const st = await askPermission('notifications');
+      if (settings?.id) {
+        await getDB().UserSettings.update(settings.id, { reminder_time: reminderTime, reminder_enabled: st === 'granted' || !!settings.reminder_enabled });
+        qc.invalidateQueries({ queryKey: ['userSettings'] });
       }
     } catch (e) { console.error(e); }
     setBusy(false);
-    setStage('task');
-  };
-
-  const createTask = async () => {
-    if (!taskTitle.trim() || busy) return;
-    setBusy(true);
-    try {
-      await getDB().TaskItem.create({
-        title: taskTitle.trim(), type: 'todo', due_date: todayStr(taskDay), due_time: taskTime || undefined, status: 'active',
-      });
-      qc.invalidateQueries({ queryKey: ['tasks'] });
-    } catch (e) { console.error(e); }
-    setBusy(false);
-    setStage('focus');
-  };
-
-  const startFocus = () => {
     finish();
-    navigate('/focus', { state: { autoStartMinutes: focusMin } });
   };
 
-  const steps = useMemo(() => ['arrival', 'perms', 'tour', 'activity', 'goal', 'task', 'focus'], []);
-  const guidedIdx = steps.indexOf(stage) - 2; // 0 = tour
-  const dots = false;
-
-  const primary = 'w-full rounded-2xl bg-white py-3.5 text-sm font-semibold text-black transition-transform active:scale-[0.98] disabled:opacity-40';
-  const chip = (on) => `rounded-xl px-3.5 py-2 text-xs font-semibold transition-colors ${on ? 'bg-white text-black' : 'border border-white/20 text-white/70'}`;
-  const input = 'w-full rounded-xl border border-white/20 bg-white/5 px-4 py-3 text-sm outline-none placeholder:text-white/30 focus:border-white/50';
+  const skip = (next) => (
+    <button onClick={() => setStage(next)} disabled={busy} className="mt-3 w-full py-2 text-xs text-white/40">{t('fr_skip')}</button>
+  );
+  const saveBtn = (onClick, disabled) => (
+    <button onClick={onClick} disabled={disabled || busy} className={primary}>
+      {busy ? <Loader2 size={16} className="mx-auto animate-spin" /> : t('fr_continue')}
+    </button>
+  );
 
   let body = null;
-
-  if (stage === 'arrival') {
-    body = (
-      <motion.button
-        key="arrival" onClick={() => setStage('perms')}
-        className="relative flex flex-1 flex-col items-center justify-center overflow-hidden px-8 text-center"
-        initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
-      >
-        {[0, 1, 2].map((i) => (
-          <motion.span
-            key={i}
-            className="absolute h-56 w-56 rounded-full border border-white/20"
-            initial={{ scale: 0.4, opacity: 0.7 }}
-            animate={{ scale: 3.2, opacity: 0 }}
-            transition={{ duration: 3, delay: 0.4 + i * 0.7, repeat: Infinity, ease: 'easeOut' }}
-          />
-        ))}
-        <motion.img
-          src="/images/logo_senza_sfondo_x_video.png" alt=""
-          className="relative h-28 w-28 object-contain"
-          initial={{ scale: 0.3, opacity: 0, rotate: -12 }} animate={{ scale: 1, opacity: 1, rotate: 0 }}
-          transition={{ type: 'spring', stiffness: 120, damping: 12, delay: 0.1 }}
-        />
-        <motion.h1
-          className="relative mt-8 text-3xl font-bold tracking-tight"
-          initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.9, duration: 0.6 }}
-        >
-          {name ? t('fr_hello').replace('{name}', name) : t('fr_hello_anon')}
-        </motion.h1>
-        {dream && (
-          <motion.div
-            className="relative mt-6 max-w-xs"
-            initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.8, duration: 0.8 }}
-          >
-            <p className="mb-1 text-[11px] font-semibold uppercase tracking-widest text-white/40">{t('fr_dream_line')}</p>
-            <p className="text-lg font-medium leading-snug">{'“'}{dream}{'”'}</p>
-          </motion.div>
-        )}
-        <motion.p
-          className="absolute bottom-12 text-xs text-white/40"
-          initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 2.8 }}
-        >
-          {t('fr_tap')}
-        </motion.p>
-      </motion.button>
-    );
-  } else if (stage === 'perms') {
-    // Lista vuota = il benvenuto ha gia' chiesto tutto: si passa al giro (vedi l'effetto sopra).
-    if (!perms || perms.length === 0) {
-      body = <div key="perms-wait" className="flex-1" />;
-    } else {
-      const meta = permMeta[perms[permIdx]];
-      body = (
-        <Card key={`perm-${permIdx}`} icon={meta.icon} title={t(meta.title)} text={t(meta.text)}>
-          <p className="mb-3 text-[11px] font-semibold uppercase tracking-wider text-white/40">
-            {t('fr_step_of').replace('{a}', String(permIdx + 1)).replace('{b}', String(perms.length))}
-          </p>
-          <button onClick={handlePerm} disabled={busy} className={primary}>{t('fr_continue')}</button>
-        </Card>
-      );
-    }
-  } else if (stage === 'tour') {
+  if (stage === 'tour') {
     body = <SpotlightTour key="tour" onDone={() => setStage('activity')} />;
   } else if (stage === 'activity') {
     body = (
-      <Card key={stage} icon={ListChecks} title={t('fr_act_t')} text={t('fr_act_d')}>
+      <Card key={stage} icon={ListChecks} title={t('fr_act_t')} text={t('fr2_act_d')}>
         <div className="mb-3 flex flex-wrap gap-2">
           {SUGGESTIONS.map((s) => (
             <button key={s.key} onClick={() => { setActName(t(s.key)); setActCategory(s.category); }} className={chip(actName === t(s.key))}>
@@ -257,43 +176,96 @@ export default function FirstRunFlow({ onDone, replay = false }) {
           ))}
         </div>
         <input value={actName} onChange={(e) => { setActName(e.target.value); setActCategory('custom'); }} placeholder={t('fr_act_ph')} className={`${input} mb-4`} />
-        <button onClick={createActivity} disabled={!actName.trim() || busy} className={primary}>{busy ? t('fr_saving') : t('fr_continue')}</button>
+        {saveBtn(createActivity, !actName.trim())}
       </Card>
     );
   } else if (stage === 'goal') {
     body = (
-      <Card key={stage} icon={Target} title={t('fr_goal_t')} text={t('fr_goal_d')}>
-        <input value={goalTitle} onChange={(e) => setGoalTitle(e.target.value)} placeholder={t('fr_goal_ph')} className={`${input} mb-3`} />
+      <Card key={stage} icon={Target} title={t('fr2_goal_t')} text={t('fr2_goal_d').replace('{act}', actLabel)}>
+        <input value={goalTitle} onChange={(e) => setGoalTitle(e.target.value)} placeholder={t('fr2_goal_ph')} className={`${input} mb-3`} />
         <div className="mb-4 flex gap-2">
           <button onClick={() => setGoalFrame('daily')} className={chip(goalFrame === 'daily')}>{t('fr_daily')}</button>
           <button onClick={() => setGoalFrame('weekly')} className={chip(goalFrame === 'weekly')}>{t('fr_weekly')}</button>
         </div>
-        <button onClick={createGoal} disabled={!goalTitle.trim() || busy} className={primary}>{busy ? t('fr_saving') : t('fr_continue')}</button>
+        {saveBtn(createGoal, !goalTitle.trim())}
+        {skip('habit')}
+      </Card>
+    );
+  } else if (stage === 'habit') {
+    body = (
+      <Card key={stage} icon={Repeat} title={t('fr2_habit_t')} text={t('fr2_habit_d').replace('{act}', actLabel)}>
+        <input value={habitName} onChange={(e) => setHabitName(e.target.value)} placeholder={t('fr2_habit_ph')} className={`${input} mb-4`} />
+        {saveBtn(createHabit, !habitName.trim())}
+        {skip('task')}
       </Card>
     );
   } else if (stage === 'task') {
     body = (
-      <Card key={stage} icon={Check} title={t('fr_task_t')} text={t('fr_task_d')}>
+      <Card key={stage} icon={Check} title={t('fr2_task_t')} text={t('fr2_task_d')}>
         <input value={taskTitle} onChange={(e) => setTaskTitle(e.target.value)} placeholder={t('fr_task_ph')} className={`${input} mb-3`} />
-        <div className="mb-3 flex items-center gap-2">
+        <div className="mb-4 flex items-center gap-2">
           <button onClick={() => setTaskDay(0)} className={chip(taskDay === 0)}>{t('fr_today')}</button>
           <button onClick={() => setTaskDay(1)} className={chip(taskDay === 1)}>{t('fr_tomorrow')}</button>
           <span className="ml-2 text-xs text-white/50">{t('fr_at')}</span>
           <input type="time" value={taskTime} onChange={(e) => setTaskTime(e.target.value)} className="rounded-xl border border-white/20 bg-white/5 px-3 py-2 text-xs [color-scheme:dark]" />
         </div>
-        <button onClick={createTask} disabled={!taskTitle.trim() || busy} className={`${primary} mt-1`}>{busy ? t('fr_saving') : t('fr_continue')}</button>
+        {saveBtn(createTask, !taskTitle.trim())}
+        {skip('welcome')}
       </Card>
     );
-  } else if (stage === 'focus') {
+  } else if (stage === 'welcome') {
     body = (
-      <Card key={stage} icon={Timer} title={t('fr_focus_t')} text={t('fr_focus_d')}>
-        <div className="mb-4 flex gap-2">
-          {[10, 25, 45].map((m) => (
-            <button key={m} onClick={() => setFocusMin(m)} className={chip(focusMin === m)}>{m} {t('fr_min')}</button>
-          ))}
+      <motion.div
+        key="welcome"
+        initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -16 }}
+        transition={{ duration: 0.35 }}
+        className="mx-auto flex w-full max-w-sm flex-1 flex-col px-6 pb-10"
+      >
+        <div className="flex flex-1 flex-col items-center justify-center text-center">
+          <motion.div
+            initial={{ scale: 0.6, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}
+            transition={{ type: 'spring', stiffness: 140, damping: 14 }}
+            className="mb-8 h-24 w-24"
+          >
+            <Image src={LOGO_URL} alt="" fittingType="fit" className="h-full w-full object-contain" />
+          </motion.div>
+          <h2 className="text-3xl font-bold tracking-tight">
+            {name ? t('fr2_welcome_t_name').replace('{name}', name) : t('fr2_welcome_t')}
+          </h2>
+          <div className="mt-8 flex items-center gap-3 rounded-2xl border border-white/15 bg-white/5 p-4 text-left">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/30">
+              <CircleHelp size={20} strokeWidth={1.7} />
+            </span>
+            <p className="text-sm leading-snug text-white/70">{t('fr2_welcome_d')}</p>
+          </div>
         </div>
-        <button onClick={startFocus} className={primary}>{t('fr_focus_go')}</button>
-        <button onClick={finish} className="mt-3 w-full py-2 text-xs text-white/40">{t('fr_skip')}</button>
+        <button onClick={afterWelcome} className={primary}>{t(askNotif ? 'fr_continue' : 'fr2_start')}</button>
+      </motion.div>
+    );
+  } else if (stage === 'notif') {
+    body = (
+      <Card key={stage} icon={Bell} title={t('fr2_notif_t')} text={t('fr2_notif_d')}>
+        {/* Come apparira' la notifica sul telefono */}
+        <div className="mb-4 flex items-start gap-3 rounded-[22px] border border-white/10 bg-white/[0.12] p-3.5">
+          <span className="h-9 w-9 shrink-0 overflow-hidden rounded-[9px] bg-black">
+            <Image src={LOGO_URL} alt="" fittingType="fit" className="h-full w-full object-contain" />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="flex items-baseline justify-between gap-2">
+              <span className="truncate text-[13px] font-semibold">{name ? t('notif_evening_title').replace('{name}', name) : t('notif_evening_title_anon')}</span>
+              <span className="shrink-0 text-[11px] text-white/45">{reminderTime}</span>
+            </span>
+            <span className="mt-0.5 block text-[13px] leading-snug text-white/80">{t('notif_evening_body')}</span>
+          </span>
+        </div>
+        <label className="mb-6 flex items-center justify-between rounded-2xl border border-white/15 bg-white/5 px-4 py-3">
+          <span className="text-sm font-semibold">{t('wl_nt_time')}</span>
+          <input type="time" value={reminderTime} onChange={(e) => e.target.value && setReminderTime(e.target.value)} className="bg-transparent text-base font-semibold outline-none [color-scheme:dark]" />
+        </label>
+        {/* Apple 5.1.1(iv): un solo "Continua" che porta sempre alla richiesta di iOS; qualunque risposta chiude. */}
+        <button onClick={enableNotifications} disabled={busy} className={primary}>
+          {busy ? <Loader2 size={16} className="mx-auto animate-spin" /> : t('fr_continue')}
+        </button>
       </Card>
     );
   }
@@ -301,16 +273,14 @@ export default function FirstRunFlow({ onDone, replay = false }) {
   // Durante il giro l'app sotto deve restare visibile: niente fondo nero.
   if (stage === 'tour') return createPortal(<div className="pointer-events-auto fixed inset-0 z-[90]">{body}</div>, document.body);
 
+  const buildIdx = BUILD.indexOf(stage);
   return createPortal(
     <div className={shell}>
-      {dots && (
-        <div className="flex items-center justify-between px-6 safe-top pb-2">
-          <div className="flex gap-1.5">
-            {[0, 1, 2, 3].map((i) => (
-              <span key={i} className={`h-1 rounded-full transition-all ${i <= guidedIdx - 1 ? 'w-6 bg-white' : 'w-3 bg-white/20'}`} />
-            ))}
-          </div>
-          <button onClick={finish} className="text-xs text-white/40">{t('fr_skip')}</button>
+      {buildIdx >= 0 && (
+        <div className="mx-auto flex w-full max-w-sm gap-1.5 px-6 pt-[calc(env(safe-area-inset-top)+1rem)]">
+          {BUILD.map((s, i) => (
+            <span key={s} className={`h-1 flex-1 rounded-full transition-colors ${i <= buildIdx ? 'bg-white' : 'bg-white/20'}`} />
+          ))}
         </div>
       )}
       <AnimatePresence mode="wait">{body}</AnimatePresence>

@@ -56,7 +56,7 @@ export default function ObiettiviDesktop() {
                 onClick={() => setSelectedCat(cat.id)}
                 className="aspect-square rounded-3xl border border-border bg-card p-4 flex flex-col items-center justify-center gap-3 hover:border-foreground/30 transition-colors active:scale-[0.98] transition-transform"
               >
-                <RankBadge rankId={rankInfo.rank?.id} size="lg" showName={false} />
+                <RankBadge rankId={rankInfo.rank?.id} categoryId={cat.id} size="lg" showName={false} />
                 <div className="text-center">
                   <p className="text-sm font-semibold">{t('cat_' + cat.id)}</p>
                   <p className="text-xs text-muted-foreground mt-0.5">

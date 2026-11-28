@@ -127,17 +127,20 @@ export default function TimeGrid({ days, getEvents, onSlotClick, onEventClick, o
               style={{ backgroundImage: `repeating-linear-gradient(to bottom, transparent 0, transparent ${HOUR_H - 1}px, hsl(var(--border) / 0.45) ${HOUR_H - 1}px, hsl(var(--border) / 0.45) ${HOUR_H}px)` }}
             >
               {c.lanes.map((p) => {
-                const top = ((p.s - FIRST_HOUR * 60) / 60) * HOUR_H;
-                const height = Math.max(((p.e - p.s) / 60) * HOUR_H - 2, 18);
+                // A-055: i blocchi brevi (Small Habits da 15 min) sono alti almeno 22 px e centrati, cosi' il
+                // titolo non si taglia; e un blocco a fine giornata (23:50) resta dentro la griglia.
+                const height = Math.max(((p.e - p.s) / 60) * HOUR_H - 2, 22);
+                const top = Math.min(((p.s - FIRST_HOUR * 60) / 60) * HOUR_H, HOURS.length * HOUR_H - height - 1);
+                const short = height < 30;
                 const w = 100 / p.lanes;
                 return (
                   <button
                     key={p.ev.id}
                     onClick={(e) => { e.stopPropagation(); onEventClick?.(p.ev); }}
-                    className={`absolute overflow-hidden rounded-lg border-l-[3px] px-1.5 py-1 text-left text-[10px] font-semibold leading-tight ${EVENT_SOFT[p.ev.kind] || EVENT_SOFT.task} ${p.ev.done ? 'opacity-50' : ''}`}
+                    className={`absolute overflow-hidden rounded-lg border-l-[3px] px-1.5 ${short ? 'flex items-center py-0' : 'py-1'} text-left text-[10px] font-semibold leading-tight ${EVENT_SOFT[p.ev.kind] || EVENT_SOFT.task} ${p.ev.done ? 'opacity-50' : ''}`}
                     style={{ top, height, left: `calc(${p.lane * w}% + 1px)`, width: `calc(${w}% - 2px)` }}
                   >
-                    <span className={`flex items-center gap-0.5 ${p.ev.done ? 'line-through' : ''}`}>
+                    <span className={`flex min-w-0 items-center gap-0.5 ${p.ev.done ? 'line-through' : ''}`}>
                       {p.ev.locked && <Lock size={9} className="shrink-0" />}
                       <span className="truncate">{p.ev.title}</span>
                     </span>

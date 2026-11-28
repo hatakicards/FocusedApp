@@ -5,6 +5,7 @@ import { X, Check } from 'lucide-react';
 import { useT } from '@/lib/i18n';
 import { SHINE_RANKS } from '@/lib/constants';
 import RankShine from '@/components/RankShine';
+import { statueImage } from '@/lib/v16Images';
 
 // Spessore della moneta CSS: copie scurite dell'immagine una dietro l'altra lungo l'asse Z.
 const EDGE_LAYERS = 10;
@@ -168,6 +169,7 @@ async function loadModelScene(rankId, canvas) {
 
 // Medaglione del rank a tutto schermo: fermo finche' non lo tocchi, poi lo giri col dito a destra/sinistra
 // e su/giu' (ognuna tra -90 e +90 gradi). Usa il modello 3D se c'e', altrimenti l'immagine come moneta.
+// Dalla 1.6, se c'e' la statuetta dell'area (public/images/v16) mostra quella, grande e ferma.
 export default function RankMedallion({ categoryId, rankInfo, onClose }) {
   const t = useT();
   const coinRef = useRef(null);
@@ -178,9 +180,23 @@ export default function RankMedallion({ categoryId, rankInfo, onClose }) {
   const closeRef = useRef(onClose);
   closeRef.current = onClose;
   const rank = rankInfo?.rank;
+  const statue = rank && categoryId ? statueImage(categoryId, rank.id) : null;
+  // null = in verifica, true = c'e' la statuetta, false = medaglione di prima.
+  const [statueOk, setStatueOk] = useState(statue ? null : false);
 
   useEffect(() => {
-    if (!rank) return undefined;
+    if (!statue) { setStatueOk(false); return undefined; }
+    let cancelled = false;
+    setStatueOk(null);
+    const img = new Image();
+    img.onload = () => { if (!cancelled) setStatueOk(true); };
+    img.onerror = () => { if (!cancelled) setStatueOk(false); };
+    img.src = statue;
+    return () => { cancelled = true; };
+  }, [statue]);
+
+  useEffect(() => {
+    if (!rank || statueOk !== false) return undefined;
     let cancelled = false;
     loadModelScene(rank.id, canvasRef.current)
       .then((s) => {
@@ -198,7 +214,7 @@ export default function RankMedallion({ categoryId, rankInfo, onClose }) {
       sceneRef.current?.dispose();
       sceneRef.current = null;
     };
-  }, [rank?.id]);
+  }, [rank?.id, statueOk]);
 
   useEffect(() => {
     let raf;
@@ -266,6 +282,26 @@ export default function RankMedallion({ categoryId, rankInfo, onClose }) {
 
       <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.3em] text-white/50">{t('cat_' + categoryId)}</p>
 
+      {statueOk !== false ? (
+        <motion.div
+          initial={{ scale: 0.6, opacity: 0 }}
+          animate={{ scale: 1, opacity: 1 }}
+          transition={{ type: 'spring', stiffness: 160, damping: 18 }}
+          className="relative h-[min(80vw,360px)] w-[min(80vw,360px)] select-none"
+          onClick={(e) => e.stopPropagation()}
+        >
+          {statueOk && (
+            <motion.img
+              src={statue}
+              alt={t('rank_' + rank.id)}
+              draggable={false}
+              animate={{ y: [0, -6, 0] }}
+              transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
+              className="h-full w-full object-contain"
+            />
+          )}
+        </motion.div>
+      ) : (
       <motion.div
         initial={{ scale: 0.6, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
@@ -296,8 +332,9 @@ export default function RankMedallion({ categoryId, rankInfo, onClose }) {
           </div>
         )}
       </motion.div>
+      )}
 
-      <p className="mt-3 text-[11px] text-white/35">{t('rank_drag_hint')}</p>
+      {statueOk === false && <p className="mt-3 text-[11px] text-white/35">{t('rank_drag_hint')}</p>}
 
       <h2 className="mt-5 text-4xl font-bold tracking-tight text-white">{t('rank_' + rank.id)}</h2>
 

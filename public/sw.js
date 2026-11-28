@@ -1,4 +1,4 @@
-const CACHE_NAME = 'focused-v2';
+const CACHE_NAME = 'focused-v3';
 const APP_SHELL = ['/', '/index.html', '/manifest.json'];
 
 self.addEventListener('install', (event) => {
@@ -45,8 +45,14 @@ self.addEventListener('fetch', (event) => {
       caches.match(request).then((cached) =>
         cached ||
         fetch(request).then((response) => {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          // Mai salvare in cache errori o la pagina HTML che il server manda al posto di un
+          // file che non esiste (fallback della SPA): resterebbe li' per sempre al posto
+          // dell'immagine o dello script vero.
+          const type = response.headers.get('content-type') || '';
+          if (response.ok && !type.includes('text/html')) {
+            const copy = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          }
           return response;
         })
       )

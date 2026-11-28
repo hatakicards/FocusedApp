@@ -115,7 +115,7 @@ function ObiettiviRankingInner() {
                         onClick={() => setMedallion({ categoryId: cat.id, rankInfo })}
                         className="titanium-tile flex aspect-square flex-col items-center justify-center gap-2 rounded-3xl border border-border/70 p-2 text-center transition-transform active:scale-95"
                       >
-                        <RankBadge rankId={rankInfo.rank?.id} size="lg" showName={false} />
+                        <RankBadge rankId={rankInfo.rank?.id} categoryId={cat.id} size="lg" showName={false} />
                         <p className="line-clamp-2 w-full text-[10px] font-semibold leading-tight">{t('cat_' + cat.id)}</p>
                       </button>
                     );
