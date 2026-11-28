@@ -7,7 +7,7 @@ import { useAuth } from '@/lib/AuthContext';
 import { todayISO } from '@/lib/productivity';
 import { useT, useI18n } from '@/lib/i18n';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter } from '@/components/ui/dialog';
-import { computeFoodLogTotals, computeCalorieRating, getFoodById } from '@/lib/foodDatabase';
+import { computeFoodLogTotals, computeCalorieRating, resolveLogItem } from '@/lib/foodDatabase';
 import FoodTracker from '@/components/bodyfuel/FoodTracker';
 import MacroChartDialog from '@/components/bodyfuel/MacroChartDialog';
 import CalorieCalculator from '@/components/bodyfuel/CalorieCalculator';
@@ -192,9 +192,9 @@ function BodyFuelInner() {
     }
   };
 
-  const handleAddFood = async (foodId, grams) => {
-    const newItem = { food_id: foodId, grams, _id: `f-${Date.now()}-${Math.random().toString(36).slice(2, 8)}` };
-    const newFoodLog = [...foodLogRef.current, newItem];
+  // Riceve voci gia' pronte (src/lib/foodCatalog.js makeLogItem): una dalla ricerca, piu' d'una dalla foto.
+  const handleAddFood = async (items) => {
+    const newFoodLog = [...foodLogRef.current, ...items];
     foodLogRef.current = newFoodLog;
     setFoodLog(newFoodLog);
     await saveFoodLog(newFoodLog);
@@ -303,8 +303,8 @@ function BodyFuelInner() {
     }
   };
 
-  const handleEditAddFood = (foodId, grams) => {
-    const newLog = [...(editEntry.food_log || []), { food_id: foodId, grams }];
+  const handleEditAddFood = (items) => {
+    const newLog = [...(editEntry.food_log || []), ...items];
     setEditEntry({ ...editEntry, food_log: newLog });
   };
   const handleEditRemoveFood = (index) => {
@@ -632,7 +632,7 @@ function BodyFuelInner() {
                 {e.food_log && e.food_log.length > 0 && (
                   <div className="mt-1.5 flex flex-wrap gap-1">
                     {e.food_log.map((item, i) => {
-                      const food = getFoodById(item.food_id, customFoods);
+                      const food = resolveLogItem(item, customFoods);
                       if (!food) return null;
                       return (
                         <span key={i} className="text-[10px] rounded-md bg-muted px-1.5 py-0.5 text-muted-foreground">

@@ -9,6 +9,7 @@ export const FOOD_CATEGORIES = [
   { id: 'sfizi', labelKey: 'cat_sfizi', emoji: '🍔' },
   { id: 'bevande', labelKey: 'cat_bevande', emoji: '🥤' },
   { id: 'colazione', labelKey: 'cat_colazione', emoji: '🥐' },
+  { id: 'piatti', labelKey: 'cat_piatti', emoji: '🍝' },
   { id: 'personal', labelKey: 'cat_personal', emoji: '⭐' },
 ];
 
@@ -95,12 +96,29 @@ export const FOODS = [
   { id: 'cereali_zuccherati', category: 'colazione', name: 'Cereali zuccherati/cioccolatosi', kcal: 425, protein: 7, carbs: 72.5, lipids: 11.5 },
 ];
 
+// Un alimento del registro puo' portarsi dietro nome e valori per 100 g (foto, catalogo CIQUAL):
+// cosi' i totali tornano anche se il catalogo grande non e' ancora caricato.
+const SNAPSHOT_KEYS = ['kcal', 'protein', 'carbs', 'lipids'];
+function snapshotOf(item) {
+  if (!item || typeof item !== 'object' || !item.name) return undefined;
+  if (!SNAPSHOT_KEYS.every((k) => Number.isFinite(Number(item[k])))) return undefined;
+  return {
+    id: item.food_id, name: item.name, category: item.category || 'catalog',
+    kcal: Number(item.kcal), protein: Number(item.protein), carbs: Number(item.carbs), lipids: Number(item.lipids),
+  };
+}
+
 export function getFoodById(id, customFoods = []) {
   const staticFood = FOODS.find((f) => f.id === id);
   if (staticFood) return staticFood;
   const custom = (customFoods || []).find((f) => f.id === id);
   if (custom) return { ...custom, category: 'personal' };
   return undefined;
+}
+
+// Alimento di una voce del registro: lista fissa, cibi personali o i valori salvati nella voce.
+export function resolveLogItem(item, customFoods = []) {
+  return getFoodById(item?.food_id, customFoods) || snapshotOf(item);
 }
 
 export function getFoodsByCategory(categoryId, customFoods = []) {
@@ -110,8 +128,7 @@ export function getFoodsByCategory(categoryId, customFoods = []) {
   return FOODS.filter((f) => f.category === categoryId);
 }
 
-export function computeFoodMacros(foodId, grams, customFoods = []) {
-  const food = getFoodById(foodId, customFoods);
+function macrosFor(food, grams) {
   if (!food) return { kcal: 0, protein: 0, carbs: 0, lipids: 0 };
   const factor = grams / 100;
   return {
@@ -122,10 +139,18 @@ export function computeFoodMacros(foodId, grams, customFoods = []) {
   };
 }
 
+// Accetta un id (come prima) oppure una voce intera del registro.
+export function computeFoodMacros(foodIdOrItem, grams, customFoods = []) {
+  const food = typeof foodIdOrItem === 'object' && foodIdOrItem !== null
+    ? resolveLogItem(foodIdOrItem, customFoods)
+    : getFoodById(foodIdOrItem, customFoods);
+  return macrosFor(food, grams);
+}
+
 export function computeFoodLogTotals(foodLog, customFoods = []) {
   return (foodLog || []).reduce(
     (acc, item) => {
-      const macros = computeFoodMacros(item.food_id, item.grams, customFoods);
+      const macros = macrosFor(resolveLogItem(item, customFoods), item.grams);
       return {
         kcal: acc.kcal + macros.kcal,
         protein: Math.round((acc.protein + macros.protein) * 10) / 10,

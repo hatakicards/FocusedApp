@@ -1,0 +1,2909 @@
+1|Insalata di tonno e verdure, in scatola
+2|Insalata di carne o pesce, in scatola
+3|Funghi marinati alla greca, confezionati
+4|Insalata di patate, fatta in casa
+5|Tabulè, confezionato
+6|Insalata di patate alla piemontese, confezionata
+7|Insalata di riso, in scatola
+8|Insalata di pasta vegetariana
+9|Insalata di verdure, senza condimento (media)
+10|Insalata di pasta con verdure, carne o pesce, confezionata
+11|Insalata russa, confezionata
+12|Insalata Caesar (insalata, pollo, crostini, salsa), confezionata
+13|Insalata veg di bulgur o quinoa con verdure, confezionata
+14|Carote grattugiate con salsa, confezionate
+15|Insalata di barbabietole con salsa, confezionata
+16|Coleslaw (insalata di cavolo) con salsa, confezionata
+17|Insalata di cetrioli con salsa al formaggio fresco, confezionata
+18|Insalata di lenticchie con salsiccia affumicata, confezionata
+19|Insalata greca con salsa, confezionata
+20|Insalata di riso nizzarda con salsa, confezionata
+21|Tabulè con pollo, confezionato
+22|Zuppa di lenticchie, pronta da scaldare
+23|Zuppa di pollo e verdure, pronta da scaldare
+24|Minestra di verdure miste, pronta da scaldare
+25|Zuppa di pesce o crostacei, pronta da scaldare
+26|Minestra di verdure miste, liofilizzata ricostituita
+27|Vellutata di porri e patate, pronta da scaldare
+28|Brodo di pollo con vermicelli, pronto da scaldare
+29|Brodo di carne e verdure, da dado o granulare
+30|Zuppa di cipolle, pronta da scaldare
+31|Vellutata di funghi, pronta da scaldare
+32|Vellutata di carote, pronta da scaldare
+33|Vellutata di pomodoro, pronta da scaldare
+34|Zuppa chorba frik con carne
+35|Minestrone, pronto da scaldare
+36|Zuppa al pistou (basilico, aglio, olio), liofilizzata ricostituita
+37|Zuppa di pesce o crostacei, liofilizzata ricostituita
+38|Zuppa asiatica con noodles, liofilizzata ricostituita
+39|Zuppa marocchina, liofilizzata ricostituita
+40|Vellutata di porri e patate, liofilizzata ricostituita
+41|Zuppa di pollo e verdure, liofilizzata ricostituita
+42|Brodo di manzo, da dado o granulare
+43|Vellutata di asparagi, liofilizzata ricostituita
+44|Zuppa di pomodoro e vermicelli, pronta da scaldare
+45|Zuppa di cereali e verdure, liofilizzata ricostituita
+46|Vellutata di pomodoro, liofilizzata ricostituita
+47|Vellutata di funghi, liofilizzata ricostituita
+48|Zuppa di cipolle, liofilizzata ricostituita
+49|Vellutata di zucca, pronta da scaldare
+50|Brodo di pollo, da dado o granulare
+51|Brodo vegetale, da dado o granulare
+52|Zuppa di pomodoro e vermicelli, liofilizzata ricostituita
+53|Brodo di pollo con vermicelli, liofilizzato ricostituito
+54|Zuppa al pistou (basilico, aglio, olio), pronta da scaldare
+55|Vellutata di zucca, liofilizzata ricostituita
+56|Zuppa asiatica con noodles, pronta da scaldare
+57|Minestrone, liofilizzato ricostituito
+58|Vellutata di crescione, liofilizzata ricostituita
+59|Vellutata di crescione, pronta da scaldare
+60|Zuppa di verdure con formaggio, pronta da scaldare
+61|Zuppa di verdure verdi, pronta da scaldare
+62|Zuppa di verdure verdi, liofilizzata ricostituita
+63|Zuppa di piselli secchi, pronta da scaldare
+64|Gazpacho, confezionato
+65|Vellutata di asparagi, pronta da scaldare
+66|Zuppa o minestra (media)
+67|Zuppa di miso, liofilizzata ricostituita
+68|Trippa alla Caen
+69|Trippa alla Caen, confezionata
+70|Trippa al pomodoro
+71|Spezzatino di vitello in salsa bianca
+72|Manzo alla borgognona (stufato al vino rosso)
+73|Anatra in salsa (al pepe verde, alla cacciatora...), confezionata
+74|Coniglio alla senape, confezionato
+75|Galletto al vino rosso
+76|Involtino di vitello
+77|Involtino di pollo o tacchino
+78|Carne in umido (media)
+79|Pollo al curry e latte di cocco
+80|Molokhia (stufato di manzo e iuta), fatto in casa
+81|Spalla di maiale alla senape, confezionata
+82|Lingua di manzo al Madeira, confezionata
+83|Maiale al caramello, confezionato
+84|Polpette di manzo al sugo, confezionate
+85|Involtino di vitello al forno, confezionato
+86|Carpaccio di manzo marinato
+87|Yakitori (spiedini giapponesi con salsa)
+88|Spiedino di manzo con verdure, cotto
+89|Spiedino di pollo con verdure, cotto
+90|Pasticcio di carne e pure' (shepherd's pie), confezionato
+91|Cous cous con montone
+92|Cous cous con carne o pollo, light, confezionato
+93|Patate saltate con pancetta o pollo, senza verdure, confezionate
+94|Cous cous royal (carni miste), confezionato
+95|Cous cous con pollo
+96|Cous cous con carne, confezionato
+97|Pasticcio di anatra e pure', confezionato
+98|Pasticcio di anatra e pure', confezionato, cotto
+99|Fagioli bianchi in umido, in scatola
+100|Crauti con carne (choucroute), confezionati
+101|Pancetta salata con lenticchie, confezionata
+102|Bollito di carne con verdure, confezionato
+103|Stufato di manzo con carote
+104|Salsiccia di maiale con cavolo, carote e patate
+105|Fagioli bianchi con maiale, in scatola
+106|Fagioli bianchi con anatra o oca (cassoulet), in scatola
+107|Pomodori ripieni
+108|Involtini di cavolo, confezionati
+109|Chili con carne, confezionato
+110|Moussaka
+111|Spezzatino di agnello con patate e verdure
+112|Tajine di montone
+113|Ossobuco
+114|Pollo alla basca, confezionato
+115|Tajine di pollo, confezionato
+116|Chop suey (maiale o pollo), confezionato
+117|Verdure ripiene (escluso pomodoro)
+118|Cozze alla marinara (scalogno e vino bianco)
+119|Cozze ripiene (burro, prezzemolo, aglio), confezionate
+120|Pesce o frutti di mare gratinati, da cuocere, confezionati
+121|Pesce e gamberi gratinati, surgelati, confezionati
+122|Salmone all'acetosa, confezionato
+123|Pesce in salsa bordolese, confezionato
+124|Pesce bianco alla provenzale (salsa di pomodoro), confezionato
+125|Pesce bianco alla fiorentina (salsa di spinaci), confezionato
+126|Pesce bianco con scalogno, cozze e vino bianco, confezionato
+127|Pesce bianco alla senape, confezionato
+128|Pesce bianco ai funghi, confezionato
+129|Pesce bianco al dragoncello, confezionato
+130|Pesce bianco all'acetosa, confezionato
+131|Salmone ripieno, confezionato
+132|Spiedino di pesce
+133|Spiedino di gamberi
+134|Pesce in salsa, surgelato
+135|Pesce cotto (media)
+136|Pesce bianco senza pelle, cotto
+137|Pesce di mare bianco senza pelle, cotto
+138|Paella
+139|Cous cous di pesce
+140|Brandade di baccala' o pasticcio di pesce e pure', confezionato
+141|Sushi o maki di pesce o frutti di mare
+142|Terrina o mousse di verdure
+143|Sformato di verdure
+144|Fagioli in salsa di pomodoro, in scatola
+145|Piperade (peperoni e pomodori con cipolla e aglio), confezionata
+146|Verdure in padella senza funghi, surgelate, crude
+147|Verdure saltate all'asiatica, surgelate, crude
+148|Verdure grigliate mediterranee, surgelate, crude
+149|Verdure in padella con funghi, surgelate
+150|Ratatouille (caponata provenzale), confezionata
+151|Spinaci alla panna, confezionati
+152|Melanzane gratinate, confezionate
+153|Patate gratinate alla panna (gratin dauphinois)
+154|Indivia al prosciutto
+155|Cavolfiore gratinato, confezionato
+156|Verdure gratinate al forno
+157|Riste (melanzane, pomodori, cipolle), confezionato
+158|Rosti di verdure prefritto, surgelato
+159|Rosti di verdure prefritto, surgelato, cotto
+160|Crauti senza carne, sgocciolati, cotti
+161|Pomodori gratinati alla provenzale, fatti in casa
+162|Frittelle di verdure
+163|Falafel
+164|Verdure gratinate con besciamella
+165|Falafel, confezionati
+166|Grano duro precotto, cotto, in busta da microonde
+167|Grano duro integrale precotto, cotto, da saltare
+168|Ravioli di carne al pomodoro, in scatola
+169|Lasagne o cannelloni alla bolognese
+170|Pasta alla bolognese (spaghetti, tagliatelle...)
+171|Riso alla cantonese
+172|Ravioli al vapore con gamberi (dim sum), cotti
+173|Pasta gratinata al forno
+174|Lasagne o cannelloni alle verdure, confezionati
+175|Pasta alla carbonara (spaghetti, tagliatelle...)
+176|Lasagne o cannelloni al pesce, confezionati
+177|Pasta fresca ripiena di formaggio (es. ravioli), cotta
+178|Cous cous con verdure, confezionato
+179|Pasta fresca ripiena di formaggio e verdure (es. ravioli), cotta
+180|Pasta fresca ripiena di carne (es. ravioli), cruda
+181|Pasta fresca ripiena di carne (es. ravioli), cotta
+182|Pasta fresca ripiena di formaggio (es. ravioli), cruda
+183|Pasta fresca ripiena di formaggio e verdure (es. ravioli), cruda
+184|Noodles saltati con gamberi
+185|Riso bianco con pollo, confezionato, cotto
+186|Riso bianco con verdure e carne, confezionato, cotto
+187|Risotto alle verdure, confezionato
+188|Risotto ai frutti di mare, confezionato
+189|Risotto ai formaggi, confezionato
+190|Ravioli di verdure al pomodoro, in scatola
+191|Pasta fresca ripiena di verdure (es. ravioli), cotta
+192|Pasta ai formaggi (spaghetti, tagliatelle...), confezionata
+193|Pasta fresca ripiena di verdure (es. ravioli), cruda
+194|Pasta ripiena (es. ravioli, tortellini), cotta
+195|Involtini di foglie di vite con riso (dolma), confezionati
+196|Lasagne o cannelloni alle verdure, cotti
+197|Lasagne o cannelloni con verdure e caprino, cotti
+198|Lasagne o cannelloni con caprino e spinaci, confezionati
+199|Pure' di patate con formaggio fuso (aligot), confezionato
+200|Caprino impanato da grigliare, confezionato
+201|Souffle' al formaggio
+202|Tartiflette (patate, formaggio, pancetta), confezionata
+203|Bigne' salati al formaggio
+204|Fonduta di formaggio alla savoiarda, confezionata
+205|Cordon bleu (formaggio e prosciutto impanati)
+206|Burger di soia o cotoletta vegetale
+207|Tempeh
+208|Nuggets vegetali di frumento (senza soia)
+209|Nuggets vegetali di soia e frumento (non vegani)
+210|Nuggets vegetali di soia e frumento (vegani)
+211|Cotoletta vegetale di soia e frumento (non vegana)
+212|Cotoletta vegetale di soia e frumento (vegana)
+213|Cordon bleu vegetale di soia, frumento e formaggio
+214|Ravioli al tofu con salsa di pomodoro
+215|Burger di cereali con formaggio (senza soia)
+216|Burger di cereali con verdure (senza soia)
+217|Polpette vegetali di frumento e/o soia
+218|Burger vegetale di lenticchie, soia e verdure
+219|Burger vegetale di seitan e verdure
+220|Burger vegetale di frumento e soia (vegano)
+221|Burger vegetale di frumento e soia (non vegano)
+222|Burger vegetale di soia e formaggio
+223|Burger vegetale di soia e verdure
+224|Burger vegetale di soia, formaggio e verdure
+225|Macinato di soia
+226|Pizza margherita, confezionata
+227|Quiche lorraine (torta salata uova e pancetta), confezionata
+228|Crepe al prosciutto, confezionata
+229|Crepe o galette prosciutto, formaggio e besciamella, confezionata
+230|Crepe o galette funghi e besciamella, confezionata
+231|Torta salata alle verdure, confezionata
+232|Pizza prosciutto e formaggio, confezionata
+233|Torta salata al formaggio, confezionata
+234|Torta salata alla provenzale, confezionata
+235|Pizza alla bolognese con carne, confezionata
+236|Burrito
+237|Fajitas
+238|Pizza al salame piccante o chorizo, confezionata
+239|Pizza ai frutti di mare, confezionata
+240|Pizza al salmone, confezionata
+241|Pizza caprino e pancetta, confezionata
+242|Pizza alle verdure o quattro stagioni, confezionata
+243|Pizza formaggio e funghi, confezionata
+244|Pizza quattro formaggi, confezionata
+245|Pizza (media)
+246|Pizza cipolle, acciughe e olive nere, confezionata
+247|Torta salata di cipolle, confezionata
+248|Pizza prosciutto, formaggio e funghi (capricciosa), confezionata
+249|Crepe o galette formaggio e besciamella, confezionata
+250|Flammkuchen (pizza sottile con panna, cipolle e pancetta), confezionata
+251|Crepe o galette prosciutto, formaggio, funghi e besciamella, confezionata
+252|Torta salata ai porri, confezionata
+253|Torta salata al salmone, confezionata
+254|Pasticcio di maiale al Riesling, confezionato
+255|Torta salata al pomodoro, confezionata
+256|Crepe o galette uovo, prosciutto e formaggio, confezionata
+257|Torta salata alle capesante, confezionata
+258|Pastilla di pollo (torta marocchina), confezionata
+259|Pizza pancetta, cipolle e formaggio, confezionata
+260|Crepe o galette alle capesante, confezionata
+261|Torta salata (media)
+262|Crepe o galette funghi e besciamella, cotta
+263|Torta al formaggio Maroilles, confezionata
+264|Crepe o galette pesce o frutti di mare, confezionata
+265|Crepe prosciutto e funghi in salsa al formaggio, liofilizzata ricostituita
+266|Torta salata caprino e spinaci, confezionata
+267|Torta salata di calamari e pomodoro piccante, confezionata
+268|Pizza al tonno, confezionata
+269|Pizza kebab, confezionata
+270|Pizza al pollo, confezionata
+271|Pizza raclette o tartiflette con pancetta, confezionata
+272|Pizza al prosciutto crudo, confezionata
+273|Focaccia farcita
+274|Fougasse farcita
+275|Hot dog, confezionato
+276|Hamburger, fast food
+277|Cheeseburger, fast food
+278|Doppio cheeseburger, fast food
+279|Fish burger, fast food
+280|Piadina o pita kebab con verdure
+281|Panino kebab con verdure (baguette)
+282|Panino tonno, pomodoro, insalata e maionese (baguette)
+283|Panino crudo, mozzarella e pomodoro
+284|Panino uovo sodo, pomodoro, insalata e burro (baguette)
+285|Panino pollo, insalata, pomodoro e maionese (baguette)
+286|Panino prosciutto cotto ed emmental, confezionato
+287|Panino salmone affumicato e burro (baguette)
+288|Panino tonno, mais e verdure, confezionato
+289|Chicken burger, fast food
+290|Pan bagnat (panino tondo con insalata, tonno, acciughe e olive)
+291|Panino prosciutto cotto e burro (baguette)
+292|Panino camembert e burro (baguette)
+293|Panino pate' e cetriolini (baguette)
+294|Panino salame e burro (baguette)
+295|Panino prosciutto cotto, emmental e burro (baguette)
+296|Panino (media)
+297|Tartine o canape' assortiti, confezionati
+298|Panino vegetariano con verdure e maionese (baguette)
+299|Panino tacchino, insalata, pomodoro e maionese (baguette)
+300|Panino uovo, pomodoro, insalata e maionese (baguette)
+301|Panino maiale, insalata, pomodoro e maionese (baguette)
+302|Panino con merguez, ketchup e senape (baguette)
+303|Panino salame e burro
+304|Croque madame (toast prosciutto e formaggio con uovo)
+305|Panino in baguette (media)
+306|Tramezzino con farcitura varia, confezionato
+307|Toast prosciutto e formaggio, confezionato
+308|Tramezzino integrale prosciutto, verdure e formaggio, confezionato
+309|Tramezzino integrale tonno, verdure e maionese, confezionato
+310|Tramezzino integrale prosciutto e formaggio, confezionato
+311|Tramezzino integrale pollo, verdure e maionese, confezionato
+312|Plumcake salato (formaggio, verdure, carne o pesce), confezionato
+313|Samosa, confezionati
+314|Pesce o frutti di mare in pasta sfoglia
+315|Specialita' cinesi o ravioli cinesi, confezionati
+316|Lumache in pasta sfoglia, confezionate
+317|Sfoglia al formaggio
+318|Sfoglia ripiena di carne, confezionata
+319|Vol-au-vent con carne o pollo
+320|Cornetto salato al prosciutto
+321|Involtino primavera
+322|Involtino primavera fritto (nem)
+323|Brick ripieno (pasta fillo con gamberi, verdure, pollo o carne), fatto in casa
+324|Vol-au-vent con pesce e frutti di mare
+325|Sfoglia prosciutto e formaggio
+326|Frittelle di carne, pollo o pesce, fatte in casa, crude
+327|Brick ripieno all'uovo (pasta fillo), fatto in casa
+328|Brick ripieno di manzo (pasta fillo)
+329|Brick ripieno di patate (pasta fillo), fatto in casa
+330|Sfoglia salata (media)
+331|Vol-au-vent ripieno (media)
+332|Involtino primavera al pollo, cotto
+333|Involtino primavera al maiale, cotto
+334|Involtino primavera con gamberi o granchio, cotto
+335|Cornetto salato prosciutto e formaggio, confezionato
+336|Avocado, polpa, crudo
+337|Bietola, cruda
+338|Carota, cruda
+339|Funghi (tutti i tipi), crudi
+340|Indivia riccia, cruda
+341|Cavolo rosso, crudo
+342|Cavolfiore, crudo
+343|Cetriolo con buccia, crudo
+344|Zucchina, cruda
+345|Crescione, crudo
+346|Sedano (coste), crudo
+347|Indivia belga, cruda
+348|Finocchio, crudo
+349|Lattuga, cruda
+350|Cipolla, cruda
+351|Tarassaco (dente di leone), crudo
+352|Porro, crudo
+353|Peperone verde, giallo o rosso, crudo
+354|Zucca, cruda
+355|Ravanello, crudo
+356|Pomodoro, crudo
+357|Carciofo, crudo
+358|Melanzana, cruda
+359|Cardo, crudo
+360|Sedano rapa, crudo
+361|Champignon (funghi coltivati), crudi
+362|Broccoli, crudi
+363|Cavolini di Bruxelles, crudi
+364|Spinaci, crudi
+365|Fagiolini, crudi
+366|Rapa, pelata, cruda
+367|Cavolo rapa, crudo
+368|Cavolo verde (verza), crudo
+369|Fagiolini surgelati, crudi
+370|Piselli freschi, crudi
+371|Asparagi pelati, crudi
+372|Cavolfiore surgelato, crudo
+373|Spinaci surgelati, crudi
+374|Piselli surgelati, crudi
+375|Peperone verde, crudo
+376|Peperone rosso, crudo
+377|Ravanello nero, crudo
+378|Scarola
+379|Barbabietola, cruda
+380|Scalogno, crudo
+381|Valerianella (songino), cruda
+382|Verdure miste surgelate, crude
+383|Finferli (gallinacci), crudi
+384|Spugnole, crude
+385|Pannocchia di mais surgelata, cruda
+386|Acetosa, cruda
+387|Funghi pleurotus, crudi
+388|Cavolo cappuccio bianco, crudo
+389|Pomodoro verde, crudo
+390|Lattuga batavia, cruda
+391|Fagioli di Lima, crudi
+392|Zucca moscata, polpa, cruda
+393|Zucca Hokkaido rossa, polpa, cruda
+394|Zucca Hokkaido verde, polpa, cruda
+395|Zucca melonnette, polpa, cruda
+396|Zucca butternut, polpa, cruda
+397|Zucca (tutti i tipi), cruda
+398|Zucca spaghetti, polpa, cruda
+399|Peperoncino, crudo
+400|Ovolo buono, crudo
+401|Porcini, crudi
+402|Prataioli, crudi
+403|Radicchio rosso, crudo
+404|Indivia verde, cruda
+405|Zucca, polpa, cruda
+406|Cavolo cinese o pak choi, crudo
+407|Peperone giallo, crudo
+408|Lattuga romana, cruda
+409|Pomodorini ciliegia, crudi
+410|Taccole, crude
+411|Pastinaca, cruda
+412|Germogli di soia (fagioli mung), crudi
+413|Pomodoro cuore di bue, crudo
+414|Fagiolini gialli (cornetti), crudi
+415|Scorzonera, cruda
+416|Germogli di bambu', crudi
+417|Crescione inglese, crudo
+418|Lattuga iceberg, cruda
+419|Rutabaga (navone), crudo
+420|Fagiolini gialli surgelati, crudi
+421|Broccoli surgelati, crudi
+422|Cavolini di Bruxelles surgelati, crudi
+423|Carote surgelate, crude
+424|Cetriolo senza buccia, crudo
+425|Piselli e carote surgelati, crudi
+426|Rucola, cruda
+427|Cavolo riccio (kale), crudo
+428|Champignon surgelati, crudi
+429|Zucchine surgelate, crude
+430|Tuberina (crosne), surgelata, cruda
+431|Fondi di carciofo surgelati, crudi
+432|Mais dolce surgelato, crudo
+433|Rapa surgelata, cruda
+434|Cipolla surgelata, cruda
+435|Porro surgelato, crudo
+436|Scorzonera surgelata, cruda
+437|Cipolla rossa, cruda
+438|Cipolla dorata, cruda
+439|Verdure miste per minestrone, surgelate, crude
+440|Verdure a julienne o a cubetti, surgelate, crude
+441|Verdure per ratatouille, surgelate
+442|Verdure primavera surgelate (fagiolini, carote, patate, piselli, cipolle), crude
+443|Fagiolini piatti (taccole larghe), crudi
+444|Spinacino (spinaci novelli), crudo
+445|Misticanza (insalata mista novella)
+446|Pomodoro tondo, crudo
+447|Asparagi verdi, crudi
+448|Cavolo romanesco, crudo
+449|Asparagi bianchi o viola, pelati, crudi
+450|Salicornia, fresca
+451|Lattuga sucrine (lattughino), cruda
+452|Lattuga foglia di quercia, cruda
+453|Verdure per cous cous, surgelate, crude
+454|Pomodoro a grappolo, crudo
+455|Insalata verde, cruda, non condita
+456|Platano (banana da cuocere), crudo
+457|Chayote (zucchina centenaria), lessata
+458|Carciofo, cotto
+459|Asparagi, lessati
+460|Melanzana, cotta
+461|Barbabietola, cotta
+462|Bietola, cotta
+463|Broccoli, cotti
+464|Carote in scatola, sgocciolate
+465|Carote, cotte
+466|Funghi in scatola, sgocciolati
+467|Cavolini di Bruxelles, cotti
+468|Cavolo verde (verza), cotto
+469|Cavolfiore, cotto
+470|Cuori di palma, in scatola, sgocciolati
+471|Zucchine, cotte
+472|Sedano, cotto
+473|Sedano rapa, cotto
+474|Spinaci, cotti
+475|Germogli di soia in scatola, sgocciolati
+476|Fagiolini, cotti
+477|Rapa, cotta
+478|Cipolla, cotta
+479|Piselli in scatola, sgocciolati
+480|Piselli, cotti
+481|Porro, cotto
+482|Zucca in scatola, sgocciolata
+483|Scorzonera, cotta
+484|Pomodori pelati in scatola, sgocciolati
+485|Pannocchia di mais, cotta
+486|Macedonia di verdure in scatola, sgocciolata
+487|Spinaci in scatola, sgocciolati
+488|Fagiolini in scatola, sgocciolati
+489|Fagiolini gialli in scatola, sgocciolati
+490|Mais dolce in scatola, sgocciolato
+491|Carciofi in scatola, sgocciolati
+492|Concentrato di pomodoro
+493|Fagiolini surgelati, cotti
+494|Carciofo al vapore
+495|Asparagi in scatola, sgocciolati
+496|Cavolini di Bruxelles in scatola, sgocciolati
+497|Sedano in scatola, sgocciolato
+498|Champignon in scatola, sgocciolati
+499|Scorzonera in scatola, sgocciolata
+500|Peperone verde, cotto
+501|Peperone rosso, cotto
+502|Piselli e carote in scatola, sgocciolati
+503|Cavolo rapa, lessato
+504|Cavolo rosso, lessato
+505|Zucca, cotta
+506|Champignon, lessati
+507|Finocchio, lessato
+508|Spinaci surgelati, cotti
+509|Cavolfiore surgelato, cotto
+510|Piselli surgelati, cotti
+511|Champignon trifolati, senza grassi
+512|Pastinaca, cotta
+513|Porri stufati
+514|Zucca spaghetti, polpa, cotta
+515|Cuori di carciofo in scatola, sgocciolati
+516|Fondi di carciofo in scatola, sgocciolati
+517|Spinacio della Nuova Zelanda, cotto
+518|Rutabaga (navone), cotto
+519|Polpa di pomodoro in scatola
+520|Passata di pomodoro
+521|Germogli di bambu' in scatola, sgocciolati
+522|Broccoli surgelati, cotti
+523|Cavolini di Bruxelles surgelati, cotti
+524|Carote surgelate, cotte
+525|Funghi shiitake, cotti
+526|Piselli e carote surgelati, cotti
+527|Taccole, lessate
+528|Cavolo riccio (kale), cotto
+529|Cavolo cinese o pak choi, cotto
+530|Cardo, cotto
+531|Pomodoro con buccia, lessato
+532|Taccole, cotte
+533|Scalogno, cotto
+534|Pure' di fagiolini
+535|Pure' di verdure miste
+536|Pure' di broccoli
+537|Sugo di pomodoro (passata semiridotta)
+538|Pure' di carote
+539|Pure' di zucchine
+540|Doppio concentrato di pomodoro
+541|Verdure miste a cubetti, surgelate, crude
+542|Peperoni rossi in scatola, sgocciolati
+543|Asparagi bianchi, lessati
+544|Pure' di sedano rapa
+545|Pure' di piselli
+546|Pure' di spinaci
+547|Pomodoro al forno con buccia
+548|Cavolo romanesco, cotto
+549|Zucca Hokkaido rossa, stufata
+550|Zucca moscata, polpa, cotta
+551|Pure' di carote con panna
+552|Asparagi verdi, lessati
+553|Melanzana al forno con buccia
+554|Bietola (foglie e coste), lessata
+555|Broccoli lessati, croccanti
+556|Broccoli lessati, morbidi
+557|Broccoli al vapore
+558|Carote lessate, croccanti
+559|Carote lessate, morbide
+560|Carote al vapore
+561|Cavolo cappuccio bianco, lessato
+562|Cavolini di Bruxelles, lessati
+563|Cavolo rosso stufato
+564|Cavolo verde (verza), lessato
+565|Cavolfiore al vapore
+566|Zucchine al forno
+567|Sedano stufato
+568|Sedano rapa, lessato
+569|Indivia belga al forno
+570|Finocchio stufato
+571|Fagiolini gialli, lessati
+572|Fagiolini, lessati
+573|Rapa, lessata
+574|Cipolla bianca o dorata in padella, senza grassi
+575|Cipollotto in padella, senza grassi
+576|Cipolla rossa in padella, senza grassi
+577|Pastinaca stufata
+578|Piselli, lessati
+579|Porro, lessato
+580|Peperone giallo in padella, senza grassi
+581|Peperone rosso in padella, senza grassi
+582|Peperone verde in padella, senza grassi
+583|Zucca Hokkaido rossa, lessata
+584|Zucca al forno
+585|Scorzonera, lessata
+586|Pomodoro al forno
+587|Scalogno alla griglia, senza grassi
+588|Spinaci, lessati
+589|Verdure per cous cous, cotte
+590|Verdure cotte (media)
+591|Tuberina (crosne), cotta
+592|Gombo (okra), cotto, senza sale
+593|Carota disidratata
+594|Cipolla essiccata
+595|Pomodori secchi
+596|Funghi shiitake secchi
+597|Pomodori secchi sott'olio
+598|Chayote buccia bianca, al vapore
+599|Chayote buccia verde, al vapore
+600|Crescione (foglie), crudo
+601|Zucca (varieta' locale), al vapore
+602|Zucca (varieta' phoenix), al vapore
+603|Gombo (okra) intero in scatola, al vapore
+604|Gombo (okra) sbollentato, surgelato
+605|Igname cousse-couche, al vapore
+606|Igname gialla, al vapore
+607|Igname St Martin, al vapore
+608|Patata dolce (batata), al vapore
+609|Cavolo cinese pak choi, al vapore
+610|Chayote senza buccia, al vapore
+611|Tapioca, cruda
+612|Patate al forno, pelate
+613|Patate lesse
+614|Patatine in busta (chips), classiche o aromatizzate
+615|Patate pelate, crude
+616|Patate in scatola, sgocciolate
+617|Crocchette di patate prefritte, surgelate, crude
+618|Patate al vapore sottovuoto
+619|Patate in padella
+620|Pure' di patate in fiocchi, con latte o panna
+621|Pure' di patate in fiocchi con latte intero e grassi aggiunti
+622|Pure' di patate con latte e burro, senza sale
+623|Pure' di patate in fiocchi con latte parzialmente scremato e acqua, senza sale
+624|Patate dauphine surgelate, crude
+625|Patate dauphine surgelate, cotte
+626|Fiocchi di patate disidratati
+627|Patate novelle, crude
+628|Spicchi di patate speziati surgelati, cotti
+629|Patate al forno
+630|Patate a cubetti prefritte surgelate, cotte
+631|Patate da conservazione lessate, pelate
+632|Patate novelle lessate, pelate
+633|Patatine fritte surgelate, cotte al forno
+634|Patatine fritte surgelate, fritte
+635|Patate duchessa surgelate, cotte
+636|Crocchette di patate prefritte, surgelate, cotte
+637|Patate in padella con grasso d'oca
+638|Patatine in busta artigianali
+639|Patatine in busta light
+640|Rosti di patate
+641|Patate duchessa surgelate, crude
+642|Patate a cubetti prefritte surgelate, crude
+643|Patatine prefritte surgelate da forno, crude
+644|Patatine prefritte surgelate da microonde, crude
+645|Patatine prefritte surgelate da friggere, crude
+646|Pure' di patate (media)
+647|Patate cotte (media)
+648|Patata dolce (batata), cruda
+649|Patata dolce (batata), cotta
+650|Pure' di patata dolce con panna
+651|Topinambur, cotto
+652|Topinambur, crudo
+653|Platano (banana da cuocere), cotto
+654|Taro, crudo
+655|Taro, cotto
+656|Igname, pelata, cruda
+657|Igname, pelata, lessata
+658|Manioca, radice, cruda
+659|Manioca, radice, cotta
+660|Frutto dell'albero del pane, crudo
+661|Fagioli coco (bianchi), lessati
+662|Fave, lessate
+663|Fagioli cannellini, lessati
+664|Fagioli rossi (kidney), lessati
+665|Lenticchie, lessate
+666|Piselli secchi spezzati, lessati
+667|Ceci, lessati
+668|Fagioli flageolet in scatola, sgocciolati
+669|Lenticchie condite in scatola, sgocciolate
+670|Fagioli cannellini in scatola, sgocciolati
+671|Fagioli flageolet, lessati
+672|Fagioli rossi (kidney) in scatola, sgocciolati
+673|Fagioli mung, lessati
+674|Ceci in scatola, sgocciolati
+675|Fagioli flageolet verdi, lessati
+676|Fave sbucciate surgelate, lessate
+677|Fave surgelate, lessate
+678|Lenticchie verdi, lessate
+679|Lenticchie bionde, lessate
+680|Lenticchie rosse, lessate
+681|Legumi cotti (media)
+682|Fave fresche da sgranare
+683|Lenticchie germogliate
+684|Lupini, crudi
+685|Fave fresche surgelate
+686|Fagioli flageolet surgelati
+687|Fave sbucciate surgelate, crude
+688|Fagioli cannellini secchi
+689|Lenticchie secche
+690|Piselli secchi spezzati
+691|Ceci secchi
+692|Fave secche
+693|Fagioli rossi (kidney) secchi
+694|Fagioli mung secchi
+695|Lenticchie rosse secche
+696|Fagioli flageolet verdi secchi
+697|Lenticchie verdi secche
+698|Lenticchie bionde secche
+699|Albicocca, snocciolata, cruda
+700|Ananas, polpa, crudo
+701|Banana, polpa, cruda
+702|Ribes nero, crudo
+703|Ciliegie, snocciolate, crude
+704|Limone, polpa, crudo
+705|Mela cotogna, cruda
+706|Fico, crudo
+707|Fragole, crude
+708|Lamponi, crudi
+709|Frutto della passione, polpa e semi
+710|Melagrana, chicchi
+711|Ribes rosso, crudo
+712|Uva spina, cruda
+713|Kiwi, crudo
+714|Litchi, polpa, crudo
+715|Clementina o mandarino, polpa, cruda (vecchio dato)
+716|Mango, polpa, crudo
+717|Melone cantalupo, polpa, crudo
+718|Mirabelle (susine gialle), crude
+719|Mirtilli, crudi
+720|More, crude
+721|Pesca noce (nettarina) con buccia, cruda
+722|Arancia, polpa, cruda
+723|Papaya, polpa, cruda
+724|Anguria (cocomero), polpa, cruda
+725|Pera con buccia, cruda
+726|Mela con buccia, cruda
+727|Pompelmo, polpa, crudo
+728|Susina Regina Claudia, cruda
+729|Pesca con buccia, cruda
+730|Uva bianca, cruda
+731|Uva nera, cruda
+732|Rabarbaro (gambo), crudo
+733|Mela senza buccia, cruda
+734|Carambola, polpa, cruda
+735|Cherimoya (annona), polpa, cruda
+736|Feijoa, polpa, cruda
+737|Fico d'India, polpa e semi, crudo
+738|Cachi (loto), polpa, crudo
+739|Lime, polpa, crudo
+740|More di gelso nero, crude
+741|Rambutan, polpa
+742|Tamarindo maturo, polpa, crudo
+743|Guava, polpa, cruda
+744|Mela renetta del Canada, polpa, cruda
+745|Mela Golden, polpa, cruda
+746|Prugna (susina), cruda
+747|Uva Chasselas, cruda
+748|Pera pelata, cruda
+749|Amarene, crude
+750|Uva, cruda
+751|Mirtillo rosso, crudo
+752|Mela Granny Smith, polpa, cruda
+753|Mela Granny Smith con buccia, cruda
+754|Scorza di limone, cruda
+755|Bacche di sambuco, crude
+756|Mirtilli surgelati, crudi
+757|Macedonia di frutta fresca
+758|Lamponi surgelati, crudi
+759|Pesca noce gialla con buccia, cruda
+760|Pesca noce bianca con buccia, cruda
+761|More surgelate, crude
+762|Pompelmo giallo, polpa, crudo
+763|Pompelmo rosa o rosso, polpa, crudo
+764|Pera Conference, polpa, cruda
+765|Pera Williams, polpa, cruda
+766|Mela Chanteclerc, polpa, cruda
+767|Mela Gala, polpa, cruda
+768|Mela Pink Lady, polpa, cruda
+769|Pesca a polpa bianca con buccia, cruda
+770|Pesca a polpa bianca, polpa, cruda
+771|Pesca a polpa gialla, polpa, cruda
+772|Durian, polpa, crudo
+773|Kumquat senza semi, crudo
+774|Longan, polpa
+775|Pomelo, polpa, crudo
+776|Mela Golden con buccia, cruda
+777|Uva moscato nera, cruda
+778|Melone d'inverno (honeydew), polpa, crudo
+779|Frutti rossi misti (lamponi, fragole, ribes), crudi
+780|Frutta (media)
+781|Composta di mele
+782|Rabarbaro cotto con zucchero
+783|Composta di frutta mista
+784|Composta di frutta mista, poco zuccherata
+785|Chayote (zucchina centenaria)
+786|Composta di frutta mista poco zuccherata, da frigo
+787|Composta di mele poco zuccherata
+788|Dessert di frutta (tutti i tipi)
+789|Pure' di frutta senza zuccheri aggiunti
+790|Frutta cotta zuccherata
+791|Mela al forno
+792|Mele senza buccia, lessate
+793|Composta di frutta (zuccherata o no)
+794|Pure' di mela senza zuccheri aggiunti
+795|Salsa di frutta
+796|Albicocche sciroppate, sgocciolate
+797|Macedonia sciroppata, sgocciolata
+798|Macedonia sciroppata in scatola, sgocciolata
+799|Macedonia sciroppata in scatola, con sciroppo
+800|Macedonia in sciroppo leggero, sgocciolata
+801|Macedonia in sciroppo leggero, con sciroppo
+802|Albicocche in sciroppo leggero, sgocciolate
+803|Albicocche in sciroppo leggero, con sciroppo
+804|Albicocche sciroppate in scatola, sgocciolate
+805|Albicocche sciroppate in scatola, con sciroppo
+806|Ananas al naturale in succo, sgocciolato
+807|Ananas al naturale in succo, con succo
+808|Ananas in sciroppo leggero, sgocciolato
+809|Ananas in sciroppo leggero, con sciroppo
+810|Pesche in sciroppo leggero, sgocciolate
+811|Pesche in sciroppo leggero, con sciroppo
+812|Pere in sciroppo leggero, sgocciolate
+813|Pere in sciroppo leggero, con sciroppo
+814|Albicocche secche
+815|Datteri secchi
+816|Fichi secchi
+817|Prugne secche
+818|Uvetta (uva passa)
+819|Mix di frutta tropicale essiccata zuccherata
+820|Banana essiccata
+821|Mela essiccata
+822|Pesca essiccata
+823|Mirtilli rossi essiccati zuccherati
+824|Albicocche secche reidratate (morbide)
+825|Mammea, polpa sciroppata
+826|Mammea, polpa, cruda
+827|Mammea, chips
+828|Succo di mandarino puro
+829|Succo di mandarino macaque puro
+830|Succo di pomme cythere maturo, puro
+831|Succo di pomme cythere acerbo, puro
+832|Succo di pomme cythere nano maturo, puro
+833|Succo di pomme cythere nano acerbo, puro
+834|Mango bassignac, polpa, crudo
+835|Mango moussache, polpa, crudo
+836|Mango julie, polpa, crudo
+837|Mango acerbo, polpa, crudo
+838|Mango José, polpa, crudo
+839|Ananas Queen Victoria, polpa, crudo
+840|Papaya Colombo matura, polpa, cruda
+841|Farina di castagne
+842|Mandorle con buccia
+843|Arachidi
+844|Arachidi tostate e salate
+845|Nocciole
+846|Noci secche sgusciate
+847|Cocco maturo, polpa fresca
+848|Cocco essiccato (rapè di cocco)
+849|Noci del Brasile
+850|Pistacchi tostati e salati
+851|Semi di sesamo
+852|Semi di girasole
+853|Crema di castagne
+854|Cocco acerbo, polpa fresca
+855|Crema di castagne alla vaniglia, in scatola
+856|Mix di frutta secca salata e uvetta
+857|Anacardi tostati e salati
+858|Castagne lessate (ballotte)
+859|Castagne arrosto (caldarroste)
+860|Noci fresche
+861|Castagne, crude
+862|Pinoli
+863|Noci pecan
+864|Noci macadamia
+865|Semi di zucca
+866|Germogli di erba medica, crudi
+867|Semi di erba medica, crudi
+868|Nocciole tostate
+869|Semi di lino
+870|Semi di sesamo decorticati
+871|Arachidi tostate a secco, salate
+872|Semi di sesamo decorticati tostati
+873|Castagne in scatola
+874|Mandorle pelate o sgusciate
+875|Mandorle tostate e salate
+876|Noci macadamia tostate e salate
+877|Pistacchi tostati
+878|Semi di girasole tostati e salati
+879|Noci pecan salate
+880|Semi di chia
+881|Mix di frutta secca non salata e frutta essiccata
+882|Mix di frutta secca non salata e uvetta
+883|Nocciole tostate e salate
+884|Semi di lino bruni
+885|Arachidi tostate non salate
+886|Anacardi tostati non salati
+887|Anacardi tostati a secco, non salati
+888|Pasta di mandorle o marzapane, confezionata
+889|Burro di arachidi
+890|Tahina (crema di sesamo)
+891|Arachidi lessate salate
+892|Soia, semi interi
+893|Grano duro integrale precotto, cotto, senza sale
+894|Noodles asiatici aromatizzati, cotti
+895|Noodles asiatici semplici, cotti, senza sale
+896|Riso integrale, cotto, senza sale
+897|Riso bianco, cotto, senza sale
+898|Riso parboiled, cotto, senza sale
+899|Riso rosso, cotto, senza sale
+900|Riso selvatico, cotto, senza sale
+901|Riso thai, cotto
+902|Riso basmati, cotto
+903|Fiocchi d'avena cotti in acqua (porridge)
+904|Orzo perlato, lessato, senza sale
+905|Miglio, cotto, senza sale
+906|Quinoa, lessata, senza sale
+907|Polenta, cotta, senza sale
+908|Cous cous, cotto, senza sale
+909|Bulgur, cotto, senza sale
+910|Pasta secca, cotta, senza sale
+911|Pasta fresca all'uovo, cotta, senza sale
+912|Pasta secca all'uovo, cotta, senza sale
+913|Pasta senza glutine, cotta, senza sale
+914|Pasta integrale, cotta, senza sale
+915|Pasta di riso e mais senza glutine, lessata
+916|Pasta di lenticchie senza glutine, lessata
+917|Spaghetti di riso, cotti, senza sale
+918|Spaghetti di soia, cotti, senza sale
+919|Gnocchi alla romana (di semolino), cotti
+920|Gnocchi di patate, cotti
+921|Gnocchi, cotti (media)
+922|Frik (grano verde spezzato), cotto, senza sale
+923|Farro, crudo
+924|Grano Khorasan (Kamut)
+925|Germogli di grano, crudi
+926|Grano duro integrale, crudo
+927|Grano integrale precotto, crudo
+928|Riso, crudo
+929|Riso parboiled, crudo
+930|Riso integrale, crudo
+931|Riso selvatico, crudo
+932|Riso rosso, crudo
+933|Riso basmati, crudo
+934|Riso misto (bianco, integrale, selvatico, rosso), crudo
+935|Mais in chicchi, crudo
+936|Avena, cruda
+937|Orzo integrale, crudo
+938|Orzo perlato, crudo
+939|Miglio integrale
+940|Quinoa, cruda
+941|Amaranto, crudo
+942|Sorgo integrale, crudo
+943|Grano saraceno integrale, crudo
+944|Segale integrale, cruda
+945|Semola di grano duro, cruda
+946|Semolino, cotto
+947|Mix di cereali e legumi, crudo
+948|Farina di mais per polenta precotta
+949|Cous cous, crudo
+950|Bulgur, crudo
+951|Pasta secca, cruda
+952|Pasta fresca all'uovo, cruda
+953|Pasta secca all'uovo, cruda
+954|Noodles asiatici istantanei aromatizzati, secchi
+955|Pasta integrale, cruda
+956|Pasta senza glutine, cruda
+957|Spaghetti di riso, secchi
+958|Spaghetti di soia, secchi
+959|Gnocchi di patate, crudi
+960|Gnocchi di semolino, crudi
+961|Frik (grano verde spezzato), crudo
+962|Pane (media)
+963|Pane, baguette
+964|Pane comune (baguette o pagnotta), a lievito
+965|Pane, baguette senza sale
+966|Pane semi-integrale (baguette o pagnotta)
+967|Pane, pagnotta da 400 g
+968|Pane (baguette o pagnotta) di farina tipo 0-1
+969|Pane casereccio (baguette o pagnotta)
+970|Pane integrale
+971|Pancarre' integrale
+972|Pancarre' con crusca
+973|Pancarre' ai cereali
+974|Pane alla crusca
+975|Pane di segale e frumento
+976|Pane senza glutine
+977|Pane senza sale
+978|Panini (pane per panini)
+979|Pane pita
+980|Pancarre' (pane in cassetta)
+981|Pancarre' senza crosta, confezionato
+982|Pan brioche in cassetta, confezionato
+983|Pane ai cereali (baguette o pagnotta), di panetteria
+984|Muffin inglese integrale, confezionato
+985|Muffin inglese, confezionato
+986|Bagel
+987|Panini per hamburger o hot dog, confezionati
+988|Pane fatto in casa
+989|Pane casereccio fatto con la macchina del pane
+990|Panini integrali per hamburger o hot dog, confezionati
+991|Brezel
+992|Tortilla di mais da farcire
+993|Tortilla di frumento (wrap/piadina) da farcire
+994|Blini
+995|Pane tostato fatto in casa
+996|Fette biscottate
+997|Fette biscottate all'uovo
+998|Fette biscottate senza sale
+999|Fette biscottate ai cereali
+1000|Fette biscottate integrali o ricche di fibre
+1001|Cracker di frumento
+1002|Gallette di riso soffiato integrale
+1003|Gallette di cereali soffiati
+1004|Fette biscottate di frumento
+1005|Fette biscottate all'uovo, confezionate
+1006|Pane croccante svedese di frumento
+1007|Pane croccante svedese ai semi di lino
+1008|Pane croccante estruso tostato
+1009|Pane croccante svedese integrale
+1010|Pane croccante svedese alla frutta
+1011|Fette biscottate ai cereali (multicereali)
+1012|Crostini da spalmare
+1013|Crostini di pane, confezionati
+1014|Pangrattato
+1015|Grissini
+1016|Crostini all'aglio, erbe o cipolla, confezionati
+1017|Popcorn salati, scoppiati in olio
+1018|Popcorn ad aria, senza sale
+1019|Popcorn al caramello
+1020|Nuvole di drago (cracker di gamberi)
+1021|Tortilla chips (nachos)
+1022|Snack salati soffiati di patate
+1023|Salatini, mini brezel o bastoncini
+1024|Snack soffiati di patate e soia
+1025|Snack salati
+1026|Snack soffiati di mais, senza arachidi
+1027|Cracker ripieni o ricoperti di formaggio
+1028|Cracker salati semplici
+1029|Cracker salati light
+1030|Snack soffiati di mais con arachidi
+1031|Snack salati di patate
+1032|Arachidi ricoperte
+1033|Salatini di pasta sfoglia
+1034|Crepe croccante salata al formaggio, confezionata
+1035|Carne bianca, cotta (media)
+1036|Carne rossa, cotta (media)
+1037|Carne, cotta (media)
+1038|Pollame, cotto (media)
+1039|Manzo, costata magra, alla griglia
+1040|Manzo brasato
+1041|Manzo, girello, cotto
+1042|Manzo, controfiletto, arrosto
+1043|Manzo, controfiletto, alla griglia
+1044|Manzo, costine, brasate
+1045|Manzo, pancia (bavetta), alla griglia
+1046|Manzo, guancia, brasata o bollita
+1047|Manzo, muscolo, bollito
+1048|Manzo, fesa, alla griglia
+1049|Manzo, fesa, arrosto
+1050|Bistecca di manzo, alla griglia
+1051|Manzo, onglet (lombatello), alla griglia
+1052|Manzo, scamone, alla griglia
+1053|Manzo, spalla, alla griglia
+1054|Roast beef
+1055|Manzo, bavetta (flank), alla griglia
+1056|Manzo, spalla, arrosto
+1057|Manzo, spezzatino, cotto
+1058|Manzo, collo, brasato
+1059|Hamburger di manzo 5% grassi, cotto
+1060|Hamburger di manzo 10% grassi, cotto
+1061|Hamburger di manzo 15% grassi, cotto
+1062|Hamburger di manzo 20% grassi, cotto
+1063|Macinato di manzo, cotto (media)
+1064|Manzo, reale, brasato o bollito
+1065|Coda di bue, bollita
+1066|Vitello, costoletta, alla griglia
+1067|Vitello, lombata, in padella
+1068|Scaloppina di vitello, cotta
+1069|Vitello, filetto, alla griglia
+1070|Vitello, filetto, arrosto
+1071|Vitello, noce, arrosto
+1072|Arrosto di vitello, cotto
+1073|Vitello, spalla, alla griglia
+1074|Vitello, spalla, brasata o bollita
+1075|Vitello, carne cotta (media)
+1076|Vitello, stinco o ossobuco, brasato o bollito
+1077|Testina di vitello, bollita
+1078|Vitello, collo, brasato o bollito
+1079|Lonza di maiale, cotta
+1080|Spalla di maiale, cruda
+1081|Spalla di maiale, cotta
+1082|Braciola di maiale, alla griglia
+1083|Maiale, fesa, cotta
+1084|Carre' di maiale, cotto
+1085|Arrosto di filetto di maiale, cotto
+1086|Filetto di maiale, cotto
+1087|Maiale, carne cotta (media)
+1088|Arrosto di maiale, cotto
+1089|Costine di maiale (spare ribs), brasate
+1090|Lombo di maiale, arrosto
+1091|Fettina di coscia di maiale, cotta
+1092|Coscia di pollo con pelle, arrosto
+1093|Pollo con pelle, arrosto
+1094|Coscia di pollo senza pelle, arrosto
+1095|Petto di pollo senza pelle, cotto
+1096|Coscia di pollo senza pelle, bollita
+1097|Coscia di pollo con pelle, bollita
+1098|Petto di pollo con pelle, arrosto
+1099|Ali di pollo con pelle, arrosto
+1100|Petto di pollo bio senza pelle, cotto
+1101|Tacchino, arrosto
+1102|Fesa di tacchino in padella, salata
+1103|Fesa di tacchino al forno
+1104|Costolette di agnello, alla griglia
+1105|Cosciotto di agnello, arrosto
+1106|Spalla di agnello, arrosto
+1107|Spalla di agnello magra, arrosto
+1108|Collo di agnello, brasato o bollito
+1109|Agnello, filetto di costoletta, alla griglia
+1110|Agnello, costoletta di carre', alla griglia
+1111|Sella di agnello magra, arrosto
+1112|Cosciotto di agnello, alla griglia
+1113|Cosciotto di agnello, brasato
+1114|Sella di agnello, alla griglia
+1115|Costolette di agnello, cotte (media)
+1116|Agnello, carne cotta (media)
+1117|Costolette di agnello alla griglia (media)
+1118|Capriolo, arrosto
+1119|Cinghiale, arrosto
+1120|Cervo, arrosto
+1121|Selvaggina, cotta (media)
+1122|Fagiano, arrosto
+1123|Selvaggina da piuma, cotta (media)
+1124|Cavallo, arrosto
+1125|Cavallo, fesa, alla griglia
+1126|Cavallo, controfiletto, alla griglia
+1127|Cavallo, costata, alla griglia
+1128|Cavallo, controfiletto, arrosto
+1129|Cavallo, fesa, arrosto
+1130|Capretto, cotto
+1131|Coniglio, brasato
+1132|Coniglio, cotto
+1133|Coniglio selvatico, cotto
+1134|Cappone con pelle, arrosto
+1135|Quaglia con pelle, cotta
+1136|Anatra con pelle, arrosto
+1137|Anatra senza pelle, arrosto
+1138|Petto d'anatra (magret), in padella
+1139|Oca senza pelle, arrosto
+1140|Oca con pelle, arrosto
+1141|Piccione, arrosto
+1142|Struzzo, cotto
+1143|Cervella di agnello, cotta
+1144|Cervella di maiale, brasata
+1145|Cervella di vitello, cotta
+1146|Cuore di manzo, cotto
+1147|Cuori di pollo, cotti
+1148|Cuore di tacchino, cotto
+1149|Cuore di agnello, cotto
+1150|Fegato di agnello, cotto
+1151|Fegato di manzo, cotto
+1152|Fegato di vitello, cotto
+1153|Fegatini di pollame, cotti
+1154|Fegato di maiale, cotto
+1155|Fegatini di pollo, cotti
+1156|Fegato di tacchino, cotto
+1157|Lingua di vitello, cotta
+1158|Lingua di manzo, cotta
+1159|Animelle di agnello, cotte
+1160|Animelle di vitello, in padella
+1161|Rognone (tutti i tipi), cotto
+1162|Rognone di manzo, cotto
+1163|Rognone di maiale, cotto
+1164|Rognone di agnello, brasato
+1165|Rognone di vitello, in padella
+1166|Frattaglie, cotte (media)
+1167|Ventrigli d'anatra confit, in scatola
+1168|Manzo, costata, cruda
+1169|Manzo, spalla, cruda
+1170|Manzo, reale, crudo
+1171|Manzo, girello, crudo
+1172|Manzo, costata (entrecote), cruda
+1173|Manzo, magatello, crudo
+1174|Manzo, controfiletto, crudo
+1175|Filetto di manzo, crudo
+1176|Manzo, costine, crude
+1177|Manzo, pancia (bavetta), cruda
+1178|Manzo, guancia, cruda
+1179|Manzo, muscolo, crudo
+1180|Manzo, fesa, cruda
+1181|Bistecca di manzo, cruda
+1182|Manzo, spalla (copertina), cruda
+1183|Manzo, onglet (lombatello), crudo
+1184|Manzo, scamone, crudo
+1185|Manzo, bavetta (flank), cruda
+1186|Manzo da spezzatino, crudo
+1187|Manzo, collo, crudo
+1188|Macinato di manzo 5% grassi, crudo
+1189|Macinato di manzo 10% grassi, crudo
+1190|Macinato di manzo 15% grassi, crudo
+1191|Macinato di manzo 20% grassi, crudo
+1192|Manzo, reale (chuck), crudo
+1193|Coda di bue, cruda
+1194|Vitello, costoletta, cruda
+1195|Vitello, lombata, cruda
+1196|Fettina di vitello, cruda
+1197|Filetto di vitello, crudo
+1198|Vitello, noce, cruda
+1199|Macinato di vitello 20% grassi, crudo
+1200|Macinato di vitello 15% grassi, crudo
+1201|Petto di vitello, crudo
+1202|Arrosto di vitello, crudo
+1203|Spalla di vitello, cruda
+1204|Piedino di vitello, crudo
+1205|Stinco o ossobuco di vitello, crudo
+1206|Collo di vitello, crudo
+1207|Spalla di maiale, cruda
+1208|Pancia di maiale, cruda
+1209|Lonza di maiale, cruda
+1210|Stinco di maiale, crudo
+1211|Braciola di maiale, cruda
+1212|Maiale, fesa, cruda
+1213|Carre' di maiale, crudo
+1214|Filetto di maiale magro, crudo
+1215|Filetto di maiale (filet mignon), crudo
+1216|Arrosto di maiale, crudo
+1217|Lombo di maiale, crudo
+1218|Costine di maiale, crude
+1219|Fettina di coscia di maiale, cruda
+1220|Lardo di schiena senza cotenna, crudo
+1221|Guanciale senza cotenna, crudo
+1222|Spalla di maiale (parte bassa) magra, cruda
+1223|Coscia di maiale magra, cruda
+1224|Noce di coscia di maiale magra, cruda
+1225|Ritagli di maiale 90/10, crudi
+1226|Ritagli di maiale 80/20, crudi
+1227|Spalla di maiale (parte alta) magra, cruda
+1228|Pancia di maiale senza fianco, cruda
+1229|Noce di lombo di maiale, cruda
+1230|Coscia di pollo con pelle, cruda
+1231|Pollo senza pelle, crudo
+1232|Pollo bianco con pelle, crudo
+1233|Pollo ruspante con pelle, crudo
+1234|Pollo con pelle, crudo
+1235|Petto di pollo senza pelle, crudo
+1236|Sovracoscia di pollo, cruda
+1237|Pollo intero eviscerato, crudo
+1238|Fusi di pollo, crudi
+1239|Ali di pollo con pelle, crude
+1240|Coscia di pollo senza pelle, cruda
+1241|Petto di pollo con pelle, crudo
+1242|Coscia di pollo bio con pelle, cruda
+1243|Coscia di pollo label rouge con pelle, cruda
+1244|Petto di pollo bio senza pelle, crudo
+1245|Petto di pollo label rouge senza pelle, crudo
+1246|Tacchino con pelle, crudo
+1247|Tacchino senza pelle, crudo
+1248|Fesa di tacchino, cruda
+1249|Coscia di tacchino con pelle, cruda
+1250|Coscia di tacchino senza pelle, cruda
+1251|Ali di tacchino, crude
+1252|Montone, carne cruda
+1253|Spalla di montone, cruda
+1254|Piedino di montone, crudo
+1255|Testa di montone, cruda
+1256|Cosciotto di montone, crudo
+1257|Costolette di agnello, crude
+1258|Cosciotto di agnello, crudo
+1259|Spalla di agnello, cruda
+1260|Spalla di agnello magra, cruda
+1261|Collo di agnello, crudo
+1262|Sella di agnello, cruda
+1263|Agnello, filetto di costoletta, crudo
+1264|Agnello, costoletta di carre', cruda
+1265|Costolette di agnello, crude (media)
+1266|Costolette di agnello scoperte, crude
+1267|Cinghiale, crudo
+1268|Lepre, cruda
+1269|Capriolo, crudo
+1270|Cervo, crudo
+1271|Fagiano senza pelle, crudo
+1272|Fagiano con pelle, crudo
+1273|Cavallo, carne cruda
+1274|Bistecca di cavallo, cruda
+1275|Cavallo, fesa, cruda
+1276|Cavallo, controfiletto, crudo
+1277|Cavallo, costata, cruda
+1278|Capretto, crudo
+1279|Coniglio, crudo
+1280|Coniglio selvatico, crudo
+1281|Gallina con pelle, cruda
+1282|Gallina senza pelle, cruda
+1283|Coscia di gallina, cruda
+1284|Cappone con pelle, crudo
+1285|Quaglia con pelle, cruda
+1286|Quaglia senza pelle, cruda
+1287|Anatra senza pelle, cruda
+1288|Coscia d'anatra con pelle, cruda
+1289|Anatra con pelle, cruda
+1290|Petto d'anatra (magret)
+1291|Oca senza pelle, cruda
+1292|Oca con pelle, cruda
+1293|Piccione, crudo
+1294|Faraona, cruda
+1295|Petto di faraona, crudo
+1296|Coscia di faraona, cruda
+1297|Struzzo, crudo
+1298|Cervella di agnello, cruda
+1299|Cervella di maiale, cruda
+1300|Cervella di vitello, cruda
+1301|Cuore di manzo, crudo
+1302|Cuori di pollo, crudi
+1303|Cuore di tacchino, crudo
+1304|Cuore di agnello, crudo
+1305|Cuore di maiale, crudo
+1306|Cuore di vitello, crudo
+1307|Fegato di agnello, crudo
+1308|Fegato di manzo, crudo
+1309|Fegato di vitello, crudo
+1310|Fegatini di pollame, crudi
+1311|Fegato di coniglio, crudo
+1312|Fegatini di pollo, crudi
+1313|Fegato di tacchino, crudo
+1314|Fegato di maiale, crudo
+1315|Fegato d'oca, crudo
+1316|Fegato d'anatra, crudo
+1317|Lingua di manzo, cruda
+1318|Lingua di vitello, cruda
+1319|Lingua di maiale, cruda
+1320|Lingua di agnello, cruda
+1321|Animelle di agnello, crude
+1322|Animelle di vitello, crude
+1323|Rognone di manzo, crudo
+1324|Rognone di maiale, crudo
+1325|Rognone di agnello, crudo
+1326|Rognone di vitello, crudo
+1327|Trippa di manzo, cruda
+1328|Sangue di manzo, crudo
+1329|Ventrigli di pollo, crudi
+1330|Salumi (media)
+1331|Prosciutto cotto in gelatina al prezzemolo
+1332|Prosciutto fresco da cuocere o arrostire
+1333|Bacon (lonza affumicata)
+1334|Prosciutto cotto affumicato
+1335|Prosciutto cotto di alta qualita'
+1336|Prosciutto cotto di alta qualita' con cotenna
+1337|Prosciutto cotto di alta qualita' senza cotenna
+1338|Prosciutto con l'osso brasato
+1339|Prosciutto cotto di alta qualita' sgrassato
+1340|Prosciutto cotto di alta qualita' iposodico
+1341|Prosciutto cotto scelto
+1342|Spalla cotta scelta
+1343|Prosciutto cotto scelto con cotenna
+1344|Prosciutto cotto scelto sgrassato
+1345|Prosciutto cotto in tranci
+1346|Prosciutto cotto a dadini o tritato
+1347|Spalla cotta sgrassata
+1348|Prosciutto cotto alla parigina sgrassato
+1349|Fesa di pollo o tacchino a dadini
+1350|Stinco di prosciutto, cotto
+1351|Petto di pollo cotto a fette
+1352|Fesa di tacchino cotta a fette
+1353|Prosciutto crudo
+1354|Prosciutto crudo affumicato (speck)
+1355|Prosciutto crudo sgrassato
+1356|Prosciutto crudo affumicato light
+1357|Prosciutto di Bayonne
+1358|Prosciutto crudo stagionato
+1359|Prosciutto di Parma
+1360|Prosciutto Serrano
+1361|Coppa (capocollo)
+1362|Pancetta stagionata
+1363|Salame
+1364|Salame puro suino
+1365|Salame puro suino di alta qualita'
+1366|Salame rosette
+1367|Salsiccia stagionata
+1368|Salame con noci o nocciole
+1369|Salsiccia chipolata, cotta
+1370|Salsiccia di Tolosa, cotta
+1371|Pasta di salsiccia, cruda
+1372|Pasta di salsiccia puro suino, cruda
+1373|Pasta di salsiccia maiale e manzo, cruda
+1374|Salsiccia di Morteau
+1375|Salsiccia di Montbeliard
+1376|Salsiccia di Morteau, bollita
+1377|Salsiccia di Tolosa, cruda
+1378|Salsiccia sottile (chipolata), cruda
+1379|Salsiccia di pollame stile salumeria
+1380|Salsiccia di pollo o tacchino
+1381|Wurstel di Francoforte
+1382|Merguez, cruda
+1383|Merguez manzo e montone, cotta
+1384|Merguez manzo e montone, cruda
+1385|Salsiccia di fegato
+1386|Wurstel di Strasburgo
+1387|Wurstel cocktail (mini)
+1388|Salsiccia al prosciutto
+1389|Salsiccia (media)
+1390|Fegato di maiale conservato
+1391|Fegatini di pollame conservati
+1392|Pate' al pepe verde
+1393|Pate' o terrina rustica
+1394|Pate' bretone
+1395|Terrina d'anatra
+1396|Pate' di coniglio
+1397|Terrina di coniglio
+1398|Pate' di selvaggina
+1399|Pate' rustico ai funghi
+1400|Pate' di fegato di maiale di alta qualita'
+1401|Pate' di fegato di maiale
+1402|Mousse di fegato di maiale di alta qualita'
+1403|Mousse di fegato di maiale
+1404|Mousse d'anatra
+1405|Pate' di fegatini di pollame
+1406|Pate' di fegato d'oca
+1407|Pate' (media)
+1408|Pate' in crosta
+1409|Rillettes di maiale
+1410|Rillettes puro suino
+1411|Rillettes di Tours
+1412|Rillettes du Mans
+1413|Rillettes pura oca
+1414|Rillettes d'anatra
+1415|Rillettes d'oca
+1416|Rillettes di pollame
+1417|Quenelle di vitello in salsa
+1418|Quenelle di pollame, crude
+1419|Quenelle di pollame in salsa
+1420|Quenelle di pesce in salsa
+1421|Quenelle di pesce, crude
+1422|Quenelle semplici, crude
+1423|Coscia d'anatra confit senza pelle, riscaldata
+1424|Anatra confit
+1425|Petto d'anatra affumicato
+1426|Foie gras d'anatra intero, cotto
+1427|Foie gras d'anatra in blocco senza pezzi
+1428|Foie gras d'anatra in blocco, 30% pezzi
+1429|Foie gras d'anatra in blocco, 50% pezzi
+1430|Foie gras d'anatra, crudo
+1431|Foie gras in blocco (media)
+1432|Galantina (media)
+1433|Rotolo di maiale ai pistacchi
+1434|Prosciutto in crosta
+1435|Soppressata (testa in cassetta)
+1436|Muso di maiale in insalata
+1437|Muso di bue
+1438|Andouille
+1439|Andouille di Guemene
+1440|Andouille riscaldata in padella
+1441|Andouille di Vire
+1442|Andouillette, cruda
+1443|Andouillette in padella
+1444|Andouillette di Troyes, cruda
+1445|Sanguinaccio, da frigo
+1446|Sanguinaccio in padella
+1447|Sanguinaccio nero o bianco in padella (media)
+1448|Sanguinaccio caraibico (boudin creole)
+1449|Boudin blanc (salsiccia bianca) in padella
+1450|Boudin blanc tartufato, crudo
+1451|Muso di bue in insalata
+1452|Pancetta a cubetti, cruda
+1453|Pancetta affumicata, cruda
+1454|Bresaola
+1455|Pancetta a cubetti, cotta
+1456|Carne in scatola (corned beef)
+1457|Orecchie di maiale salate
+1458|Piedini di maiale salati
+1459|Pancetta salata
+1460|Pancetta affumicata a cubetti, cruda
+1461|Pancetta affumicata a cubetti, cotta
+1462|Carne secca dei Grigioni (bresaola svizzera)
+1463|Macinato di pollo o tacchino
+1464|Arrosto di pollame salmistrato, cotto
+1465|Chorizo (salame piccante)
+1466|Chorizo stagionato piccante
+1467|Chorizo a fette larghe
+1468|Salame
+1469|Salame puro suino
+1470|Salame maiale e manzo
+1471|Salame danese
+1472|Salame all'aglio
+1473|Salsiccia cotta puro suino
+1474|Salsiccia cotta parigina
+1475|Salsiccia cotta parigina affumicata
+1476|Salsiccia in crosta di brioche, cotta
+1477|Cervelat (salsiccia cotta)
+1478|Cervelat di Obernai
+1479|Cervelat puro suino all'aglio
+1480|Mortadella
+1481|Mortadella puro suino
+1482|Mortadella maiale e manzo
+1483|Mortadella con pistacchi, puro suino
+1484|Affettato vegetale (prosciutto veg), confezionato
+1485|Pate' vegetale, confezionato
+1486|Salsiccia vegetale al tofu (vegana)
+1487|Salsiccia vegetale al tofu (non vegana)
+1488|Salsiccia vegetale di seitan o frumento
+1489|Hamburger di manzo 15% grassi, crudo, confezionato
+1490|Cordon bleu di vitello (prosciutto e formaggio), confezionato
+1491|Polpette di manzo, cotte
+1492|Cotoletta di vitello impanata, cotta
+1493|Polpette svedesi maiale e manzo, confezionate
+1494|Polpette manzo e agnello (kefta), crude, confezionate
+1495|Spiedino di pollo
+1496|Spiedino di manzo
+1497|Spiedino di carne mista
+1498|Nuggets di pollo
+1499|Spiedino di agnello
+1500|Spiedino di maiale, crudo
+1501|Crocchette di pollo impanate (nuggets)
+1502|Ali di pollo marinate, al forno
+1503|Cotoletta di tacchino impanata
+1504|Cotoletta alla milanese (tacchino o vitello impanato)
+1505|Salmone, cotto (media)
+1506|Merluzzo, cotto (media)
+1507|Aringa affumicata, filetto
+1508|Platessa, al vapore
+1509|Eglefino, al vapore
+1510|Aringa fritta
+1511|Aringa affumicata
+1512|Aringa alla griglia
+1513|Merluzzo carbonaro, cotto
+1514|Sogliola limanda, al vapore
+1515|Sgombro al forno
+1516|Sgombro fritto
+1517|Merlano fritto
+1518|Merlano al vapore
+1519|Merluzzo al forno
+1520|Baccala', lessato
+1521|Merluzzo al vapore
+1522|Triglia al forno
+1523|Razza al forno
+1524|Gattuccio di mare, cotto
+1525|Salmone affumicato
+1526|Salmone al vapore
+1527|Tonno al forno
+1528|Sogliola al vapore
+1529|Sogliola al forno
+1530|Sogliola lessata
+1531|Sogliola fritta
+1532|Razza in brodo aromatico
+1533|Rana pescatrice alla griglia
+1534|Sgombro affumicato
+1535|Eglefino affumicato
+1536|Pesce spada al forno
+1537|Rombo al forno
+1538|Nasello brasato
+1539|Eglefino alla griglia
+1540|Sardine alla griglia
+1541|Dentice, cotto
+1542|Scorfano, al vapore
+1543|Merluzzo d'Alaska affumicato
+1544|Merluzzo giallo (pollack), cotto
+1545|Salmone d'allevamento al microonde
+1546|Salmone d'allevamento lessato
+1547|Tanuta (pagro nero) al forno
+1548|Salmone alla griglia
+1549|Salmone d'allevamento al forno
+1550|Aringa affumicata sott'olio
+1551|Molva, cotta
+1552|Halibut di Groenlandia, al vapore
+1553|Sogliola alla griglia
+1554|Anguilla, cotta (media)
+1555|Anguilla al forno
+1556|Anguilla lessata
+1557|Luccio al forno
+1558|Carpa al forno
+1559|Pesce persico al forno
+1560|Trota al forno
+1561|Trota al vapore
+1562|Trota iridea d'allevamento al forno
+1563|Trota iridea d'allevamento al vapore
+1564|Filetti di pangasio, cotti
+1565|Trota d'allevamento affumicata
+1566|Branzino (spigola) al forno
+1567|Orata al forno
+1568|Persico trota (black bass), crudo
+1569|Merluzzo d'Alaska, crudo
+1570|Halibut atlantico, crudo
+1571|Aringa, cruda
+1572|Rana pescatrice, cruda
+1573|Salmone d'allevamento, crudo
+1574|Rombo selvatico, crudo
+1575|Merluzzo, crudo
+1576|Nasello, crudo
+1577|Merluzzo carbonaro surgelato, crudo
+1578|Filetto di nasello surgelato, crudo
+1579|Sgombro, crudo
+1580|Razza, cruda
+1581|Tonno, crudo
+1582|Platessa, cruda
+1583|Limanda, cruda
+1584|Sogliola, cruda
+1585|Scorfano, crudo
+1586|Tonno pinna gialla, crudo
+1587|Sardine, crude
+1588|Tonnetto striato (skipjack), crudo
+1589|Tonno rosso, crudo
+1590|Branzino (spigola), crudo
+1591|Gattuccio di mare, crudo
+1592|Spigola atlantica, cruda
+1593|Tonno bianco (alalunga), crudo
+1594|Acciughe (alici), crude
+1595|Orata selvatica, cruda
+1596|Pesce spada, crudo
+1597|Eperlano, crudo
+1598|Rombo giallo, crudo
+1599|Triglia di scoglio, cruda
+1600|Orata d'allevamento, cruda
+1601|Cefalo (muggine), crudo
+1602|Trota di mare, cruda
+1603|Merlano, crudo
+1604|Baccala' (merluzzo salato essiccato)
+1605|Tanuta (pagro nero), cruda
+1606|Boga, cruda
+1607|Palamita, cruda
+1608|Lanzardo (sgombro cavallo), crudo
+1609|Dentice, crudo
+1610|Pesce San Pietro, crudo
+1611|Gallinella (cappone), cruda
+1612|Ombrina, cruda
+1613|Capelin, crudo
+1614|Pagello occhialone, crudo
+1615|Triglia al vapore
+1616|Salpa, cruda
+1617|Sugarello (suro), crudo
+1618|Eglefino, crudo
+1619|Grongo, crudo
+1620|Granatiere, crudo
+1621|Merluzzo giallo (pollack), crudo
+1622|Molva, cruda
+1623|Busbana, cruda
+1624|Merluzzo carbonaro, crudo
+1625|Sogliola limanda, cruda
+1626|Fegato di merluzzo, crudo
+1627|Dentice tropicale (snapper), crudo
+1628|Pesce sciabola, crudo
+1629|Halibut di Groenlandia, crudo
+1630|Carangide (crevalle jack), crudo
+1631|Sugarello occhione, crudo
+1632|Salmone selvatico, crudo
+1633|Squalo, crudo
+1634|Aguglia, cruda
+1635|Lompo, crudo
+1636|Abramide, crudo
+1637|Salmerino artico, crudo
+1638|Bavosa lupa maculata
+1639|Spratto, crudo
+1640|Rombo chiodato, crudo
+1641|Coregone, crudo
+1642|Cernia, cruda
+1643|Molva azzurra, cruda
+1644|Lingua (sogliola tropicale), cruda
+1645|Rombo d'allevamento, crudo
+1646|Spigola mediterranea selvatica, cruda
+1647|Spigola mediterranea d'allevamento, cruda
+1648|Rana pescatrice (budegassa), cruda
+1649|Scorfano di Norvegia, crudo
+1650|Granatiere, crudo
+1651|Granatiere azzurro (hoki), crudo
+1652|Capone gallinella, crudo
+1653|Nasello del Capo, crudo
+1654|Sugarello magro (primavera-estate), crudo
+1655|Sugarello grasso (autunno-inverno), crudo
+1656|Aringa magra, cruda
+1657|Aringa grassa, cruda
+1658|Latterini da friggere, crudi
+1659|Verdesca, filetto senza pelle, crudo
+1660|Triglia, filetto con pelle, surgelato, crudo
+1661|Carpa d'allevamento, cruda
+1662|Trota d'allevamento, cruda
+1663|Trota iridea d'allevamento, cruda
+1664|Pesce persico, crudo
+1665|Luccio, crudo
+1666|Storione, crudo
+1667|Anguilla, cruda
+1668|Pesce gatto, crudo
+1669|Tilapia, cruda
+1670|Trota salmonata, cruda
+1671|Bottatrice, cruda
+1672|Lucioperca, crudo
+1673|Persico del Nilo, crudo
+1674|Capesante con corallo, cotte
+1675|Gamberetti, cotti
+1676|Gamberi o mazzancolle, cotti
+1677|Astice, lessato
+1678|Cozze, lessate
+1679|Buccine (lumache di mare), cotte
+1680|Aragosta, lessata
+1681|Granchio, lessato
+1682|Vongole, lessate
+1683|Gamberi di fiume, cotti
+1684|Calamari, lessati
+1685|Crostacei o molluschi (media)
+1686|Polpo, cotto
+1687|Frutti di mare surgelati, cotti
+1688|Calamari fritti o in padella
+1689|Lumache, senza grassi, cotte
+1690|Calamari, crudi
+1691|Capesante con corallo, crude
+1692|Lumache, crude
+1693|Astice, crudo
+1694|Ostriche, crude
+1695|Cozze, crude
+1696|Aragosta, cruda
+1697|Seppia, cruda
+1698|Vongole, crude
+1699|Polpo, crudo
+1700|Buccine (lumache di mare), crude
+1701|Gamberi o mazzancolle, crudi
+1702|Scampi, crudi
+1703|Cozze mediterranee, crude
+1704|Gamberi di fiume, crudi
+1705|Ostriche concave del Pacifico, crude
+1706|Ostriche piatte, crude
+1707|Gamberi surgelati, crudi
+1708|Granchio, crudo
+1709|Abalone (orecchia di mare), crudo
+1710|Capesante senza corallo, crude
+1711|Capesante americane senza corallo, crude
+1712|Capesante del Peru' senza corallo, crude
+1713|Gambero rosa di profondita', crudo
+1714|Cosce di rana, crude
+1715|Rillettes di granchio, confezionate
+1716|Rillettes di pesce, confezionate
+1717|Rillettes di salmone, confezionate
+1718|Rillettes di tonno, confezionate
+1719|Rillettes di sgombro, confezionate
+1720|Terrina di pesce, confezionata
+1721|Terrina di frutti di mare, confezionata
+1722|Taramasalata, confezionata
+1723|Anelli di calamaro fritti (alla romana)
+1724|Polpa di granchio in scatola, sgocciolata
+1725|Scampi impanati fritti
+1726|Frittelle di gamberi
+1727|Cozze in scatola, sgocciolate
+1728|Lumache al burro di prezzemolo, cotte
+1729|Cozze al pomodoro (alla catalana), in scatola, sgocciolate
+1730|Frittelle di pesce caraibiche (accra)
+1731|Carpaccio di salmone marinato
+1732|Filetti di sgombro grigliati al naturale, in scatola
+1733|Filetti di acciuga arrotolati con capperi, sgocciolati
+1734|Filetti di acciuga sott'olio, sgocciolati
+1735|Platessa impanata fritta
+1736|Uova di lompo
+1737|Caviale
+1738|Aringhe marinate (rollmops)
+1739|Sogliola limanda impanata fritta
+1740|Sardine al pomodoro in scatola, sgocciolate
+1741|Crocchette, frittelle o bastoncini di pesce, fritti
+1742|Pesce impanato surgelato, crudo
+1743|Pesce impanato fritto
+1744|Sardine sott'olio in scatola, sgocciolate
+1745|Sardine al pomodoro in scatola, sgocciolate
+1746|Tonno al naturale in scatola, sgocciolato
+1747|Sardine all'olio d'oliva in scatola, sgocciolate
+1748|Surimi (bastoncini di granchio)
+1749|Uova di merluzzo affumicate
+1750|Tonno bianco al vapore
+1751|Filetti di sgombro al pomodoro in scatola, sgocciolati
+1752|Filetti di sgombro alla senape in scatola, sgocciolati
+1753|Filetti di sgombro al vino bianco in scatola, sgocciolati
+1754|Salmone in scatola, sgocciolato
+1755|Sgombro in salamoia in scatola, sgocciolato
+1756|Merlano impanato
+1757|Fegato di merluzzo in scatola, sgocciolato
+1758|Acciughe sotto sale
+1759|Tonno bianco all'olio d'oliva in scatola, sgocciolato
+1760|Tonno in trancio all'olio di girasole, sgocciolato
+1761|Tonno pinna gialla in salamoia, sgocciolato
+1762|Sgombro marinato
+1763|Alici marinate, confezionate
+1764|Filetti di sardina senza lische all'olio d'oliva, sgocciolati
+1765|Surimi ripieno di formaggio
+1766|Tonno sbriciolato al pomodoro, sgocciolato
+1767|Tonno alla catalana o al pomodoro, in scatola
+1768|Tonno sbriciolato all'olio di girasole, sgocciolato
+1769|Uova di salmone
+1770|Albume d'uovo, cotto
+1771|Tuorlo d'uovo, cotto
+1772|Uovo sodo
+1773|Uovo in camicia
+1774|Uovo alla coque
+1775|Uovo fritto, salato
+1776|Uova strapazzate con grassi
+1777|Uovo all'occhio di bue senza grassi
+1778|Uovo, crudo
+1779|Albume d'uovo, crudo
+1780|Tuorlo d'uovo, crudo
+1781|Uovo di quaglia, crudo
+1782|Uovo d'anatra, crudo
+1783|Uovo d'oca, crudo
+1784|Uovo di tacchina, crudo
+1785|Tuorlo d'uovo in polvere
+1786|Albume d'uovo in polvere
+1787|Uovo in polvere
+1788|Omelette al formaggio
+1789|Omelette con pancetta
+1790|Omelette ai funghi
+1791|Omelette alle erbe
+1792|Tortilla spagnola (frittata di patate e cipolle), confezionata
+1793|Frittata con verdure, formaggio o carne
+1794|Proteine di soia testurizzate, reidratate
+1795|Tofu al naturale
+1796|Tofu affumicato
+1797|Burger o bocconcini di soia e frumento (vegani)
+1798|Burger o bocconcini di soia e frumento (non vegani)
+1799|Seitan
+1800|Latte intero UHT
+1801|Latte intero fresco pastorizzato
+1802|Latte 1,2% grassi con vitamina D, UHT
+1803|Latte 1,2% grassi multivitaminico, UHT
+1804|Latte UHT (grassi non specificati)
+1805|Latte parzialmente scremato UHT
+1806|Latte parzialmente scremato fresco
+1807|Latte scremato UHT
+1808|Latte scremato fresco
+1809|Latte parzialmente scremato delattosato
+1810|Latte di capra intero UHT
+1811|Latte di capra parzialmente scremato UHT
+1812|Latte di capra intero crudo
+1813|Latte di cavalla intero
+1814|Latte di pecora intero
+1815|Latte intero in polvere
+1816|Latte condensato non zuccherato
+1817|Latte condensato zuccherato
+1818|Latte parzialmente scremato in polvere
+1819|Latte scremato in polvere
+1820|Yogurt da bere aromatizzato 0% grassi, poco zuccherato, con L. casei
+1821|Yogurt da bere aromatizzato zuccherato
+1822|Yogurt da bere aromatizzato con L. casei
+1823|Yogurt da bere aromatizzato con vitamina D
+1824|Yogurt da bere alla frutta zuccherato
+1825|Yogurt da bere alla frutta con vitamina D
+1826|Yogurt da bere bianco zuccherato con L. casei
+1827|Latte fermentato aromatizzato zuccherato con bifidus
+1828|Latte fermentato alla frutta 0% con dolcificante e bifidus
+1829|Latte fermentato alla frutta zuccherato con bifidus
+1830|Latte fermentato alla frutta 0% con steroli vegetali
+1831|Latte fermentato bianco 0% con bifidus
+1832|Latte fermentato bianco con bifidus
+1833|Latte fermentato su strato di frutta, zuccherato, con bifidus
+1834|Yogurt greco di pecora
+1835|Yogurt greco su strato di frutta
+1836|Yogurt di pecora aromatizzato zuccherato
+1837|Yogurt di pecora bianco, 3% grassi
+1838|Yogurt di capra bianco, circa 5% grassi
+1839|Yogurt su strato di frutta zuccherato
+1840|Yogurt ai cereali 0% grassi
+1841|Yogurt aromatizzato 0% con dolcificante
+1842|Yogurt aromatizzato zuccherato
+1843|Yogurt cremoso aromatizzato zuccherato
+1844|Yogurt aromatizzato zuccherato con vitamina D
+1845|Yogurt ai cereali
+1846|Yogurt cremoso con scaglie di cioccolato
+1847|Yogurt alla frutta 0% con dolcificante
+1848|Yogurt alla frutta 0% con dolcificante e vitamina D
+1849|Yogurt alla frutta zuccherato
+1850|Yogurt cremoso alla frutta zuccherato
+1851|Yogurt alla frutta zuccherato con vitamina D
+1852|Yogurt bianco
+1853|Yogurt bianco 0% grassi
+1854|Yogurt bianco 0% con vitamina D
+1855|Yogurt bianco 0% zuccherato con vitamina D
+1856|Yogurt bianco cremoso
+1857|Yogurt bianco zuccherato
+1858|Yogurt bianco (media)
+1859|Yogurt bianco o alla frutta (media)
+1860|Yogurt alla frutta (media)
+1861|Yogurt proteico su strato di frutta
+1862|Yogurt alla frutta o aromatizzato 0% (media)
+1863|Yogurt alla frutta o aromatizzato intero (media)
+1864|Yogurt alla frutta o aromatizzato con dolcificante (media)
+1865|Yogurt alla frutta o aromatizzato zuccherato (media)
+1866|Yogurt alla frutta o aromatizzato zuccherato intero (media)
+1867|Yogurt alla frutta o aromatizzato (media)
+1868|Latte fermentato da bere bianco, scremato
+1869|Latte fermentato da bere bianco, intero
+1870|Yogurt greco bianco
+1871|Yogurt greco aromatizzato
+1872|Kefir
+1873|Yogurt di pecora intero bianco
+1874|Quark (formaggio fresco) bianco o alla frutta (media)
+1875|Petit suisse aromatizzato, latte parzialmente scremato
+1876|Formaggio fresco cremoso con salsa di frutta
+1877|Formaggio fresco cremoso 0% grassi
+1878|Formaggio fresco cremoso circa 6% grassi
+1879|Formaggio fresco con panna montata su strato di frutta
+1880|Formaggio fresco spalmabile bianco 0% grassi
+1881|Formaggio fresco bianco 0% con vitamina D
+1882|Formaggio fresco bianco circa 3% grassi
+1883|Formaggio fresco bianco 3% con bifidus
+1884|Formaggio fresco bianco 3% con vitamina D
+1885|Formaggio fresco bianco cremoso circa 8% grassi
+1886|Formaggio fresco con panna montata, 10% grassi
+1887|Formaggio fresco aromatizzato zuccherato 0%
+1888|Formaggio fresco aromatizzato zuccherato 3%
+1889|Formaggio fresco aromatizzato zuccherato 3% con bifidus
+1890|Formaggio fresco con scaglie di cioccolato, 7% grassi
+1891|Formaggio fresco alla frutta poco zuccherato 0%
+1892|Formaggio fresco alla frutta zuccherato 0%
+1893|Formaggio fresco alla frutta zuccherato 3%
+1894|Formaggio fresco alla frutta zuccherato 3% con bifidus
+1895|Formaggio fresco cremoso alla frutta zuccherato, circa 7% grassi
+1896|Petit suisse alla frutta, 2-3% grassi
+1897|Petit suisse alla frutta con calcio e vitamina D
+1898|Petit suisse bianco 0% grassi
+1899|Petit suisse bianco circa 4% grassi
+1900|Mousse di formaggio fresco su frutta 0%, dolcificata
+1901|Petit suisse bianco circa 9% grassi
+1902|Petit suisse aromatizzato o alla frutta con calcio e vitamina D
+1903|Formaggio fresco alla frutta poco zuccherato 3%
+1904|Budino alla crema light, da frigo
+1905|Creme caramel (flan all'uovo), da frigo
+1906|Latte cagliato aromatizzato, da frigo
+1907|Budino aromatizzato al caramello, da frigo
+1908|Budino aromatizzato, da frigo
+1909|Budino con panna montata (cioccolato, caffe', caramello, vaniglia)
+1910|Budino light poco zuccherato, da frigo
+1911|Panna cotta, da frigo
+1912|Budino di semolino con uvetta e caramello
+1913|Budino di riso al caramello, da frigo
+1914|Milkshake, fast food
+1915|Budino al cioccolato, da frigo
+1916|Mousse al cioccolato, da frigo
+1917|Crema al caramello, da frigo
+1918|Crema all'uovo in vasetto (cioccolato, vaniglia...), da frigo
+1919|Budino di riso al latte, da frigo
+1920|Creme brulee, da frigo
+1921|Budino alla vaniglia, in scatola
+1922|Isola galleggiante (meringa su crema inglese), da frigo
+1923|Budino di semolino, da frigo
+1924|Mousse di frutta, da frigo
+1925|Budino alla vaniglia, da frigo
+1926|Budino da frigo (media)
+1927|Mousse con panna montata (cioccolato, caffe', caramello, vaniglia)
+1928|Budino al caffe', da frigo
+1929|Budino al caramello, da frigo
+1930|Budino in scatola (media)
+1931|Budino al cioccolato, in scatola
+1932|Budino (media)
+1933|Cheesecake, confezionata
+1934|Tiramisu', confezionato
+1935|Mousse di castagne, confezionata
+1936|Profiteroles con crema e cioccolato, confezionati
+1937|Budino di semolino, in scatola
+1938|Mousse al cioccolato, confezionata
+1939|Clafoutis alla frutta, confezionato
+1940|Coppa gelato alla frutta (liegeois), confezionata
+1941|Torta di riso, in scatola
+1942|Tortino al cioccolato fondente con crema inglese, confezionato
+1943|Tortino al cioccolato dal cuore morbido, da frigo
+1944|Pane francese dolce (french toast)
+1945|Zabaione analcolico (eggnog)
+1946|Crema pasticcera
+1947|Dessert di soia alla frutta con calcio, confezionato
+1948|Dessert di soia bianco, confezionato
+1949|Dessert di soia bianco con calcio, confezionato
+1950|Dessert di soia alla frutta, confezionato
+1951|Dessert di soia alle mandorle, confezionato
+1952|Dessert di soia aromatizzato con calcio, confezionato
+1953|Dessert di soia aromatizzato, confezionato
+1954|Dessert vegetale (mandorla, avena, canapa, cocco, riso) aromatizzato
+1955|Dessert vegetale senza soia alla frutta con calcio
+1956|Mousse al cioccolato vegetale, confezionata
+1957|Formaggio (media)
+1958|Camembert
+1959|Formaggio a crosta fiorita (tipo Camembert)
+1960|Camembert a latte crudo
+1961|Formaggio a crosta fiorita doppia panna, circa 30% grassi
+1962|Formaggio tipo Camembert light (5-11% grassi)
+1963|Coulommiers
+1964|Formaggio tipo Coulommiers light, circa 11% grassi
+1965|Formaggio tipo Camembert light, circa 5% grassi
+1966|Brie
+1967|Brie de Meaux
+1968|Brie de Melun
+1969|Carre' de l'Est
+1970|Chaource
+1971|Maroilles industriale
+1972|Maroilles artigianale
+1973|Neufchatel
+1974|Formaggio a crosta fiorita tripla panna, circa 40% grassi
+1975|Formaggio a crosta lavata (media)
+1976|Formaggio a crosta lavata light, circa 13% grassi
+1977|Maroilles
+1978|Livarot
+1979|Epoisses
+1980|Munster
+1981|Langres
+1982|Pont l'Eveque
+1983|Reblochon
+1984|Formaggio a crosta lavata pastorizzato (tipo Vieux pane')
+1985|Saint-Marcellin
+1986|Formaggio a crosta mista (lavata, fiorita, colorata)
+1987|Vacherin o Mont d'Or
+1988|Saint-Felicien
+1989|Boulette d'Avesnes
+1990|Formaggio di capra a latte crudo
+1991|Formaggio di capra pastorizzato
+1992|Formaggio di capra
+1993|Caprino a latte crudo
+1994|Formaggio di capra semistagionato
+1995|Tronchetto di capra
+1996|Tronchetto di capra light
+1997|Formaggio di capra a crosta fiorita, pastorizzato
+1998|Formaggio di capra stagionato
+1999|Formaggio di capra a crosta fiorita (tipo Camembert)
+2000|Formaggio di pecora a crosta fiorita (tipo Camembert)
+2001|Chabichou (capra)
+2002|Pelardon (capra)
+2003|Crottin di capra a latte crudo
+2004|Crottin di capra
+2005|Crottin de Chavignol (capra)
+2006|Picodon (capra)
+2007|Pouligny Saint-Pierre (capra)
+2008|Sainte Maure (capra)
+2009|Selles-sur-Cher (capra)
+2010|Chevrot (capra)
+2011|Rocamadour (capra)
+2012|Valencay (capra)
+2013|Roquefort (pecora)
+2014|Fourme de Montbrison
+2015|Formaggio erborinato vaccino
+2016|Bleu d'Auvergne
+2017|Fourme d'Ambert
+2018|Bleu des Causses
+2019|Gorgonzola
+2020|Bleu de Gex (erborinato del Giura)
+2021|Bleu de Bresse
+2022|Bleu de Bresse light, circa 15% grassi
+2023|Formaggio a pasta dura (media)
+2024|Beaufort
+2025|Comte'
+2026|Abondance
+2027|Groviera francese IGP
+2028|Groviera (Gruyere)
+2029|Emmental
+2030|Formaggio tipo emmental light
+2031|Emmental grattugiato
+2032|Ossau-Iraty (pecora)
+2033|Parmigiano Reggiano
+2034|Fontina
+2035|Grana Padano
+2036|Formaggio tipo Maasdam light, circa 14% grassi
+2037|Provolone
+2038|Formaggio in crosta di cera (tipo Babybel)
+2039|Cantal semistagionato
+2040|Cantal, Salers o Laguiole
+2041|Salers
+2042|Cheddar
+2043|Edam
+2044|Mimolette giovane
+2045|Gouda
+2046|Mimolette semistagionata
+2047|Mimolette stagionata
+2048|Mimolette
+2049|Formaggio tipo Maasdam, circa 27% grassi
+2050|Mimolette extra stagionata
+2051|Morbier
+2052|Formaggio dei Pirenei (pecora)
+2053|Saint-Nectaire latteria
+2054|Formaggio da raclette
+2055|Saint-Nectaire fattoria
+2056|Saint-Nectaire
+2057|Saint-Paulin (semiduro)
+2058|Toma vaccina
+2059|Toma di montagna o di Savoia
+2060|Toma light, circa 13% grassi
+2061|Asiago
+2062|Formaggio corso di pecora a pasta molle
+2063|Toma delle Bauges DOP
+2064|Pecorino semistagionato
+2065|Ricotta di pecora (da siero)
+2066|Formaggio fuso a fette (sottilette)
+2067|Formaggino fuso, circa 20% grassi
+2068|Formaggio fuso doppia panna, circa 31% grassi
+2069|Cancoillotte (formaggio fuso)
+2070|Formaggio fuso con formaggio fresco e noci
+2071|Snack di formaggio fuso con grissini, per bambini
+2072|Formaggio tipo feta vaccino
+2073|Feta di pecora
+2074|Formaggio tipo feta vaccino sott'olio e spezie
+2075|Feta DOP
+2076|Formaggio spalmabile, circa 25% grassi (tipo Philadelphia)
+2077|Formaggio spalmabile, circa 20% grassi
+2078|Caprino fresco pastorizzato
+2079|Caprino fresco a latte crudo
+2080|Caprino fresco
+2081|Caprino spalmabile
+2082|Formaggio spalmabile aromatizzato (aglio ed erbe), 30-40% grassi
+2083|Mascarpone
+2084|Ricotta
+2085|Mozzarella vaccina (fior di latte)
+2086|Mozzarella di bufala
+2087|Spalmabile vegetale di soia, confezionato
+2088|Formaggio vegetale di anacardi, confezionato
+2089|Formaggio vegetale senza soia, confezionato
+2090|Panna (media)
+2091|Panna acida densa 30% grassi
+2092|Panna di Isigny
+2093|Panna da cucina liquida 30% grassi, UHT
+2094|Panna montata spray
+2095|Panna da cucina light 15-20%, UHT
+2096|Panna densa light 15-20%
+2097|Panna light 4-8% grassi
+2098|Panna fresca liquida 15-20%
+2099|Succo d'ananas da concentrato
+2100|Succo multifrutti ACE multivitaminico
+2101|Succo di frutta (media)
+2102|Succo di carota
+2103|Succo di limone spremuto
+2104|Succo multifrutti all'arancia multivitaminico
+2105|Succo d'arancia da concentrato
+2106|Spremuta d'arancia
+2107|Succo di mela da concentrato
+2108|Succo di pompelmo da concentrato
+2109|Succo d'uva
+2110|Succo di melagrana
+2111|Succo di prugna
+2112|Succo d'uva da concentrato
+2113|Succo di mango fresco
+2114|Succo di frutto della passione fresco
+2115|Spremuta di pompelmo
+2116|Succo di pomodoro, 3 g sale/L
+2117|Succo di pompelmo
+2118|Succo di limone
+2119|Succo di lime spremuto
+2120|Succo di lime
+2121|Succo di pomodoro salato, 6 g/L
+2122|Succo e polpa di frutta mista
+2123|Succo di mandarino o clementina
+2124|Succo di frutta mista
+2125|Succo di frutta mista a base d'uva
+2126|Succo di frutta mista a base d'arancia
+2127|Succo di melagrana fresco
+2128|Succo di frutta mista a base di mela
+2129|Succo di frutta mista a base di mela con vitamine
+2130|Succo di frutta e verdura
+2131|Succo di pomodoro (media)
+2132|Succo di frutta mista da concentrato
+2133|Succo d'arancia 100%
+2134|Succo di frutta mista da concentrato multivitaminico
+2135|Succo di frutta 100% (media)
+2136|Succo d'ananas 100%
+2137|Succo di mela 100%
+2138|Succo di verdura (media)
+2139|Succo di frutta da concentrato (media)
+2140|Succo d'arancia rossa
+2141|Smoothie (frullato di frutta)
+2142|Nettare di frutta a base di mela
+2143|Nettare di frutta a base di mela con vitamine
+2144|Succo di albicocca (nettare)
+2145|Nettare di papaya
+2146|Succo di pera (nettare)
+2147|Nettare multifrutti multivitaminico
+2148|Nettare multifrutti
+2149|Nettare a base d'arancia con vitamine
+2150|Nettare a base d'arancia
+2151|Nettare di frutta poco zuccherato
+2152|Nettare di mela
+2153|Nettare di frutto della passione
+2154|Nettare di banana
+2155|Nettare di guava
+2156|Nettare di mango
+2157|Succo di pesca (nettare)
+2158|Nettare d'ananas
+2159|Nettare d'arancia
+2160|Bibita gassata zero zuccheri con dolcificanti
+2161|Gazzosa o limonata zuccherata
+2162|Acqua di cocco
+2163|Acqua aromatizzata zuccherata
+2164|Acqua tonica zero
+2165|Acqua tonica con zucchero e dolcificanti
+2166|Te' freddo con zucchero e dolcificanti
+2167|Limonata con zucchero e dolcificanti
+2168|Coca cola (cola zuccherata)
+2169|Aranciata o bibita gassata alla frutta (10-50% succo)
+2170|Bibita alla frutta non gassata zero zuccheri
+2171|Bibita alla frutta non gassata zuccherata (meno del 10% succo)
+2172|Bibita alla frutta non gassata con zucchero e dolcificanti
+2173|Kombucha
+2174|Bibita gassata zuccherata (senza succo)
+2175|Acqua aromatizzata senza zuccheri
+2176|Bevanda analcolica (media)
+2177|Acqua aromatizzata con dolcificanti
+2178|Bibita gassata alla frutta con zucchero e dolcificanti
+2179|Bibita gassata alla frutta (10-50% succo) con zucchero e dolcificanti
+2180|Limonata zero con dolcificanti
+2181|Cola con zucchero e dolcificanti
+2182|Gazzosa con sciroppo
+2183|Bibita gassata alla frutta zuccherata
+2184|Bibita gassata alla frutta zuccherata (meno del 10% succo)
+2185|Bibita gassata alla frutta zero (10-50% succo)
+2186|Sciroppo zero diluito in acqua
+2187|Sciroppo zuccherato (menta, fragola...) diluito in acqua
+2188|Coca cola zero (cola con dolcificanti)
+2189|Te' freddo (media)
+2190|Cola (media)
+2191|Te' freddo zero con dolcificanti
+2192|Cola zuccherata senza caffeina
+2193|Cola zero con caffeina
+2194|Te' freddo zuccherato (tipo Estathe')
+2195|Bibita gassata con zucchero e dolcificanti
+2196|Bibita alla frutta non gassata poco zuccherata
+2197|Bibita alla frutta non gassata zuccherata
+2198|Bibita alla frutta non gassata (10-50% succo) zuccherata
+2199|Bibita gassata alla frutta zero (meno del 10% succo)
+2200|Bibita gassata alla mela senza zuccheri aggiunti
+2201|Acqua tonica zuccherata
+2202|Bibita gassata alla frutta senza zuccheri ne' dolcificanti
+2203|Energy drink zuccherato
+2204|Energy drink zero
+2205|Succo di frutta e latte
+2206|Latte aromatizzato zuccherato con vitamine
+2207|Latte al cacao zuccherato con vitamine
+2208|Latte alla fragola zuccherato con vitamina D
+2209|Latte o crema di cocco
+2210|Bevanda di mandorla non zuccherata
+2211|Bevanda di mandorla zuccherata con calcio
+2212|Bibita alla frutta non gassata zero (10-50% succo)
+2213|Bevanda di soia naturale
+2214|Bevanda di soia naturale con calcio
+2215|Bevanda di soia aromatizzata zuccherata
+2216|Bevanda di soia aromatizzata con calcio
+2217|Bevanda di riso naturale
+2218|Bevanda d'avena naturale
+2219|Bevanda di castagne
+2220|Bevanda di cocco naturale
+2221|Bevanda di soia con succo di frutta
+2222|Caffe' americano o filtro, senza zucchero
+2223|Te', senza zucchero
+2224|Tisana o infuso, senza zucchero
+2225|Caffe' decaffeinato, senza zucchero
+2226|Caffe' espresso, senza zucchero
+2227|Caffe' solubile decaffeinato, senza zucchero
+2228|Caffe' solubile, senza zucchero
+2229|Cioccolata o cacao solubile con latte parzialmente scremato
+2230|Cacao solubile con vitamine, con latte parzialmente scremato
+2231|Caffellatte o cappuccino, senza zucchero
+2232|Caffe' e cicoria solubile con latte, senza zucchero
+2233|Te' nero, senza zucchero
+2234|Te' verde, senza zucchero
+2235|Te' oolong, senza zucchero
+2236|Cicoria solubile con latte, senza zucchero
+2237|Caffe' e cicoria solubile in acqua, senza zucchero
+2238|Caffe' macinato
+2239|Caffe' solubile in polvere
+2240|Sciroppo zuccherato (da diluire)
+2241|Sciroppo zero (da diluire)
+2242|Caffe' decaffeinato solubile in polvere
+2243|Foglie di te'
+2244|Cacao amaro in polvere
+2245|Cacao zuccherato in polvere per bevande (tipo Nesquik)
+2246|Cacao maltato zuccherato in polvere (tipo Ovomaltina)
+2247|Caffe' e cicoria solubile in polvere
+2248|Cicoria solubile in polvere
+2249|Cappuccino solubile in polvere
+2250|Cappuccino al cioccolato solubile in polvere
+2251|Cacao zuccherato in polvere con vitamine e minerali
+2252|Cacao zuccherato in polvere con vitamine
+2253|Base al limone o lime per bevande, senza zucchero
+2254|Vino bianco dolce (passito)
+2255|Vino frizzante alla frutta
+2256|Spumante bianco (prosecco)
+2257|Champagne
+2258|Spumante bianco aromatizzato
+2259|Vino (media)
+2260|Vino rosso
+2261|Vino bianco secco
+2262|Vino rosato
+2263|Birra scura
+2264|Birra chiara (4-5 gradi)
+2265|Birra forte (oltre 8 gradi)
+2266|Sidro (media)
+2267|Sidro secco
+2268|Sidro dolce
+2269|Birra leggera (3 gradi)
+2270|Birra di frumento (weiss)
+2271|Birra speciale (5-6 gradi)
+2272|Birra d'abbazia o artigianale
+2273|Sidro
+2274|Sidro semisecco
+2275|Sidro aromatizzato
+2276|Birra analcolica
+2277|Pastis (liquore all'anice)
+2278|Acquavite o grappa
+2279|Gin
+2280|Liquore
+2281|Rum
+2282|Whisky
+2283|Aperitivo a base di vino
+2284|Vodka
+2285|Liquore all'anice diluito (1+5)
+2286|Aperitivo a base di vino liquoroso
+2287|Alcol puro
+2288|Marsala
+2289|Marsala all'uovo
+2290|Liquore di ribes nero (cassis)
+2291|Brandy, cognac o armagnac
+2292|Calvados
+2293|Sake' (vino di riso)
+2294|Cocktail a base di rum
+2295|Cocktail a base di whisky
+2296|Sangria
+2297|Kir (vino bianco e liquore di ribes)
+2298|Kir royal (champagne e liquore di ribes)
+2299|Punch, 16% alcol
+2300|Cocktail analcolico
+2301|Radler (birra e limonata)
+2302|Radler confezionato (meno di 1 grado)
+2303|Dolcificante aspartame in compresse
+2304|Aspartame in polvere
+2305|Codette colorate (zuccherini)
+2306|Miele
+2307|Zucchero bianco
+2308|Zucchero di canna
+2309|Sciroppo d'acero
+2310|Zucchero vanigliato
+2311|Caramello liquido
+2312|Dolcificante saccarina
+2313|Melassa di canna
+2314|Zucchero light con aspartame
+2315|Fruttosio
+2316|Dolcificante stevia
+2317|Sciroppo d'agave
+2318|Barretta di cioccolato con biscotto (tipo Twix, KitKat)
+2319|Barretta ricoperta di cioccolato senza biscotto (tipo Mars, Snickers)
+2320|Barretta al cocco ricoperta di cioccolato (tipo Bounty)
+2321|Cioccolato al latte
+2322|Cioccolato fondente meno del 70%
+2323|Cioccolato al latte con cereali soffiati
+2324|Cioccolato bianco
+2325|Snack al cioccolato con ripieno al latte (tipo Kinder)
+2326|Cioccolato al latte con frutta secca (nocciole, mandorle, uvetta)
+2327|Cioccolato al latte senza zucchero con dolcificanti
+2328|Cioccolato bianco con frutta secca
+2329|Cioccolato fondente senza zucchero con dolcificanti
+2330|Crema spalmabile al cacao e nocciole (tipo Nutella)
+2331|Confetti di cioccolato (tipo M&M's, Smarties)
+2332|Arachidi ricoperte di cioccolato e zucchero
+2333|Cioccolatini ripieni di nocciole o pralinato
+2334|Cioccolatini alle nocciole ripieni di pralinato (tipo Ferrero Rocher)
+2335|Cioccolato fondente alla frutta (arancia, lampone, pera)
+2336|Cioccolato fondente con frutta secca
+2337|Cioccolato con frutta secca
+2338|Cioccolatini fondenti ripieni alla menta
+2339|Snack al cioccolato con ripieno al latte
+2340|Cioccolato fondente oltre il 70%
+2341|Cioccolato al latte ripieno
+2342|Cioccolato fondente ripieno di pralinato
+2343|Cioccolato al latte ripieno di pralinato
+2344|Cioccolato fondente da cucina (oltre il 40%)
+2345|Barretta di cioccolato con wafer
+2346|Toblerone al latte con torrone
+2347|Snack al cioccolato con pan di spagna e ripieno al latte (tipo Kinder Delice)
+2348|Barretta di cioccolato
+2349|Caramelle (tutti i tipi)
+2350|Gomme da masticare con zucchero
+2351|Gelatine di frutta
+2352|Scorze d'arancia candite
+2353|Marron glace'
+2354|Canditi
+2355|Torrone
+2356|Confetti alle mandorle
+2357|Marshmallow
+2358|Gomme da masticare senza zucchero
+2359|Caramelle dure e lecca lecca
+2360|Caramelle gommose
+2361|Caramelle mou morbide
+2362|Calisson (dolcetto di melone e mandorle)
+2363|Marshmallow ricoperti di cioccolato
+2364|Caramelle mou dure
+2365|Gomme da masticare (media)
+2366|Marmellata o confettura (media)
+2367|Confettura (media)
+2368|Confettura di fragole
+2369|Confettura di albicocche
+2370|Confettura di ciliegie
+2371|Marmellata d'arance
+2372|Dulce de leche (crema di latte caramellata)
+2373|Confettura di prugne
+2374|Confettura di lamponi
+2375|Confettura di mirtilli
+2376|Preparazione di frutta zuccherata (meno della confettura classica)
+2377|Gelatina di frutta
+2378|Gelatina di ribes rosso
+2379|Confettura poco zuccherata (light)
+2380|Brioche o pan brioche
+2381|Viennoiserie (media)
+2382|Cornetto (croissant)
+2383|Cornetto semplice di pasticceria
+2384|Cornetto al burro di pasticceria
+2385|Cornetto alle mandorle
+2386|Panino al latte di panetteria
+2387|Panino al latte confezionato
+2388|Panino al latte con gocce di cioccolato, confezionato
+2389|Girella all'uvetta (pain aux raisins)
+2390|Saccottino al cioccolato di pasticceria
+2391|Saccottino al cioccolato confezionato
+2392|Brioche con gocce di cioccolato, confezionata
+2393|Brioche ripiena al cioccolato
+2394|Brioche ripiena alla frutta, confezionata
+2395|Brioche ripiena alla crema, confezionata
+2396|Brioche confezionata
+2397|Brioche
+2398|Brioche di pasticceria
+2399|Panettone (brioche natalizia con canditi), confezionato
+2400|Brioche al burro
+2401|Bigne' con granella di zucchero (chouquette)
+2402|Fagottino alle mele
+2403|Biscotto estruso ripieno al cioccolato
+2404|Biscotto estruso ripieno alla frutta
+2405|Amaretto morbido (macaron al cocco o mandorla)
+2406|Biscotti
+2407|Biscotti secchi semplici
+2408|Biscotti con vitamine
+2409|Biscotti con vitamine e minerali
+2410|Biscotti alla frutta iposodici
+2411|Biscotti alla frutta iposodici non zuccherati
+2412|Biscotti croccanti al cioccolato light
+2413|Biscotti ripieni alla frutta light
+2414|Biscotti speculoos
+2415|Biscotti con grassi vegetali
+2416|Assortimento di pasticcini e biscotti
+2417|Biscotti al burro (frollini)
+2418|Biscotti con tavoletta di cioccolato
+2419|Biscotti al burro con cioccolato
+2420|Biscotti al latte
+2421|Biscotti croccanti light senza cioccolato
+2422|Biscotti da colazione
+2423|Biscotti da colazione poco zuccherati
+2424|Biscotti al cioccolato, confezionati
+2425|Biscotti ripieni di marmellata o frutta
+2426|Biscotti ricoperti di cioccolato
+2427|Barretta biscotto alla frutta light
+2428|Biscotti da colazione al cioccolato
+2429|Biscotti da colazione ai cereali con vitamine
+2430|Frollini al burro (sable')
+2431|Frollini al burro e cioccolato
+2432|Pan di spagna al cioccolato confezionato (tipo Pan di Stelle merendina)
+2433|Tortina di frolla al cioccolato, confezionata
+2434|Frollini al cioccolato, confezionati
+2435|Frollini alla frutta
+2436|Biscotti con frutta secca
+2437|Fiorentini (biscotti al cioccolato e mandorle)
+2438|Biscotti di pasta frolla con meringa
+2439|Frollini al cocco
+2440|Pasta frolla (biscotti di pasta frolla)
+2441|Frollini alla frutta (mela, frutti rossi)
+2442|Frollini al cacao, cioccolato o pralinato
+2443|Biscotti merenda ripieni al latte o vaniglia
+2444|Biscotti merenda ripieni al cioccolato
+2445|Biscotti merenda ripieni alla frutta
+2446|Cialde senza ripieno
+2447|Wafer ripieni al cioccolato
+2448|Wafer ripieni alle nocciole o mandorle
+2449|Wafer semplici o alla vaniglia
+2450|Wafer alla frutta
+2451|Biscotti a sigaretta
+2452|Crepe dentelle (biscotti croccanti sottili)
+2453|Wafer al cioccolato, confezionati
+2454|Savoiardi
+2455|Lingue di gatto
+2456|Meringhe
+2457|Tegole alle mandorle
+2458|Biscotti sottili alla frutta
+2459|Biscotti di pasta sfoglia
+2460|Ventagli di pasta sfoglia (palmier)
+2461|Pan di spagna ricoperto di frutta, confezionato
+2462|Tortina ricoperta di frutta
+2463|Merendina morbida ripiena di frutta e glassata
+2464|Biscotti con gocce di cioccolato (cookies)
+2465|Cono gelato (cialda)
+2466|Merendina ripiena di frutta e ricoperta di cioccolato
+2467|Biscotti poco zuccherati
+2468|Cereali da colazione, grano soffiato al miele o caramello, con vitamine
+2469|Cereali da colazione al cioccolato, con vitamine
+2470|Cereali da colazione ricchi di fibre, con vitamine
+2471|Cereali da colazione zuccherati (media)
+2472|Muesli (media)
+2473|Corn flakes, con vitamine
+2474|Riso soffiato, con vitamine
+2475|Cereali ricchi di fibre al cioccolato, con vitamine
+2476|Fiocchi di frumento al cioccolato, con vitamine
+2477|Fiocchi di frumento al cioccolato
+2478|Riso soffiato al cioccolato
+2479|Cereali al cioccolato
+2480|Corn flakes
+2481|Cereali ripieni al cioccolato o nocciola, con vitamine
+2482|Cereali ripieni al cioccolato o nocciola
+2483|Cereali ripieni (non al cioccolato), con vitamine
+2484|Cereali dietetici semplici o al miele (tipo Special K), con vitamine
+2485|Cereali dietetici al cioccolato, con vitamine
+2486|Cereali dietetici alla frutta, con vitamine
+2487|Cereali dietetici con frutta secca, con vitamine
+2488|Cereali dietetici al cioccolato
+2489|Cereali dietetici alla frutta
+2490|Cereali dietetici semplici
+2491|Cereali zuccherati con vitamine (media)
+2492|Cereali zuccherati senza vitamine aggiunte (media)
+2493|Corn flakes glassati (frosties)
+2494|Muesli croccante (granola) con frutta
+2495|Muesli croccante (granola) al cioccolato
+2496|Muesli in fiocchi con frutta, con vitamine
+2497|Muesli croccante con frutta, con vitamine
+2498|Muesli croccante al cioccolato, con vitamine
+2499|Muesli in fiocchi con frutta senza zucchero
+2500|Grano soffiato al cioccolato, con vitamine
+2501|Cereali molto ricchi di fibre (tipo All-Bran), con vitamine
+2502|Corn flakes glassati, con vitamine
+2503|Fiocchi di frumento con frutta secca, con vitamine
+2504|Muesli in fiocchi
+2505|Mais soffiato al miele
+2506|Kamut integrale soffiato
+2507|Riso soffiato al cioccolato, con vitamine
+2508|Mais soffiato al miele, con vitamine
+2509|Cereali soffiati integrali, con vitamine
+2510|Mix di cereali soffiati, con vitamine
+2511|Muesli croccante alla quinoa
+2512|Muesli in fiocchi con frutta
+2513|Muesli in fiocchi con vitamine (media)
+2514|Fiocchi d'avena
+2515|Muesli in fiocchi (media)
+2516|Barretta ai cereali e latte, con vitamine
+2517|Barretta ai cereali e frutta, con vitamine
+2518|Barretta ai cereali e cioccolato, con vitamine
+2519|Barretta ai cereali ipocalorica
+2520|Barretta ai cereali al cioccolato
+2521|Barretta ai cereali e frutta
+2522|Barretta ai cereali con mandorle o nocciole
+2523|Barretta ai cereali, cioccolato e frutta
+2524|Baba' al rum, confezionato
+2525|Torta (media)
+2526|Paris-Brest (bigne' con crema pralinata)
+2527|Foresta nera (pan di spagna al cioccolato e ciliegie)
+2528|Torta di pan di spagna con mousse di frutta
+2529|Torta Opera
+2530|Torta di pan di spagna con fragole o lamponi
+2531|Baba' al rum
+2532|Canele'
+2533|Macaron
+2534|Tronchetto di Natale
+2535|Brownie
+2536|Dolcetto al cocco
+2537|Pan di spagna
+2538|Plumcake (quattro quarti)
+2539|Plumcake al burro, confezionato
+2540|Plumcake confezionato
+2541|Torta al limone
+2542|Far breton (dolce bretone con prugne)
+2543|Kouign-amann (dolce bretone al burro caramellato)
+2544|Pan di zenzero
+2545|Pan di zenzero ripieno
+2546|Baklava
+2547|Corna di gazzella (dolce orientale alle mandorle)
+2548|Bigne' alla crema
+2549|Bigne' alla panna
+2550|Bigne' alla crema pasticcera
+2551|Eclair
+2552|Crostata di frutta con crema pasticcera
+2553|Torta di mele alla normanna
+2554|Crostata al limone
+2555|Torta o crostata di mele
+2556|Crostata di fragole
+2557|Crumble di mele
+2558|Crostata di albicocche
+2559|Crostata ai frutti rossi
+2560|Tarte Tatin
+2561|Crostata al cioccolato di pasticceria
+2562|Crostata di frutta
+2563|Torta flan all'uovo
+2564|Charlotte alla frutta
+2565|Torta al cioccolato
+2566|Tortino morbido al cioccolato, confezionato
+2567|Torta allo yogurt
+2568|Torta al formaggio fresco (cheesecake)
+2569|Torta morbida semplice (tipo pan di spagna)
+2570|Galette des rois
+2571|Galette des rois alla frangipane (sfoglia con pasta di mandorle)
+2572|Crepe semplice confezionata, da frigo
+2573|Crepe semplice confezionata
+2574|Crepe di grano saraceno semplice, confezionata
+2575|Torta basca alla crema
+2576|Torta basca alle ciliegie
+2577|Crepe allo zucchero, confezionata
+2578|Crepe alla marmellata, fatta in casa
+2579|Crepe alla Nutella o al cioccolato, fatta in casa
+2580|Crepe al cioccolato, confezionata
+2581|Crepe alle fragole, confezionata
+2582|Cialda sottile ripiena al miele, confezionata
+2583|Waffle di pasticceria
+2584|Waffle morbido di Bruxelles, semplice o con zucchero
+2585|Waffle morbido di Bruxelles al cioccolato
+2586|Cialda croccante semplice o zuccherata
+2587|Cialda croccante al cioccolato
+2588|Ciambella fritta (bombolone) semplice
+2589|Bombolone alla marmellata
+2590|Bombolone alla frutta, confezionato
+2591|Bombolone al cioccolato, confezionato
+2592|Dolce di pasticceria (media)
+2593|Plumcake alla frutta candita, confezionato
+2594|Torta marmorizzata, confezionata
+2595|Tortina di frolla alla frutta, confezionata
+2596|Merendina morbida alla frutta, confezionata
+2597|Merendina morbida con frutta secca, confezionata
+2598|Merendina morbida al cioccolato o al latte, confezionata
+2599|Merendina ricoperta di cioccolato, confezionata
+2600|Rotolino di pan di spagna alla frutta, confezionato
+2601|Muffin ai mirtilli o al cioccolato
+2602|Madeleine al burro, confezionata
+2603|Madeleine al cioccolato, confezionata
+2604|Madeleine
+2605|Crostata di pere e mandorle (Bourdaloue)
+2606|Financier (dolcetto alle mandorle)
+2607|Torta alle mandorle, confezionata
+2608|Millefoglie
+2609|Gelato, sorbetto o ghiacciolo (media)
+2610|Gelato ricoperto di cioccolato
+2611|Gelato su stecco ricoperto di cioccolato (tipo Magnum)
+2612|Cono gelato confezionato
+2613|Gelato in vaschetta
+2614|Frozen yogurt
+2615|Gelato premium in vaschetta
+2616|Gelato premium in coppetta
+2617|Mini cono gelato
+2618|Coppetta di gelato
+2619|Gelato in vaschetta o coppetta (media)
+2620|Coppetta di gelato per bambini
+2621|Sorbetto su stecco
+2622|Sorbetto in vaschetta
+2623|Sorbetto in coppetta
+2624|Ghiacciolo
+2625|Sorbetto nel cono
+2626|Profiteroles con gelato alla vaniglia e cioccolato
+2627|Pesca Melba (gelato alla vaniglia e salsa di lamponi)
+2628|Semifreddo con meringa (vacherin)
+2629|Coppa gelato sundae
+2630|Torta gelato di sfoglia da condividere
+2631|Omelette norvegese (baked Alaska)
+2632|Pera Belle Helene (pera, gelato e cioccolato caldo)
+2633|Torrone gelato (semifreddo al torrone)
+2634|Limone o arancia ripieni di sorbetto
+2635|Coppa gelato caffe' o cioccolato con panna
+2636|Tronchetto gelato
+2637|Coppa gelato tipo pesca Melba o pera Belle Helene
+2638|Burro 82% grassi, non salato
+2639|Burro chiarificato (ghee)
+2640|Burro 80% grassi, leggermente salato
+2641|Burro salato 80% grassi
+2642|Burro spalmabile 82% grassi, non salato
+2643|Burro light 60-62% grassi, non salato
+2644|Burro light 60-62% grassi, leggermente salato
+2645|Burro spalmabile light (media)
+2646|Burro semisalato (media)
+2647|Burro non salato (media)
+2648|Burro light 39-41% grassi, non salato
+2649|Spalmabile al latte 25% grassi, light
+2650|Spalmabile al latte 20% grassi, light
+2651|Burro di cacao
+2652|Olio o grasso di cocco
+2653|Olio di cocco raffinato
+2654|Grasso vegetale solido per friggere
+2655|Burro di karite'
+2656|Olio per friggere
+2657|Olio di palma
+2658|Olio di palma raffinato
+2659|Grasso di palmisto
+2660|Olio vegetale (media)
+2661|Olio di nocciolo di albicocca
+2662|Olio di mandorle
+2663|Olio di arachidi
+2664|Olio di avocado
+2665|Olio di germe di grano
+2666|Olio di cartamo
+2667|Olio di colza
+2668|Olio di cotone
+2669|Olio di lino
+2670|Olio di mais
+2671|Olio di nocciola
+2672|Olio di noci
+2673|Olio extravergine d'oliva
+2674|Olio di semi di papavero
+2675|Olio di vinaccioli
+2676|Olio di crusca di riso
+2677|Olio di sesamo
+2678|Olio di soia
+2679|Olio di girasole
+2680|Olio di semi vari
+2681|Olio misto oliva e semi
+2682|Olio di argan
+2683|Margarina 80% grassi, salata
+2684|Margarina 80% grassi, non salata
+2685|Margarina 70% grassi, non salata
+2686|Margarina di girasole 60% grassi
+2687|Margarina spalmabile light, non salata
+2688|Spalmabile grasso, non salato (media)
+2689|Margarina spalmabile light 30-40%, non salata
+2690|Margarina spalmabile light 30-40%, leggermente salata
+2691|Margarina spalmabile light 30-40% ricca di omega 3
+2692|Margarina spalmabile 50-63% ricca di omega 3
+2693|Margarina 50-63%, leggermente salata
+2694|Margarina spalmabile 50-63% con steroli vegetali
+2695|Margarina spalmabile 50-63% leggermente salata, omega 3
+2696|Margarina spalmabile 50-63%, non salata
+2697|Margarina spalmabile 30-40% con steroli vegetali, leggermente salata
+2698|Grasso misto vegetale e animale 50-63%
+2699|Grasso misto vegetale e animale 50-63%, leggermente salato
+2700|Grasso misto spalmabile 30-40%
+2701|Grasso misto spalmabile 30-40%, leggermente salato
+2702|Olio di fegato di merluzzo
+2703|Olio di sardina
+2704|Olio di salmone
+2705|Olio di aringa
+2706|Strutto (lardo di maiale)
+2707|Grasso di maiale, crudo
+2708|Grasso di pollo
+2709|Grasso d'anatra
+2710|Grasso d'oca
+2711|Grasso di tacchino
+2712|Olio di paraffina
+2713|Salsa (media)
+2714|Ketchup
+2715|Salsa tartara
+2716|Maionese (70% grassi o piu')
+2717|Ketchup poco zuccherato
+2718|Maionese light
+2719|Salsa barbecue
+2720|Salsa di soia
+2721|Condimento per insalata olio d'oliva e aceto (50-75% grassi)
+2722|Condimento per insalata light (25-50% olio)
+2723|Condimento per insalata (50-75% olio)
+2724|Harissa (salsa piccante)
+2725|Salsa alla borgognona
+2726|Salsa alla senape
+2727|Salsa allo yogurt
+2728|Salsa americana
+2729|Aioli (maionese all'aglio)
+2730|Condimento per insalata
+2731|Salsa di pesce (nuoc mam)
+2732|Salsa per hamburger
+2733|Condimento per insalata light
+2734|Salsa kebab
+2735|Rouille (maionese all'aglio e peperoncino)
+2736|Salsa piccante da intingere
+2737|Salsa fredda (media)
+2738|Caviale di pomodoro (pure' di pomodoro condito)
+2739|Salsa per involtini primavera (a base di nuoc mam)
+2740|Ragu' vegetale (bolognese veg)
+2741|Salsa teriyaki
+2742|Tzatziki allo yogurt
+2743|Tzatziki al formaggio fresco
+2744|Guacamole
+2745|Hummus
+2746|Caviale di melanzane (crema di melanzane)
+2747|Besciamella confezionata
+2748|Salsa bernese
+2749|Salsa olandese
+2750|Sugo di pomodoro con cipolla
+2751|Salsa all'armoricana
+2752|Ragu' alla bolognese
+2753|Salsa al pepe verde
+2754|Salsa al Madeira
+2755|Salsa alla panna e scalogno
+2756|Sugo alla carbonara (panna e pancetta)
+2757|Salsa alla cacciatora (funghi, scalogno, pomodoro, vino bianco)
+2758|Salsa al curry
+2759|Salsa al burro bianco (beurre blanc)
+2760|Besciamella fatta in casa
+2761|Salsa al burro
+2762|Salsa alla panna
+2763|Salsa ai funghi
+2764|Salsa alla panna con spezie
+2765|Salsa alla panna con erbe
+2766|Salsa agrodolce
+2767|Salsa al vino rosso
+2768|Sugo di pomodoro e peperoni
+2769|Sugo di pomodoro ai funghi
+2770|Sugo di pomodoro alle olive
+2771|Pesto alla genovese
+2772|Salsa calda al pepe
+2773|Sugo ai formaggi per risotto o pasta
+2774|Salsa al Roquefort (gorgonzola)
+2775|Salsa alla panna e funghi
+2776|Salsa grand veneur (vino rosso, aglio, ribes)
+2777|Salsa indiana (tandoori o garam masala)
+2778|Sugo di pomodoro alle verdure
+2779|Sugo di pomodoro al formaggio
+2780|Pesto rosso
+2781|Salsa calda (media)
+2782|Salsa all'acetosa
+2783|Sedano rapa in salsa remoulade
+2784|Salsa molokhia, fatta in casa
+2785|Salsa al cioccolato
+2786|Crema inglese alla vaniglia
+2787|Cetriolini sott'aceto
+2788|Senape
+2789|Aceto
+2790|Senape in grani
+2791|Capperi sott'aceto
+2792|Tapenade (crema di olive nere e capperi)
+2793|Cipolline sott'aceto
+2794|Aceto di mele
+2795|Aceto balsamico
+2796|Cetriolini in agrodolce
+2797|Aceto di vino rosso
+2798|Olive nere in salamoia
+2799|Olive verdi in salamoia
+2800|Olive nere sott'olio (greche)
+2801|Olive verdi ripiene
+2802|Olive (media)
+2803|Olive nere (media)
+2804|Dado di manzo (brodo disidratato)
+2805|Fondo di vitello disidratato
+2806|Fondo di pollame disidratato
+2807|Dado per pesce
+2808|Dado di pollo
+2809|Gelatina al Madeira disidratata
+2810|Gelatina al Madeira
+2811|Fondo di vitello pronto
+2812|Salsa per pizza
+2813|Dado di carne e verdure
+2814|Dado di carne e verdure con grassi
+2815|Dado di carne e verdure sgrassato
+2816|Curry in polvere
+2817|Zenzero in polvere
+2818|Pepe nero macinato
+2819|Pepe bianco macinato
+2820|Cannella in polvere
+2821|Semi di coriandolo
+2822|Zafferano
+2823|Semi di cumino
+2824|Noce moscata
+2825|Paprika
+2826|Chiodi di garofano
+2827|Alloro (foglie)
+2828|Mix di quattro spezie
+2829|Semi di papavero
+2830|Semi di carvi
+2831|Estratto di vaniglia alcolico
+2832|Semi di finocchio
+2833|Zenzero fresco
+2834|Cardamomo in polvere
+2835|Semi di fieno greco
+2836|Spezie (media)
+2837|Pepe di Cayenna
+2838|Curcuma in polvere
+2839|Estratto di vaniglia acquoso
+2840|Aglio fresco
+2841|Cerfoglio fresco
+2842|Erba cipollina fresca
+2843|Prezzemolo fresco
+2844|Rafano fresco
+2845|Menta fresca
+2846|Basilico fresco
+2847|Rosmarino fresco
+2848|Salvia fresca
+2849|Timo fresco
+2850|Erbe aromatiche fresche (media)
+2851|Dragoncello fresco
+2852|Aneto fresco
+2853|Coriandolo fresco
+2854|Aglio al forno
+2855|Aglio in padella senza grassi
+2856|Aglio in polvere
+2857|Prezzemolo secco
+2858|Menta secca
+2859|Basilico secco
+2860|Maggiorana secca
+2861|Origano secco
+2862|Rosmarino secco
+2863|Salvia secca
+2864|Timo secco
+2865|Erbe di Provenza secche
+2866|Santoreggia secca
+2867|Molokhia in polvere (foglie di iuta)
+2868|Alga agar, cruda
+2869|Spirulina secca
+2870|Alga wakame secca
+2871|Lattuga di mare (ulva) secca
+2872|Kombu reale (Saccharina) secca
+2873|Alga nori secca
+2874|Alga dulse secca
+2875|Alga kombu secca
+2876|Laminaria digitata secca
+2877|Spaghetti di mare (Himanthalia) secchi
+2878|Alga gracilaria secca
+2879|Fucus secco
+2880|Lattuga di mare (Enteromorpha) secca
+2881|Muschio d'Irlanda (carragenina) secco
+2882|Ascophyllum secco
+2883|Wakame atlantica secca
+2884|Crusca di frumento
+2885|Crusca d'avena
+2886|Crusca di mais
+2887|Crusca di riso
+2888|Crusca (media)
+2889|Germe di grano
+2890|Gelatina in fogli o polvere
+2891|Lievito alimentare in scaglie
+2892|Lievito di birra fresco
+2893|Lievito di birra secco
+2894|Lievito per dolci
+2895|Panna di soia da cucina
+2896|Bicarbonato di sodio
+2897|Tofu vellutato (silken)
+2898|Miso
+2899|Sciroppo della frutta sciroppata
+2900|Sciroppo leggero della frutta sciroppata
+2901|Succo d'ananas della scatola
+2902|Sciroppo leggero delle pere in scatola
+2903|Addensante per marmellate (pectina)
+2904|Pappa reale
+2905|Polline parzialmente essiccato
+2906|Polline fresco
+2907|Base bianca alla panna per pizza
+2908|Salsa di pomodoro per pizza
+2909|Lecitina di soia

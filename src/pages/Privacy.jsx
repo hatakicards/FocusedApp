@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 
 const CONTACT_EMAIL = 'focusedappp@gmail.com';
-const LAST_UPDATED = '3 November 2026';
+const LAST_UPDATED = '28 November 2026';
 
 function Section({ title, children }) {
   return (
@@ -46,6 +46,7 @@ export default function Privacy() {
           </p>
           <p>Anything you type to Focusy, our AI assistant, plus the app data needed to answer you (see "AI processing" below).</p>
           <p>Your date of birth, required when you create an account to confirm you are at least 14, and also used to personalise calculations such as sleep and calorie targets. In guest mode it is optional.</p>
+          <p>Meal photos you choose to analyse in the food log. They are not stored (see "AI processing" below).</p>
           <p>Messages you send us through the Contact form.</p>
         </Section>
 
@@ -75,8 +76,41 @@ export default function Privacy() {
           <p>We do not sell your personal data. We share it only with the service providers that make the app work, each acting under their own privacy commitments:</p>
           <p>
             Supabase (database and authentication), Cloudflare (hosting), Stripe (payments), Groq (processes
-            the text of your conversations with Focusy to generate a reply), Resend (transactional email), and
-            Google (Sign in with Google, and Analytics).
+            the text of your conversations with Focusy and the meal photos you choose to analyse), Resend
+            (transactional email), and Google (Sign in with Google, and Analytics).
+          </p>
+        </Section>
+
+        <Section title="AI processing">
+          <p>
+            Focusy and meal photos use AI models provided by Groq (Groq, Inc., USA; for EU customers the
+            contracting entity is Groq UK Limited).
+          </p>
+          <p>
+            Meal photos (Premium food log): when you choose to analyse a photo, the app resizes it and sends it
+            through our server to Groq, which returns the foods it recognises with estimated grams and calories.
+            Only the photo is sent: not your name, email or other profile data. We do not store the photo, on our
+            server or in our database. Only the foods you confirm are saved to your account. Please avoid
+            photographing people or documents.
+          </p>
+          <p>
+            Groq does not use this data to train its models and processes it only on our behalf under a data
+            processing agreement. It may keep request logs for up to 30 days only to fix errors or investigate abuse.
+          </p>
+          <p>Estimates are approximate and are not medical or nutrition advice.</p>
+          <p>
+            Legal basis: your consent, which we ask in the app before the first photo analysis (Art. 6(1)(a) GDPR
+            and, where food information reveals health data, Art. 9(2)(a)). You can withdraw it at any time from the
+            food log; you can always add foods manually instead.
+          </p>
+          <p>
+            Transfers outside the EU: Groq may process data in the United States and other countries; transfers are
+            covered by the European Commission's Standard Contractual Clauses included in Groq's Data Processing
+            Addendum (Art. 46 GDPR).
+          </p>
+          <p>
+            Nutrition values come from the Anses Ciqual 2020 food composition table (ciqual.anses.fr), licensed
+            under CC BY 4.0; we selected and adapted the data.
           </p>
         </Section>
 

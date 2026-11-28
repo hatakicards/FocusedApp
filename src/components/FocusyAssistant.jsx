@@ -30,7 +30,7 @@ import {
 import { normalizeGrade } from '@/lib/grades';
 import { sortHomeworkByPriority, priorityTier, averageNormalizedGradeForSubject } from '@/lib/studyPriority';
 import { buildGymSummary } from '@/lib/gymContext';
-import { FOODS, getFoodById, computeFoodLogTotals } from '@/lib/foodDatabase';
+import { FOODS, getFoodById, resolveLogItem, computeFoodLogTotals } from '@/lib/foodDatabase';
 import { todayISO } from '@/lib/productivity';
 import { createDictation, isDictationAvailable } from '@/lib/speech';
 import { buildSensedSummary } from '@/lib/healthSense';
@@ -335,7 +335,7 @@ Il registro cibo (BodyFuel) e' una funzione Premium: se l'utente ti dice cosa ha
   const today = todayISO();
   const todayEntry = (bodyFuelEntries || []).find((e) => e.date === today);
   const logged = (todayEntry?.food_log || [])
-    .map((i) => `${getFoodById(i.food_id, customFoods)?.name || i.food_id} [${i.food_id}] ${i.grams}g`)
+    .map((i) => `${resolveLogItem(i, customFoods)?.name || i.food_id} [${i.food_id}] ${i.grams}g`)
     .join(', ');
   const known = [...FOODS, ...(customFoods || [])]
     .map((f) => `${f.id}=${f.name} ${f.kcal}`)
@@ -557,7 +557,7 @@ export default function FocusyAssistant({ defaultOpen = false, initialPrompt = n
           let idx = -1;
           for (let i = foodLog.length - 1; i >= 0; i -= 1) {
             const fid = foodLog[i].food_id;
-            if ((wanted && fid === wanted) || (byName && norm(getFoodById(fid, foods)?.name) === byName)) { idx = i; break; }
+            if ((wanted && fid === wanted) || (byName && norm(resolveLogItem(foodLog[i], foods)?.name) === byName)) { idx = i; break; }
           }
           if (idx < 0) continue;
           foodLog = grams === 0 ? foodLog.filter((_, i) => i !== idx) : foodLog.map((x, i) => (i === idx ? { ...x, grams } : x));
