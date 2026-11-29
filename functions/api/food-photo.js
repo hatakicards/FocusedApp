@@ -7,8 +7,7 @@ import { getSupabaseAdmin, getUserFromRequest, jsonResponse } from './_shared/su
 //   ANTHROPIC_API_KEY / GROQ_API_KEY
 // Gemini non si usa: i termini dell'API Gemini vietano app usate da minori di 18 anni.
 //   FOOD_VISION_MODEL    = id del modello (facoltativo, altrimenti il default del provider)
-// L'app poi abbina ogni alimento al catalogo CIQUAL (src/lib/foodCatalog.js) per i valori veri;
-// le stime del modello restano solo per cio' che nel catalogo non c'e'.
+// L'app usa direttamente queste stime; l'utente le controlla prima di aggiungerle al registro.
 // La foto non viene salvata: passa al provider e basta.
 
 const MAX_BASE64 = 4_000_000; // ~3 MB di immagine; l'app la riduce prima a 1024 px

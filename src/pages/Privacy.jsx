@@ -108,10 +108,6 @@ export default function Privacy() {
             covered by the European Commission's Standard Contractual Clauses included in Groq's Data Processing
             Addendum (Art. 46 GDPR).
           </p>
-          <p>
-            Nutrition values come from the Anses Ciqual 2020 food composition table (ciqual.anses.fr), licensed
-            under CC BY 4.0; we selected and adapted the data.
-          </p>
         </Section>
 
         <Section title="Your choices and rights">

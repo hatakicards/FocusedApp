@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { useQueryClient } from '@tanstack/react-query';
-import { Plus, Trash2, Pencil, Scale, Ruler, Moon, TrendingDown, Calculator, ChevronRight, ChevronDown, Dumbbell, Utensils, Sparkles, Beef, Wheat, Droplet, Flame } from 'lucide-react';
+import { Plus, Trash2, Pencil, Scale, Ruler, Moon, TrendingDown, Calculator, ChevronRight, ChevronDown, Dumbbell, Utensils, Beef, Wheat, Droplet, Flame } from 'lucide-react';
 import { LineChart, Line, XAxis, YAxis, ResponsiveContainer, Tooltip } from 'recharts';
 import { useBodyFuelEntries, useUserSettings, useInvalidateAll, useCustomFoods, useOptimisticBodyFuelEntry, useOptimisticCustomFoodSave, useOptimisticSettingsUpdate, useOptimisticEntityDelete, useSubscription } from '@/lib/useAppData';
 import { useAuth } from '@/lib/AuthContext';
@@ -192,7 +192,7 @@ function BodyFuelInner() {
     }
   };
 
-  // Riceve voci gia' pronte (src/lib/foodCatalog.js makeLogItem): una dalla ricerca, piu' d'una dalla foto.
+  // Riceve le voci gia' pronte dalla foto del piatto (FoodPhotoSheet).
   const handleAddFood = async (items) => {
     const newFoodLog = [...foodLogRef.current, ...items];
     foodLogRef.current = newFoodLog;
@@ -381,89 +381,83 @@ function BodyFuelInner() {
               <span className="titanium-text text-6xl font-extrabold leading-none tabular-nums">{totals.kcal}</span>
               <span className="text-sm text-muted-foreground">{calorieGoal > 0 ? `/ ${calorieGoal} ${t('bf_kcal')}` : t('bf_kcal')}</span>
             </div>
-            {calorieGoal > 0 ? (
-              <>
-                <div className="mt-4 h-2 overflow-hidden rounded-full bg-muted">
-                  <div className="h-full rounded-full transition-[width] duration-500" style={{ width: `${calPct}%`, background: 'linear-gradient(90deg, #fbbf24, #f97316, #ef4444)' }} />
-                </div>
-                {totals.kcal > 0 && (
-                  <p className="mt-2 text-xs text-muted-foreground">{t('bf_calorie_rating')}: <span className="font-semibold text-foreground">{calorieRating}/5</span></p>
-                )}
-              </>
-            ) : (
-              totals.kcal > 0 && <p className="mt-2 text-xs text-muted-foreground">{t('bf_no_goal')}</p>
+            {calorieGoal > 0 && totals.kcal > 0 && (
+              <p className="relative mt-2 text-xs text-muted-foreground">{t('bf_calorie_rating')}: <span className="font-semibold text-foreground">{calorieRating}/5</span></p>
             )}
+            {calorieGoal <= 0 && <p className="relative mt-2 text-xs text-muted-foreground">{t('bf_no_goal')}</p>}
+            {/* Barra in fondo, sempre: si riempie in base al piano nutrizionale */}
+            <div className="relative mt-4 h-2 overflow-hidden rounded-full bg-muted">
+              <div className="h-full rounded-full transition-[width] duration-500" style={{ width: `${calPct}%`, background: 'linear-gradient(90deg, #fbbf24, #f97316, #ef4444)' }} />
+            </div>
           </button>
 
-          {/* Macro, tre riquadri come i piani */}
-          <div className="mb-6 grid grid-cols-3 gap-3">
+          {/* Macro, tre riquadri come i piani; subito sotto i due riquadri Foto / Dillo a Focusy */}
+          <div className="mb-3 grid grid-cols-3 gap-3">
             {macroCards.map(({ key, label, value, goal, Icon, unit, color }) => (
               <button
                 key={key}
                 onClick={() => setChartDialog(macroBoxes.find((m) => m.key === key))}
-                className="flex flex-col items-center gap-2 rounded-2xl border border-border bg-card p-4 text-center transition-colors active:bg-accent"
+                className="flex flex-col items-center gap-2 rounded-2xl border border-border bg-card p-4 pb-3 text-center transition-colors active:bg-accent"
               >
                 <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-black" style={{ boxShadow: `inset 0 0 0 1px ${color}55` }}>
                   <Icon size={20} strokeWidth={1.75} style={{ color }} />
                 </span>
                 <span className="text-lg font-bold leading-none tabular-nums">{Math.round(value)}<span className="text-xs font-semibold text-muted-foreground">{unit}</span></span>
                 <span className="text-[10px] text-muted-foreground">{goal > 0 ? `/ ${goal}${unit} · ` : ''}{label}</span>
-                {goal > 0 && (
-                  <span className="h-1 w-full overflow-hidden rounded-full bg-muted">
-                    <span className="block h-full rounded-full" style={{ width: `${Math.min(100, Math.round((value / goal) * 100))}%`, backgroundColor: color }} />
-                  </span>
-                )}
+                {/* Barra in fondo, sempre: vuota finche' non c'e' un piano */}
+                <span className="mt-auto h-1.5 w-full overflow-hidden rounded-full bg-muted">
+                  <span className="block h-full rounded-full transition-[width] duration-500" style={{ width: `${goal > 0 ? Math.min(100, Math.round((value / goal) * 100)) : 0}%`, backgroundColor: color }} />
+                </span>
               </button>
             ))}
           </div>
           </div>
 
-          <FoodTracker foodLog={foodLog} onAdd={handleAddFood} onRemove={handleRemoveFood} onEdit={handleEditFood} customFoods={customFoods || []} onAddCustomFood={handleAddCustomFood} saving={savingFood} />
+          {/* Due modi per aggiungere il cibo: foto del piatto o dirlo a Focusy */}
+          <div className="mb-8 mt-3">
+            <FoodTracker foodLog={foodLog} onAdd={handleAddFood} onRemove={handleRemoveFood} onEdit={handleEditFood} onFocusy={() => setFocusyOpen(true)} customFoods={customFoods || []} saving={savingFood} />
+          </div>
 
-          {/* Focusy registra il cibo da solo */}
-          <button
-            onClick={() => setFocusyOpen(true)}
-            className="titanium-bg mb-8 flex w-full items-center gap-3 rounded-2xl px-4 py-4 text-left transition-transform active:scale-[0.98]"
-          >
-            <Sparkles size={20} className="shrink-0" />
-            <span className="text-sm font-bold leading-snug">{t('bfn_focusy_food')}</span>
-          </button>
-
-          {/* Piano alimentare */}
+          {/* Piano nutrizionale: in evidenza (titanio). Fissa gli obiettivi che riempiono le barre sopra. */}
           <button
             onClick={() => setShowCalculator(true)}
-            className="mb-8 w-full rounded-2xl border border-border bg-card p-4 text-left transition-colors active:bg-accent"
+            className="titanium-bg relative mb-8 w-full overflow-hidden rounded-3xl p-5 text-left transition-transform active:scale-[0.99]"
           >
-            <div className="mb-2 flex items-center justify-between">
-              <div className="flex items-center gap-2">
-                <Calculator size={16} style={{ color: '#f97316' }} />
-                <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">{t('nc_plan_title')}</p>
+            <div className="flex items-center justify-between gap-3">
+              <div className="flex items-center gap-3">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-black text-white">
+                  <Calculator size={20} strokeWidth={1.75} />
+                </span>
+                <div>
+                  <p className="text-base font-bold leading-tight">{t('nc_plan_title')}</p>
+                  {!(settings?.daily_calories_goal > 0) && (
+                    <p className="mt-0.5 text-xs leading-snug text-black/65">{t('nc_no_plan')}</p>
+                  )}
+                </div>
               </div>
-              <ChevronRight size={16} className="text-muted-foreground" />
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-black text-white">
+                <ChevronRight size={18} />
+              </span>
             </div>
-            {settings?.daily_calories_goal > 0 ? (
-              <div>
-                <div className="mb-2 flex items-baseline gap-1.5">
-                  <p className="text-2xl font-bold tabular-nums">{settings.daily_calories_goal}</p>
-                  <p className="text-xs text-muted-foreground">{t('bf_kcal')}/{t('nc_day')}</p>
+            {settings?.daily_calories_goal > 0 && (
+              <>
+                <div className="mt-4 flex items-baseline gap-1.5">
+                  <p className="text-4xl font-extrabold leading-none tabular-nums">{settings.daily_calories_goal}</p>
+                  <p className="text-sm font-semibold text-black/60">{t('bf_kcal')}/{t('nc_day')}</p>
                 </div>
-                <div className="grid grid-cols-3 gap-2">
-                  <div className="text-center">
-                    <p className="text-[10px] text-muted-foreground">{t('bf_proteins')}</p>
-                    <p className="text-sm font-bold tabular-nums">{settings.protein_goal || 0}{t('bf_g')}</p>
-                  </div>
-                  <div className="text-center">
-                    <p className="text-[10px] text-muted-foreground">{t('bf_carbs')}</p>
-                    <p className="text-sm font-bold tabular-nums">{settings.carbs_goal || 0}{t('bf_g')}</p>
-                  </div>
-                  <div className="text-center">
-                    <p className="text-[10px] text-muted-foreground">{t('bf_lipids')}</p>
-                    <p className="text-sm font-bold tabular-nums">{settings.lipids_goal || 0}{t('bf_g')}</p>
-                  </div>
+                <div className="mt-4 grid grid-cols-3 gap-2">
+                  {[
+                    ['bf_proteins', settings.protein_goal],
+                    ['bf_carbs', settings.carbs_goal],
+                    ['bf_lipids', settings.lipids_goal],
+                  ].map(([k, v]) => (
+                    <div key={k} className="rounded-xl bg-black/85 px-2 py-2 text-center text-white">
+                      <p className="text-sm font-bold tabular-nums">{v || 0}{t('bf_g')}</p>
+                      <p className="text-[10px] text-white/60">{t(k)}</p>
+                    </div>
+                  ))}
                 </div>
-              </div>
-            ) : (
-              <p className="text-sm text-muted-foreground">{t('nc_no_plan')}</p>
+              </>
             )}
           </button>
 
@@ -664,7 +658,6 @@ function BodyFuelInner() {
                 onRemove={handleEditRemoveFood}
                 onEdit={handleEditEditFood}
                 customFoods={customFoods || []}
-                onAddCustomFood={handleAddCustomFood}
               />
               <div className="grid grid-cols-2 gap-3">
                 <div>

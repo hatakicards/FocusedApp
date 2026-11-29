@@ -1,14 +1,13 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { X, Loader2, RotateCcw, Search, Check } from 'lucide-react';
+import { X, Loader2, RotateCcw } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import { useT, useI18n } from '@/lib/i18n';
-import { useFoodCatalog, matchCatalog, searchFoods, makeLogItem, norm } from '@/lib/foodCatalog';
 
 // Foto del piatto -> alimenti e grammi (1.6). La foto si riduce a 1024 px, va alla funzione
-// food-photo (functions/api/food-photo.js) e non viene salvata. Ogni alimento riconosciuto
-// si abbina al catalogo CIQUAL; se non c'e' si usano le stime del modello.
-// L'utente vede tutto prima di aggiungere: puo' cambiare grammi, alimento o togliere righe.
+// food-photo (functions/api/food-photo.js) e non viene salvata. Il modello restituisce cibi,
+// grammi e valori per 100 g. L'utente vede tutto prima di aggiungere: puo' cambiare i grammi
+// o togliere righe.
 
 const MAX_SIDE = 1024;
 
@@ -34,52 +33,44 @@ async function shrinkPhoto(file) {
   }
 }
 
-const slug = (s) => norm(s).replace(/ /g, '-').slice(0, 40) || 'cibo';
+const slug = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+  .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'cibo';
 
-function toRow(item, catalog, locale) {
-  // Acqua, caffe' amaro, te' (quasi 0 kcal): niente abbinamento, "water" trovava "anguilla lessata in acqua".
-  const match = item.kcal < 5 ? null : matchCatalog(catalog, { name_en: item.name_en, name_it: item.name }, locale);
-  const estimate = {
-    id: `photo-${slug(item.name)}`,
-    name: item.name,
-    kcal: item.kcal, protein: item.protein, carbs: item.carbs, lipids: item.lipids,
-    source: 'photo',
-  };
-  // Controllo di buon senso: se la voce del catalogo ha calorie molto lontane dalla stima del
-  // modello (meta' o doppio, e piu' di 60 kcal/100 g di differenza) l'abbinamento e' probabilmente
-  // sbagliato ("sugo di pomodoro" -> "salsa per pizza alla panna"): si tiene la stima.
-  const far = match && Math.abs(match.kcal - item.kcal) > 60
-    && (match.kcal > item.kcal * 2 || match.kcal < item.kcal / 2);
+function toRow(item) {
   return {
     key: `${slug(item.name)}-${Math.random().toString(36).slice(2, 7)}`,
-    label: item.name,
-    food: match && !far ? match : estimate,
-    estimate,
+    name: item.name,
+    kcal: item.kcal, protein: item.protein, carbs: item.carbs, lipids: item.lipids,
     grams: String(item.grams),
-    confidence: item.confidence,
     on: true,
   };
 }
 
-export default function FoodPhotoSheet({ open, file, onClose, onAdd, onRetake, customFoods = [] }) {
+// Voce del registro: porta con se' nome e valori per 100 g, cosi' i totali non dipendono da liste.
+function toLogItem(r) {
+  return {
+    food_id: `photo-${slug(r.name)}`,
+    grams: Math.min(5000, parseInt(r.grams, 10)),
+    name: r.name,
+    kcal: r.kcal, protein: r.protein, carbs: r.carbs, lipids: r.lipids,
+    _id: `f-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+  };
+}
+
+export default function FoodPhotoSheet({ open, file, onClose, onAdd, onRetake }) {
   const t = useT();
   const { lang: locale } = useI18n(); // "it", "en"... (locale del provider e' "it-IT")
-  const { foods: catalog, error: catalogError } = useFoodCatalog(open);
   const [preview, setPreview] = useState(null);
   const [phase, setPhase] = useState('idle'); // idle | working | done | error
-  const [raw, setRaw] = useState(null);
   const [note, setNote] = useState('');
   const [rows, setRows] = useState(null);
   const [errorKey, setErrorKey] = useState('');
-  const [changing, setChanging] = useState(null); // key della riga in cui si cambia alimento
-  const [query, setQuery] = useState('');
 
   // Nuova foto -> analisi.
   useEffect(() => {
     if (!open || !file) return undefined;
     let alive = true;
     setPhase('working');
-    setRaw(null);
     setRows(null);
     setNote('');
     setErrorKey('');
@@ -97,7 +88,7 @@ export default function FoodPhotoSheet({ open, file, onClose, onAdd, onRetake, c
           setPhase('error');
           return;
         }
-        setRaw(items);
+        setRows(items.map(toRow));
         setPhase('done');
       } catch (e) {
         if (!alive) return;
@@ -109,13 +100,6 @@ export default function FoodPhotoSheet({ open, file, onClose, onAdd, onRetake, c
     return () => { alive = false; };
   }, [open, file, locale]);
 
-  // Righe da mostrare appena ci sono sia il risultato sia il catalogo (o il catalogo non e' arrivato).
-  useEffect(() => {
-    if (!raw || rows) return;
-    if (!catalog && !catalogError) return;
-    setRows(raw.map((it) => toRow(it, catalog, locale)));
-  }, [raw, rows, catalog, catalogError, locale]);
-
   // Pagina sotto ferma mentre il foglio e' aperto.
   useEffect(() => {
     if (!open) return undefined;
@@ -124,20 +108,15 @@ export default function FoodPhotoSheet({ open, file, onClose, onAdd, onRetake, c
     return () => { document.body.style.overflow = prev; };
   }, [open]);
 
-  const results = useMemo(
-    () => (changing && query.trim() ? searchFoods(query, { catalog, customFoods, locale, limit: 25 }) : []),
-    [changing, query, catalog, customFoods, locale],
-  );
-
   if (!open) return null;
 
   const update = (key, patch) => setRows((rs) => rs.map((r) => (r.key === key ? { ...r, ...patch } : r)));
   const active = (rows || []).filter((r) => r.on && parseInt(r.grams, 10) > 0);
-  const kcalOf = (r) => Math.round((r.food.kcal * (parseInt(r.grams, 10) || 0)) / 100);
+  const kcalOf = (r) => Math.round((r.kcal * (parseInt(r.grams, 10) || 0)) / 100);
   const total = active.reduce((sum, r) => sum + kcalOf(r), 0);
 
   const confirm = () => {
-    const items = active.map((r) => makeLogItem(r.food, Math.min(5000, parseInt(r.grams, 10))));
+    const items = active.map(toLogItem);
     if (items.length) onAdd(items);
   };
 
@@ -172,62 +151,19 @@ export default function FoodPhotoSheet({ open, file, onClose, onAdd, onRetake, c
           </div>
         )}
 
-        {phase === 'done' && !rows && (
-          <div className="flex justify-center py-8 text-muted-foreground"><Loader2 size={20} className="animate-spin" /></div>
-        )}
-
         {rows && (
           <div className="space-y-2">
             {rows.map((r) => (
               <div key={r.key} className={`rounded-2xl border border-border bg-card p-3 ${r.on ? '' : 'opacity-40'}`}>
                 <div className="flex items-start justify-between gap-2">
-                  <button type="button" onClick={() => { setChanging(changing === r.key ? null : r.key); setQuery(''); }} className="min-w-0 flex-1 text-left">
-                    <p className="truncate text-sm font-semibold">{r.label}</p>
-                    <p className="truncate text-xs text-muted-foreground">
-                      {r.food.source === 'photo' ? t('bf_photo_estimate') : r.food.name} · {r.food.kcal} {t('bf_kcal')}/100{t('bf_g')}
-                    </p>
-                  </button>
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate text-sm font-semibold">{r.name}</p>
+                    <p className="truncate text-xs text-muted-foreground">{r.kcal} {t('bf_kcal')}/100{t('bf_g')}</p>
+                  </div>
                   <button type="button" onClick={() => update(r.key, { on: !r.on })} aria-label={t('bf_remove_food')} className="shrink-0 text-muted-foreground">
                     {r.on ? <X size={16} /> : <RotateCcw size={15} />}
                   </button>
                 </div>
-
-                {changing === r.key && (
-                  <div className="mt-2">
-                    <label className="flex items-center gap-2 rounded-xl border border-input bg-background px-3 py-2">
-                      <Search size={14} className="text-muted-foreground" />
-                      <input
-                        autoFocus
-                        type="search"
-                        value={query}
-                        onChange={(e) => setQuery(e.target.value)}
-                        placeholder={t('bf_search_ph')}
-                        className="min-w-0 flex-1 bg-transparent text-sm outline-none"
-                      />
-                    </label>
-                    <div className="mt-1 max-h-48 overflow-y-auto">
-                      <button
-                        type="button"
-                        onClick={() => { update(r.key, { food: r.estimate }); setChanging(null); }}
-                        className="flex w-full items-center justify-between px-2 py-2 text-left text-xs text-muted-foreground active:bg-accent"
-                      >
-                        {t('bf_photo_use_estimate')} ({r.estimate.kcal} {t('bf_kcal')}/100{t('bf_g')})
-                        {r.food === r.estimate && <Check size={14} />}
-                      </button>
-                      {results.map((f) => (
-                        <button
-                          key={`${f.source}-${f.id}`}
-                          type="button"
-                          onClick={() => { update(r.key, { food: f }); setChanging(null); }}
-                          className="flex w-full items-center justify-between gap-2 px-2 py-2 text-left text-sm active:bg-accent"
-                        >
-                          <span className="truncate">{f.name}</span>
-                          <span className="shrink-0 text-xs text-muted-foreground">{f.kcal}</span>
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                )}
 
                 <div className="mt-2 flex items-center gap-2">
                   <input
