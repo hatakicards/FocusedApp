@@ -32,3 +32,43 @@ Notifiche, blocco app, widget, Screen Time: da provare su iPhone.
 - [ ] La sezione "Aggiunte 2026-11-08" qui sopra vale per la build 1.4 (iOS e Android versionCode 3): da provare li'.
 - [ ] Banner Aurum (barra in basso, account free): toccando una frase Aurum si apre il browser di sistema (Safari / Chrome Custom Tab) su aurum-axv.pages.dev, non una schermata dentro Focused; tornando all'app si e' dove si era.
 - [ ] Il banner non compare con Pro/Premium o dopo "rimuovi annunci".
+
+## Aggiunte 2026-11-15 (nuovo RatePrompt, ancora non committato)
+- [ ] Con l'app installata da meno di 3 giorni, dai voto 4 o 5 a un'attivita': NON deve comparire nessuna finestra di valutazione.
+- [ ] Dopo 3 giorni d'uso, voto 4-5: circa 1,5 s dopo compare (se il sistema lo concede) la finestra di valutazione di App Store / Google Play, senza nessuna domanda "Ti piace Focused?" prima.
+- [ ] Voto 1-3: nessuna finestra. Secondo voto 4-5 subito dopo: nessuna nuova richiesta per 60 giorni.
+- [ ] Mentre la finestra di sistema e' aperta non deve partire l'annuncio a tutto schermo (account free).
+- [ ] Pisolini (Body Fuel): togli un pisolino e subito dopo aggiungine un altro, poi chiudi e riapri l'app: il nuovo pisolino deve esserci ancora (A-039).
+
+## 2026-11-17 (modifiche del 16/11, gia' online)
+- [ ] iPhone: Accedi con Google dall'app nativa: il login deve riuscire senza l'errore "Passed nonce and nonce in id_token..." e portarti in Today.
+- [ ] Registrazione con email: se la conferma email e' disattivata su Supabase entri subito (niente schermata del codice); se e' attiva compare il codice come prima.
+- [ ] Account free con 5+ attivita': all'apertura compare "Novita' nella 1.5"; scegline 4, chiudi e riapri l'app (anche su un altro dispositivo): l'avviso non ricompare e le stesse 4 restano attive.
+- [ ] Account free con 4 attivita' e rilevamento attivita' acceso: dopo una camminata rilevata, cosa succede quando dai il voto? (atteso un messaggio, oggi il voto si perde in silenzio: A-042).
+- [ ] Account free con 4 attivita': chiedi a Focusy "crea un'attivita' meditazione": deve rispondere che il limite e' raggiunto, senza crearla.
+- [ ] iPhone, account Pro/Premium: sessione palestra con schermo bloccato durante il recupero: al ritorno il cronometro deve segnare il tempo vero (non ripartire da 0) e la serie giusta; prova anche ad aprire un'altra app a meta' sessione e tornare.
+- [ ] iPhone: esercizio "A tempo" nel runner palestra: il conto alla rovescia finisce da solo e avvisa (suono/vibrazione)?
+
+## Aggiunte 2026-11-20 (modifiche del 19/11 sera)
+- [ ] Giro Premium su iPhone (dopo "Guarda il tutorial delle funzioni Premium"): ai passi Atleta 1/4 Food e 3/4 Sonno la scheda si legge tutta e Avanti risponde al primo tocco? (sul web a 375x812 no: A-047)
+- [ ] Athlete > Gym: il quadratino "Posizione palestra" accanto ad Avvia sessione apre la mappa, salva, mostra la spunta e "Rimuovi"; con permesso negato compare il messaggio con Impostazioni
+- [ ] Study > Orario: con una lezione salvata per oggi arriva il promemoria prima dell'inizio (promesso nel tour Studente 5/5)
+- [ ] Athlete > Sleep con Salute attiva: la notte si compila da sola al mattino
+
+## Aggiunte 2026-11-21
+- [ ] Primo avvio su iPhone con blocco app attivo: dopo "Il tuo primo Focus Time" > Inizia ora, il giro "Benvenuto in Premium" si apre sopra il timer (sul web si', A-052): le app restano bloccate durante tutto il giro? Termina si raggiunge?
+- [ ] Android: dopo il primo Focus Time dal primo avvio, il tasto Indietro fa ripartire una nuova sessione da 10 min (A-024, sul web confermato con la ricarica)
+
+## Aggiunte 2026-11-22
+- Le due voci del 2026-11-21 (A-052, A-024) non servono piu': il primo avvio ora ha un solo passo (commit 3244d97).
+- [ ] iPhone, menu a tendina nuovo (1.5.1, non ancora in un build): Athlete > Food > Seleziona categoria e Study > Orario > giorno: il foglio scorre col dito, il tocco su una voce la sceglie al primo colpo, il foglio non copre il margine in basso (home indicator)
+- [ ] iPhone con blocco app: Focus Time > riquadro "Blocco attivo": Pausa, Riprendi, Termina funzionano; sulla schermata di blocco "Pausa 5 minuti" sblocca per 5 minuti e poi riblocca; una sessione di 10 minuti (sotto i 15) finisce da sola all'ora giusta
+- [ ] iPhone con account, piano free: Premium > paywall mostra "BLACK FRIDAY 1,99 EUR il primo mese, poi 6,99" solo se Apple concede l'offerta; dopo l'acquisto di prova in Sandbox (non reale) il prezzo successivo e' quello giusto
+- [ ] Xcode/console Safari sull'iPhone: compare il warning "FocusedScreenTime already registered" (A-056) e, se si', il riquadro Blocco attivo risponde lo stesso
+
+## Aggiunte 2026-11-30
+- [ ] iPhone 1.6, Athlete > Food > Foto: la prima volta compare il consenso, Consenti apre subito il selettore di iOS (Scatta foto / Libreria), la foto di un piatto restituisce cibi e grammi, "Aggiungi al diario" aggiorna calorie e macro
+- [ ] iPhone con app sotto la 1.6: il riquadro Foto NON compare (useCanPickPhoto); dalla 1.6 si'
+- [ ] iPhone 1.6, primo avvio: dopo "Una cosa da fare" compare il passo notifiche e la richiesta di iOS parte solo dopo il tocco (regola Apple 5.1.1(iv))
+- [ ] iPhone 1.6, Hero card: "Cambia foto profilo" apre il selettore e la foto resta dopo la chiusura dell'app
+- [ ] iPhone (A-067, 2026-12-01): Optimize > Programma sessione > doppio tocco veloce su "Programma": controlla che non nasca un secondo programma "Nuovo programma" 09:00-12:00 e, se nasce, che il blocco app parta davvero alle 9 (poi eliminalo)

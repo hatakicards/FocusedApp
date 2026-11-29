@@ -18,6 +18,12 @@
       "runtimeExecutable": "C:\\Users\\hp\\OneDrive\\Desktop\\Landing Focused\\.claude\\run-dev-functions.cmd",
       "runtimeArgs": [],
       "port": 8788
+    },
+    {
+      "name": "business-simulator",
+      "runtimeExecutable": "C:\\Users\\hp\\OneDrive\\Desktop\\Landing Focused\\.claude\\run-business-simulator.cmd",
+      "runtimeArgs": [],
+      "port": 5175
     }
   ]
 }
