@@ -7,7 +7,7 @@ Chi fa cosa, come si parlano, cosa possono fare da soli. Gli agenti sono definit
 | Nome | Ruolo | Agente | Cartella | Quando lavora |
 |---|---|---|---|---|
 | Claude | Sviluppatore e coordinatore: programma, manda il lavoro ai colleghi, raccoglie i loro verdetti | `focused-dev` (+ la sessione principale) | repo | quando gli chiedi qualcosa |
-| Marcus | Marketing: un video al giorno, analitiche, miglioramento continuo, ASO, creator | `marcus` | `team/marcus/` | ogni giorno 10:00 |
+| Marcus | Marketing: alle 06:15 ricerca + 5 copioni (pronti prima delle 7:30); video solo per i copioni scelti, pubblicati alle 14:25 e 20:00 dopo il tuo si'; analitiche, ASO, creator | `marcus` | `team/marcus/` | ogni giorno 06:15 |
 | John | Legale e amministrazione: controllo legale delle modifiche, tasse, dati, bozze di risposta ai clienti | `john` | `team/john/` | a ogni modifica rilevante + riepilogo lunedi' 09:00 |
 | Andrew | Tester: prova funzioni nuove e vecchie, segnala bug | `andrew` | `team/andrew/` | ogni giorno 07:00 |
 | Designer | Estetica app, widget, grafiche | `focused-designer` | repo | su richiesta |
